@@ -22,7 +22,11 @@ body {
 body {
   position: fixed;
   inset: 0;
-  background: var(--c-cream);
+  /* O'yin va sozlamalar foni: bog' osmoni va tepaliklar — rasm fayli yo'q, statik */
+  background:
+    radial-gradient(150% 70px at 15% 100%, var(--c-bog) 99%, transparent),
+    radial-gradient(140% 120px at 90% 100%, var(--c-bog-och) 99%, transparent),
+    linear-gradient(var(--c-bog-osmon), #eef7e2 70%);
   color: var(--c-navy);
   font-family: var(--font);
   font-weight: 700;
@@ -97,6 +101,8 @@ button {
 }
 
 .btn--icon {
+  border-radius: 50%;
+  background: var(--btn-bg, var(--c-paper));
   width: var(--tap-min);
   height: var(--tap-min);
   padding: 0;

@@ -4,6 +4,7 @@ import {
   expectNoOverflow,
   expectTopbarFits,
   playColorRounds,
+  seedAge,
   seedStars,
   shot,
   start,
@@ -19,10 +20,20 @@ test.describe('Start va audio unlock', () => {
 
     await page.getByTestId('start').click();
     await expect(page.locator('html')).toHaveAttribute('data-audio', 'running');
-    await expect(page.locator('.age-card')).toHaveCount(4);
+    await expect(page.locator('.age-card')).toHaveCount(3);
     await expectBigButtons(page);
     await expectNoOverflow(page);
-    await shot(page, info, '02-home');
+    await shot(page, info, '02-choose-age');
+  });
+
+  test('yoş bir marta tanlanadi: keyin töğri boğ oçiladi', async ({ page }) => {
+    await start(page);
+    await page.getByTestId('age-5').click();
+    await expect(page.getByTestId('garden')).toHaveAttribute('data-age', '5');
+    await page.reload();
+    await page.getByTestId('start').click();
+    await expect(page.getByTestId('garden')).toHaveAttribute('data-age', '5');
+    await expect(page.getByTestId('choose-age')).toHaveCount(0);
   });
 
   test('çuqur havola avval start ekraniga, keyin söralgan joyga olib boradi', async ({ page }) => {
@@ -38,11 +49,16 @@ test.describe('Start va audio unlock', () => {
 });
 
 test.describe('Yoş guruhlari', () => {
-  test('diniy — "Tez orada"', async ({ page }, info) => {
-    await start(page);
-    await page.getByTestId('age-diniy').click();
-    await expect(page.getByTestId('soon')).toContainText('ota-ona');
-    await shot(page, info, '05-diniy-soon');
+  test('diniy bölim tayyor bölgunça bolaga körinmaydi', async ({ page }) => {
+    await start(page, '#/yosh/diniy');
+    await expect(page.getByTestId('choose-age')).toBeVisible();
+    await expect(page.getByText('Diniy')).toHaveCount(0);
+  });
+
+  test('laylakça eng kam öynalgan joyni körsatadi', async ({ page }) => {
+    await seedStars(page, { 'ranglar.1': 2, shakllar: 1 });
+    await start(page, '#/yosh/3-4');
+    await expect(page.getByTestId('guide')).toHaveAttribute('data-to', 'hayvonlar');
   });
 
   test('3–4 yoş menyusi', async ({ page }, info) => {
@@ -181,6 +197,7 @@ test.describe('Ranglarni topiş', () => {
 
 test.describe('Ota-ona darvozasi', () => {
   test('qisqa bosiş oçmaydi, 3 soniya bosib turiş oçadi', async ({ page }, info) => {
+    await seedAge(page, '3-4');
     await start(page);
     const gateBtn = page.getByTestId('parent-gate');
     await gateBtn.dispatchEvent('pointerdown');
@@ -194,6 +211,7 @@ test.describe('Ota-ona darvozasi', () => {
     await expect(page.getByTestId('settings')).toBeVisible({ timeout: 5000 });
     await expectBigButtons(page);
     await shot(page, info, '07-settings');
+    await expectTopbarFits(page);
     // Sunʼiy ovoz fayllari boʻlsa — ota-onaga oshkor qilinadi (soni + model muallifi).
     const synthetic = (await page.getByTestId('synthetic-count').textContent())!;
     if (synthetic === 'yöq') await expect(page.getByTestId('synthetic-credit')).toHaveCount(0);
@@ -208,11 +226,18 @@ test.describe('Ota-ona darvozasi', () => {
     await expect(toggle).toHaveAttribute('aria-pressed', 'true');
     await toggle.click();
     await expect(toggle).toHaveAttribute('aria-pressed', 'false');
+
+    // Yosh shu yerda o'zgaradi → boshqa bog'
+    await expect(page.getByTestId('set-age-3-4')).toHaveAttribute('aria-pressed', 'true');
+    await page.getByTestId('set-age-6-7').click();
+    await expect(page.getByTestId('set-age-6-7')).toHaveAttribute('aria-pressed', 'true');
+    await page.getByRole('button', { name: 'Orqaga' }).click();
+    await expect(page.getByTestId('garden')).toHaveAttribute('data-age', '6-7');
   });
 
   test('sozlamalarga töğridan-töğri havola işlamaydi', async ({ page }) => {
     await start(page, '#/sozlamalar');
-    await expect(page.locator('.age-card')).toHaveCount(4);
+    await expect(page.getByTestId('choose-age')).toBeVisible();
     await expect(page.getByTestId('settings')).toHaveCount(0);
   });
 });

@@ -1,19 +1,16 @@
-import type { ArtId } from '../ui/art';
-
-export type AgeId = '3-4' | '5' | '6-7' | 'diniy';
+export type AgeId = '3-4' | '5' | '6-7';
 
 export interface AgeGroup {
   readonly id: AgeId;
   readonly title: string;
   readonly subtitle: string;
-  readonly art: ArtId;
 }
 
+/** Diniy bo'lim bu yerda yo'q: tasdiqlangan matnlar tayyor bo'lguncha bolaga ko'rsatilmaydi (4-bosqich). */
 export const AGES: readonly AgeGroup[] = [
-  { id: '3-4', title: '3–4', subtitle: 'yoş', art: 'koptok' },
-  { id: '5', title: '5', subtitle: 'yoş', art: 'yulduz' },
-  { id: '6-7', title: '6–7', subtitle: 'yoş', art: 'kitob' },
-  { id: 'diniy', title: 'Diniy', subtitle: 'ota-ona bilan', art: 'tun' },
+  { id: '3-4', title: '3–4', subtitle: 'yoş' },
+  { id: '5', title: '5', subtitle: 'yoş' },
+  { id: '6-7', title: '6–7', subtitle: 'yoş' },
 ];
 
 export function isAgeId(v: string): v is AgeId {

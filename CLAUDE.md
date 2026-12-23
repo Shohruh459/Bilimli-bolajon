@@ -7,7 +7,8 @@
 3–7 yoshli bolalar uchun ta'limiy PWA. G'oya: **MUHABBAT → SHUKR → TAFAKKUR → ILM → AMAL**.
 Bola behuda o'yin emas, foydali va chiroyli mashg'ulot bilan band bo'ladi.
 
-Yosh guruhlari: **3–4**, **5**, **6–7** va **Diniy bo'lim** (ota-ona bilan birga).
+Yosh guruhlari: **3–4**, **5**, **6–7**. **Diniy bo'lim** (ota-ona bilan birga) tasdiqlangan matnlar
+tayyor bo'lguncha bolaga ko'rsatilmaydi (egasi qarori, 2026-12-23).
 
 ## Qat'iy qoidalar (buzilmaydi)
 
@@ -32,16 +33,19 @@ Yosh guruhlari: **3–4**, **5**, **6–7** va **Diniy bo'lim** (ota-ona bilan b
 
 ## Dizayn tokenlari (`src/styles/tokens.css`)
 
-| Token         | Rang      | Ishlatilishi          |
-| ------------- | --------- | --------------------- |
-| `--c-sky`     | `#4FB0E8` | 5 yosh urg'usi, theme |
-| `--c-sun`     | `#FFD23F` | asosiy CTA, yulduz    |
-| `--c-grass`   | `#6BCB77` | 6–7 yosh urg'usi      |
-| `--c-coral`   | `#FF6B6B` | 3–4 yosh urg'usi      |
-| `--c-cream`   | `#FFF8E7` | fon                   |
-| `--c-navy`    | `#1E2A47` | matn                  |
-| `--c-emerald` | `#2E7D5B` | diniy bo'lim          |
-| `--c-gold`    | `#C9A227` | diniy bo'lim urg'usi  |
+| Token         | Rang      | Ishlatilishi             |
+| ------------- | --------- | ------------------------ |
+| `--c-sky`     | `#4FB0E8` | 5 yosh urg'usi, theme    |
+| `--c-sun`     | `#FFD23F` | asosiy CTA, yulduz       |
+| `--c-grass`   | `#6BCB77` | 6–7 yosh urg'usi         |
+| `--c-coral`   | `#FF6B6B` | 3–4 yosh urg'usi         |
+| `--c-cream`   | `#FFF8E7` | fon                      |
+| `--c-navy`    | `#1E2A47` | matn                     |
+| `--c-emerald` | `#2E7D5B` | diniy bo'lim (4-bosqich) |
+| `--c-gold`    | `#C9A227` | diniy bo'lim urg'usi     |
+
+"Ilm boği" sahna ranglari: `--c-paper` `#FFFBEF` (tugma/yozuv foni), `--c-bog-osmon`, `--c-bog-och`, `--c-bog`;
+qolgani chizmalar ichida (`ui/garden-art.ts`). Krem fon o'rniga — osmon va tepaliklar.
 
 O'rgatiladigan "haqiqiy" ranglar (qizil, sariq, ko'k, yashil) alohida: `--learn-*` va `content/colors.ts`.
 
@@ -52,6 +56,8 @@ qayta yaratish: `scripts/build-yangi-harflar-font.py`). Tutuq ʼ (U+02BC) Nunito
 `nunito-okina-wght-normal.woff2` uni `’` glifi bilan chizadi (`scripts/build-okina-font.py`).
 Kirill qo'shish: `@fontsource-variable/nunito` dan `nunito-cyrillic-wght-normal.woff2` ni
 `src/assets/fonts/` ga ko'chirib, `src/styles/fonts.css` ga ikkinchi `@font-face` (kirill `unicode-range` bilan) qo'shish kifoya.
+**Baloo 2** (`--font-display`, OFL) — sarlavha, tugma va joy nomlari; ~20 KB, `scripts/build-baloo-font.py`.
+ʼ unda yo'q → Nunito'dan olinadi. O'yin ichidagi harf/raqamlar — Nunito (o'zgarmadi).
 **Amiri** (arabcha) — 4-bosqichda, faqat diniy bo'lim chunk'ida yuklanadi.
 
 **Orfografiya — YANGI ALIFBO** (O'RQ-1184, 2026-10-21 imzolangan, 2027-04-22 kuchga kiradi; egasi
@@ -69,18 +75,18 @@ index.html              # <!-- CSP --> o'rniga build paytida CSP meta qo'yiladi 
 src/
   main.ts               # kirish: himoya, app, SW
   app/app.ts            # qobiq: route → ekran; eski ekranni to'liq tozalaydi
-  app/router.ts         # #/ | #/yosh/<id> | #/oyin/<id> | #/sozlamalar
-  app/screens/          # start, home, age, game (lazy host + yakun), settings
+  app/router.ts         # #/ | #/yosh/<id> | #/oyin/<id> | #/nihol | #/sozlamalar
+  app/screens/          # start, choose-age (bir marta), garden (bosh ekran), nihol, game (lazy host + yakun), settings
   engine/               # audio, voice, sfx, animate, confetti, feedback, scope, storage, random, guard, pwa, game
-                        #   levels (daraja ochilishi), find-logic + find-game (umumiy "topish" o'yini),
+                        #   nihol (sof: suv → bosqich), levels (daraja ochilishi), find-logic + find-game (umumiy "topish" o'yini),
                         #   level-game (topishga tushmaydigan darajali o'yinlar qobig'i),
                         #   trace-logic (sof) + trace-pad (UI) — barmoq bilan chizish (Chiziqlar, Husnixat)
   games/<id>/           # har o'yin — alohida lazy chunk; logic.ts (sof, test qilinadi) + index.ts (UI)
                         #   + art.ts (o'yinga xos SVG'lar — bosh bundle'ga kirmaydi)
   games/registry.ts     # o'yinlar ro'yxati (meta + lazy import)
   content/              # BARCHA matnlar: phrases.ts (ovoz kalitlari), colors.ts, shapes.ts, animals.ts, sizes.ts, counting.ts,
-                        #   letters.ts (alifbo), numbers.ts (+ darajalar), ages.ts, diniy.ts
-  ui/                   # dom (h, svg), art (SVG rasmlar), icons, button, topbar, parent-gate, level-picker
+                        #   letters.ts (alifbo), numbers.ts (+ darajalar), ages.ts, garden.ts (bog'dagi joylar), diniy.ts
+  ui/                   # dom (h, svg), art (SVG rasmlar), garden-art + scene (bog' chizmalari va sahna), icons, button, topbar, parent-gate, level-picker
   styles/               # tokens.css, fonts.css, base.css, app.css (o'yin CSS — o'yin papkasida)
   assets/audio/uz/      # ovoz yozuvlari: <kalit>.mp3 (docs/OVOZLAR.md)
                         #   + tts.json — qaysi fayllar vaqtinchalik sun'iy ovoz (docs/TTS.md)
@@ -98,10 +104,20 @@ docs/                   # ROADMAP, DINIY-MATNLAR, OVOZLAR, TTS, ATTRIBUTIONS
   route o'zgarganda `app.ts` `scope.dispose()` + `stopVoice()` + `confetti().clear()` qiladi.
   Ekranlar `setTimeout`/`addEventListener` ni to'g'ridan-to'g'ri ishlatmaydi.
   Kerak bo'lsa keyin faqat ota-ona paneliga Preact (~4 KB).
+- **"Ilm boği"** (egasi tasdiqlagan yangi dizayn, 2026-12-23): menyu o'rniga bog'. `ui/scene.ts` —
+  360×640 "stage", ekranga sig'adi, pastga tayanadi; ortiqcha joyda osmon/tepalik davom etadi
+  (chizmalar y ≤ 640 dan chiqmaydi — e2e `expectNoOverflow`). Joylar: `content/garden.ts` (tugma ≥ 104 birlik,
+  ustma-ust emas — unit test), rasmi `PLACE_ART`. "Tez orada" kartalari yo'q.
+- **Maskot — do'ppili laylakcha** (quyosh osmonda). Bog'da eng kam yulduzli o'yin yonida turadi (`data-to`).
+- **Yosh** bir marta ota-ona tanlaydi (`settings.age`), keyin faqat Sozlamalarda. `#/yosh/<id>` havolasi
+  bog'ni ochadi, lekin saqlangan yoshni o'zgartirmaydi.
+- **Nihol** (`engine/nihol.ts`): har tugatilgan o'yin = 1 suv; 1/3/5/8/12-suvda bosqich, keyin yangi nihol,
+  o'sgan daraxtlar orqada qoladi. Qurimaydi, jarima yo'q. **Yulduz** — faqat darajalarni ochadi.
+  Suv tugagach `AMAL` iborasi — uyda bajariladigan kichik ish (diniy matn emas).
 - **Hash router** (`#/yosh/3-4`) — GitHub Pages'da 404 muammosi yo'q.
-- **Audio unlock:** birinchi ekran — katta "Boshlash ▶". Shu bosishda `AudioContext` yaratiladi/resume
+- **Audio unlock:** birinchi ekranda bitta katta tugma. Shu bosishda `AudioContext` yaratiladi/resume
   qilinadi. Holat `<html data-audio="locked|running">` da ko'rinadi (e2e tekshiradi).
-  Unlock bo'lmaguncha istalgan route start ekraniga tushadi, keyin so'ralgan route ochiladi.
+  Tugma yozuvi — "Boğga kir ▶". Unlock bo'lmaguncha istalgan route start ekraniga tushadi, keyin so'ralgan route ochiladi.
 - **Ovoz zanjiri** (`engine/voice.ts`): 1) `src/assets/audio/uz/<kalit>.mp3` (Web Audio orqali)
   → 2) qurilmada `uz` TTS ovozi bo'lsa — TTS → 3) **jim** (boshqa til ovozi ishlatilmaydi).
   Dev rejimida aytilishi kerak bo'lgan matn ekranda kichik yozuvda chiqadi (🔇/🔊 belgisi bilan).
@@ -186,7 +202,7 @@ docs/                   # ROADMAP, DINIY-MATNLAR, OVOZLAR, TTS, ATTRIBUTIONS
   harflar, strelkalar bilan) + Azizova/Uvarova "Yozuv daftari II qism" 2024 (infoedu.uz). Ö, Ğ yozma
   shakli daftarlarda bor; **Ş, Ç rasmiy yozma shakli 2027/28 darsliklari bilan chiqadi** — ungacha qo'shilmaydi.
 - **Uzun sarlavha** (≥ 8 harf) daraja ekranida kichikroq (`.screen-title.is-long`) — 360px ga sig'adi.
-- **Dizayn sayqali** alohida bosqich (ROADMAP). Hozircha funksional o'zgarishlarda dizaynni katta o'zgartirmaymiz.
+- **Yangi dizayn bosqichlari** — ROADMAP, "Ilm boği" bo'limi.
 
 ## Ovozlarni keshlash rejasi (keyinroq)
 
@@ -343,3 +359,10 @@ Pipe (`| grep`, `| tail`) ishlatilsa, exit kodi pipe'ning oxirgi buyrug'iniki bo
     qaytadigan chiziqlarda (a, n, m, u, p) sakrab ketmaydi (unit test: titrab yurish bilan).
   - Daraja ekrani 5+ darajada ikki ustun (`lp--grid`); 6–7 yosh endi "Tez orada" emas.
   - 29 ta yangi ibora (jami 271) — hali ovozsiz.
+
+- **0.10.0 — "Ilm boği": yangi dizayn, 1-bosqich, 2026-12-23**
+  - Bog' (bosh ekran), laylakcha maskot, nihol, yosh bir marta tanlanadi, Diniy bo'lim yashirildi.
+  - Baloo 2 sarlavha shrifti, yangi fon va ilova ikonkasi; daraja va o'yin ekranlari mantig'i o'zgarmadi.
+  - 10 ta yangi ibora (`nihol.*`, `amal.*`) — hali ovozsiz; `home.tanla`, `soon.tez-orada` olib tashlandi.
+  - Keyingisi (2-bosqich): Sanash va Hayvonlarni sahnaga ko'chirish, so'ng 3–5 bola bilan sinash.
+    Sinovgacha yangi o'yin qo'shilmaydi.

@@ -33,6 +33,26 @@
   unicode-range: U+011E-011F, U+015E-015F;
 }
 
+/* Sarlavhalar: Baloo 2 (OFL, Baloo2-OFL.txt) — kerakli belgilar, ~20 KB.
+   ʼ (U+02BC) unda yo'q — Nunito'dan olinadi. Yaratish: scripts/build-baloo-font.py */
+@font-face {
+  font-family: 'Baloo 2';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400 800;
+  src: url('../assets/fonts/baloo-2-lotin-wght-normal.woff2') format('woff2');
+  unicode-range: U+0020-007E, U+00B7, U+00C7, U+00D6-00D7, U+00E7, U+00F6, U+2013-2014, U+2026;
+}
+
+@font-face {
+  font-family: 'Baloo 2';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400 800;
+  src: url('../assets/fonts/baloo-2-yangi-harflar-wght-normal.woff2') format('woff2');
+  unicode-range: U+011E-011F, U+015E-015F;
+}
+
 /* Shrift yuklanguncha sakrash (layout shift) kamroq bo'lsin */
 @font-face {
   font-family: 'Nunito Fallback';

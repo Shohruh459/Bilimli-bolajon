@@ -2,6 +2,9 @@
  * Mahalliy saqlash (faqat shu qurilmada, hech qayerga yuborilmaydi).
  * localStorage mavjud bo'lmasa (private mode) — xotirada ishlaydi.
  */
+import { isAgeId, type AgeId } from '../content/ages';
+import { pour, type NiholState } from './nihol';
+
 const PREFIX = 'ilmli:v1:';
 const memory = new Map<string, string>();
 
@@ -38,6 +41,8 @@ function write(key: string, value: unknown): void {
 // --- Sozlamalar ---
 export interface Settings {
   sound: boolean;
+  /** Bola yoshi — ota-ona bir marta tanlaydi */
+  age?: AgeId;
 }
 
 const DEFAULT_SETTINGS: Settings = { sound: true };
@@ -52,6 +57,11 @@ export function updateSettings(patch: Partial<Settings>): Settings {
   write('settings', next);
   for (const fn of listeners) fn(next);
   return next;
+}
+
+export function getAge(): AgeId | null {
+  const age: unknown = getSettings().age;
+  return typeof age === 'string' && isAgeId(age) ? age : null;
 }
 
 export function onSettingsChange(fn: (s: Settings) => void): () => void {
@@ -83,6 +93,25 @@ export function addStar(gameId: string): number {
 
 export function resetProgress(): void {
   write('stars', {});
+  write('nihol', {});
+}
+
+// --- Nihol: har tugatilgan o'yin — 1 ta suv ---
+export function getNihol(): NiholState {
+  const raw = read<Partial<Record<keyof NiholState, unknown>> | null>('nihol', null);
+  const n = (v: unknown) => (typeof v === 'number' && v > 0 ? Math.floor(v) : 0);
+  return { water: n(raw?.water), used: n(raw?.used) };
+}
+
+export function addWater(): void {
+  const s = getNihol();
+  write('nihol', { ...s, water: s.water + 1 });
+}
+
+export function waterNihol(): NiholState {
+  const next = pour(getNihol());
+  write('nihol', next);
+  return next;
 }
 
 // --- Bir martalik belgilar (masalan "Tanishuv ochildi") ---

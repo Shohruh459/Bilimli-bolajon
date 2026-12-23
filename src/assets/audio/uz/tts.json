@@ -541,11 +541,6 @@
       "say": "Qara, u mana shu yerda!",
       "date": "2026-10-24"
     },
-    "home.tanla": {
-      "text": "Yoşingni tanla!",
-      "say": "Yoshingni tanla!",
-      "date": "2026-10-24"
-    },
     "juft.daraja-ochildi": {
       "text": "Yangi daraja oçildi! Endi kartalar köproq!",
       "say": "Yangi daraja ochildi! Endi kartalar ko'proq!",
@@ -929,11 +924,6 @@
     "shakllar.top.yulduz": {
       "text": "Yulduzni top!",
       "say": "Yulduzni top!",
-      "date": "2026-10-24"
-    },
-    "soon.tez-orada": {
-      "text": "Bu yerda tez orada yangi öyinlar böladi!",
-      "say": "Bu yerda tez orada yangi o'yinlar bo'ladi!",
       "date": "2026-10-24"
     },
     "start.salom": {

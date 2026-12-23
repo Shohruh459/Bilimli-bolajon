@@ -2,11 +2,11 @@ import { anim } from '../../engine/animate';
 import { finale } from '../../engine/feedback';
 import type { FinishInfo, GameApi } from '../../engine/game';
 import { sfx } from '../../engine/sfx';
-import { addStar } from '../../engine/storage';
+import { addStar, addWater } from '../../engine/storage';
 import { sayAll } from '../../engine/voice';
 import { findGame } from '../../games/registry';
-import { ART } from '../../ui/art';
 import { h, svg } from '../../ui/dom';
+import { CAN, STORK } from '../../ui/garden-art';
 import { ICONS } from '../../ui/icons';
 import type { ScreenCtx } from '../screen';
 
@@ -24,7 +24,7 @@ export async function gameScreen(
       ? app.go({ name: 'age', age: meta.age })
       : app.go({ name: 'game', id });
 
-  const loading = h('div', { class: 'loading', role: 'status' }, svg(ART.maskot));
+  const loading = h('div', { class: 'loading', role: 'status' }, svg(STORK));
   root.append(loading);
   anim.float(loading.firstElementChild as Element, 12, 900);
 
@@ -49,6 +49,7 @@ export async function gameScreen(
     open: (m) => app.go({ name: 'game', id, mode: m }),
     finish(info) {
       const stars = addStar(info?.starKey ?? meta.id);
+      addWater();
       root.replaceChildren();
       showFinish(
         root,
@@ -56,6 +57,7 @@ export async function gameScreen(
         info?.note,
         () => app.rerender(),
         back,
+        () => app.go({ name: 'nihol' }),
         (el, type, fn) => scope.on(el, type, fn),
       );
     },
@@ -69,6 +71,7 @@ function showFinish(
   note: FinishInfo['note'],
   replay: () => void,
   menu: () => void,
+  nihol: () => void,
   on: (el: HTMLElement, type: 'click', fn: () => void) => void,
 ): void {
   const star = h('div', { class: 'finish__star moves' }, svg(ICONS.star));
@@ -76,7 +79,7 @@ function showFinish(
     'button',
     {
       type: 'button',
-      class: 'btn btn--sun finish__btn',
+      class: 'btn finish__btn',
       'data-testid': 'replay',
       'aria-label': 'Yana öynaş',
     },
@@ -92,6 +95,16 @@ function showFinish(
     },
     svg(ICONS.home),
   );
+  const water = h(
+    'button',
+    {
+      type: 'button',
+      class: 'btn btn--sun finish__water',
+      'data-testid': 'finish-water',
+      'aria-label': 'Niholni suğoriş',
+    },
+    h('span', { class: 'moves' }, svg(CAN)),
+  );
   root.append(
     h(
       'section',
@@ -100,6 +113,7 @@ function showFinish(
       h('p', { class: 'finish__text' }, 'Barakalla!'),
       h('p', { class: 'finish__count' }, svg(ICONS.star), `× ${stars}`),
       note ? h('p', { class: 'finish__note', 'data-testid': 'finish-note' }, note.text) : null,
+      water,
       h('div', { class: 'finish__actions' }, toMenu, again),
     ),
   );
@@ -109,6 +123,11 @@ function showFinish(
   on(again, 'click', () => {
     sfx.tap();
     replay();
+  });
+  anim.hint(water.firstElementChild as Element);
+  on(water, 'click', () => {
+    sfx.tap();
+    nihol();
   });
   on(toMenu, 'click', () => {
     sfx.tap();

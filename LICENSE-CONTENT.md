@@ -6,14 +6,14 @@ Loyiha **kodi** MIT litsenziyasi ostida (`LICENSE`). Lekin quyidagi **kontent MI
 Uni egasining yozma ruxsatisiz nusxalash, tarqatish, o'zgartirish yoki boshqa loyihalarda
 (jumladan tijoriy) ishlatish mumkin emas.
 
-| Kontent                 | Qayerda                                                                                                |
-| ----------------------- | ------------------------------------------------------------------------------------------------------ |
-| Ovoz yozuvlari          | `src/assets/audio/**`                                                                                  |
-| Rasmlar (SVG chizmalar) | `src/ui/art.ts`, `src/games/**/art.ts` ichidagi SVG belgilashlar, `src/ui/icons.ts`, `public/icons/**` |
-| Kontent matnlari        | `src/content/**` (iboralar, rang/yosh nomlari, UI matnlari), `docs/OVOZLAR.md`                         |
-| Nom va brend            | "Ilmli Bolajon" nomi, maskot (tabassumli quyosh)                                                       |
+| Kontent                 | Qayerda                                                                                                                        |
+| ----------------------- | ------------------------------------------------------------------------------------------------------------------------------ |
+| Ovoz yozuvlari          | `src/assets/audio/**`                                                                                                          |
+| Rasmlar (SVG chizmalar) | `src/ui/art.ts`, `src/ui/garden-art.ts`, `src/games/**/art.ts` ichidagi SVG belgilashlar, `src/ui/icons.ts`, `public/icons/**` |
+| Kontent matnlari        | `src/content/**` (iboralar, rang/yosh nomlari, UI matnlari), `docs/OVOZLAR.md`                                                 |
+| Nom va brend            | "Ilmli Bolajon" nomi, maskot (do'ppili laylakcha)                                                                              |
 
-`src/ui/art.ts`, `src/games/**/art.ts` va `src/ui/icons.ts` fayllaridagi **dasturiy qism** (funksiyalar, tiplar) MIT
+`src/ui/art.ts`, `src/ui/garden-art.ts`, `src/games/**/art.ts` va `src/ui/icons.ts` fayllaridagi **dasturiy qism** (funksiyalar, tiplar) MIT
 ostida. Ulardagi **SVG chizmalarning o'zi** esa himoyalangan.
 
 ## Istisnolar
@@ -33,6 +33,8 @@ ostida. Ulardagi **SVG chizmalarning o'zi** esa himoyalangan.
 - **Nunito shrifti** (`src/assets/fonts/**`): SIL Open Font License 1.1 (`Nunito-OFL.txt`).
   `nunito-okina-wght-normal.woff2` va `nunito-yangi-harflar-wght-normal.woff2` (Ğ ğ Ş ş, latin-ext dan) ham
   shu litsenziya ostidagi qism/o'zgartirilgan versiyalar.
+- **Baloo 2 shrifti** (`src/assets/fonts/baloo-2-*`): SIL Open Font License 1.1 (`Baloo2-OFL.txt`),
+  faqat kerakli belgilar ajratilgan.
 - **npm paketlari**: har biri o'z litsenziyasi ostida.
 
 ## Ruxsat so'rash
@@ -47,4 +49,4 @@ illustrations and icons, content texts, and the "Ilmli Bolajon" name and mascot 
 © 2026 Shohruh459, **all rights reserved**, and may not be used without written permission.
 Religious texts belong to their respective sources. Temporary synthetic voice files listed in
 `src/assets/audio/uz/tts.json` were generated with the OmniVoice model (CC BY-NC, non-commercial
-use only; see `docs/ATTRIBUTIONS.md`). The Nunito font is under SIL OFL 1.1.
+use only; see `docs/ATTRIBUTIONS.md`). The Nunito and Baloo 2 fonts are under SIL OFL 1.1.

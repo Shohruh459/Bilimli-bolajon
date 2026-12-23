@@ -24,7 +24,7 @@ export function parentGateButton(scope: Scope, onPass: () => void, holdMs = HOLD
       'aria-label': 'Sozlamalar (kattalar uçun: 3 soniya bosib turing)',
       'data-testid': 'parent-gate',
     },
-    svg(ICONS.gear),
+    svg(ICONS.adults),
     ring,
   );
   const tip = h(

@@ -65,9 +65,16 @@
 - [ ] "Dam olish vaqti" eslatmasi (vaqt limiti)
 - [ ] Ovozlarni yosh bo'yicha offline saqlash (CLAUDE.md → keshlash rejasi)
 
-## Dizayn sayqali (alohida bosqich)
+## "Ilm boği" — yangi dizayn (hozirgi asosiy ish)
 
-Hozircha dizayn ataylab katta o'zgartirilmayapti — funksionallik birinchi. Bu bosqichda:
+- [x] 1. Uslub, laylakcha, bog' xaritasi, nihol, yoshni ota-ona bir marta tanlaydi
+- [ ] 2. Sanash (o'rik terish) va Hayvonlar (hovlida qidirish) sahnaga → **3–5 bola bilan sinov**
+- [ ] 3. Ranglar (gul ekish), Shakllar (uy qurish), Katta-kichik
+- [ ] 4. 5 yosh o'yinlari va yetishmayotgan ovozlar (`nihol.*`, `amal.*`, chiziqlar, husnixat)
+- [ ] 5. 6–7 yosh: bo'g'inlab o'qish, qo'shish-ayirish
+- [ ] 6. Diniy bo'lim — faqat egasi tasdiqlagan matnlar bilan
+
+## Dizayn sayqali
 
 - [ ] Umumiy vizual til: tipografiya shkalasi, bo'shliqlar, kartalar, soyalar bir xil tizimga
 - [ ] Ekranlar o'rtasida o'tish animatsiyalari (arzon telefonda 60fps saqlagan holda)

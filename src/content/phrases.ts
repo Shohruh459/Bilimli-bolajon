@@ -20,9 +20,21 @@ export interface Phrase {
 export const PHRASES = {
   // --- Umumiy ekranlar ---
   'start.salom': { text: 'Salom, bolajon! Kel, birga öynaymiz!', tone: 'quvnoq, iliq' },
-  'home.tanla': { text: 'Yoşingni tanla!', tone: 'mayin' },
   'menu.tanla': { text: 'Qaysi öyinni öynaymiz?', tone: 'qiziqtiruvchi' },
-  'soon.tez-orada': { text: 'Bu yerda tez orada yangi öyinlar böladi!', tone: 'sirli, quvnoq' },
+
+  // --- Nihol (o'yindan keyin sug'orish) ---
+  'nihol.suv-quy': { text: 'Niholingga suv quy!', tone: 'quvnoq' },
+  'nihol.osyapti': { text: 'Qara, niholing ösyapti!', tone: 'hayratli' },
+  'nihol.daraxt': { text: 'Kiçkina niholdan katta daraxt ösdi!', tone: 'hayratli, bayramona' },
+  'nihol.suv-kerak': { text: 'Niholga suv kerak. Kel, öynab suv yiğamiz!', tone: 'mayin' },
+
+  // --- Amal: ekrandan keyin uyda bajariladigan kichik yaxshi ish ---
+  'amal.gul': { text: 'Endi uyda: oyijon bilan gulga suv quy!', tone: 'iliq' },
+  'amal.oyinchoq': { text: 'Endi uyda: öyinçoqlaringni joyiga yiğ!', tone: 'iliq' },
+  'amal.dasturxon': { text: 'Endi uyda: dasturxon yozişga yordam ber!', tone: 'iliq' },
+  'amal.qol': { text: 'Endi uyda: ovqatdan oldin qölingni yuv!', tone: 'iliq' },
+  'amal.rahmat': { text: 'Endi uyda: oyijon va dadajonga rahmat ayt!', tone: 'iliq' },
+  'amal.dumaloq': { text: 'Endi uyda: uçta dumaloq narsa top!', tone: 'qiziqtiruvchi' },
 
   // --- Maqtov (toʻgʻri javob) ---
   'praise.barakalla': { text: 'Barakalla!', tone: 'xursand' },
@@ -432,3 +444,13 @@ export const ENCOURAGE: readonly PhraseKey[] = [
 export function phraseText(key: PhraseKey): string {
   return PHRASES[key].text;
 }
+
+/** Uydagi amallar — har sug'orishdan keyin navbati bilan. */
+export const AMAL: readonly PhraseKey[] = [
+  'amal.gul',
+  'amal.oyinchoq',
+  'amal.dasturxon',
+  'amal.qol',
+  'amal.rahmat',
+  'amal.dumaloq',
+];

@@ -57,7 +57,7 @@ export default defineConfig(({ command }) => ({
         scope: BASE_PATH,
         display: 'standalone',
         orientation: 'portrait',
-        background_color: '#FFF8E7',
+        background_color: '#BFE6F2',
         theme_color: '#4FB0E8',
         categories: ['education', 'kids'],
         icons: [
