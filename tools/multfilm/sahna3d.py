@@ -156,7 +156,7 @@ def unish():
             for _ in range(5): G.append((Q,rg.uniform(.25,1),b,e,rg.normal(0,1,3),rg.uniform(.13,.19),rg.uniform(0,.05)))
             if rg.random()<.36: O.append((Q,rg.uniform(.5,1),b,e,rg.uniform(.17,.225),rg.uniform(0,.06)))
     flw=mat('gul',(.98,.80,.84),.5,sss=.2,emit=((1,.7,.75),.12));ap=M_ap();av,af=ball(lambda u,v:sph(u,v,1-.06*np.exp(-(np.angle(np.exp(1j*u))/.16)**2)*np.sin(v)),24,16);ob={}
-    dk=danak_ob();dk.scale=[.30]*3;drop=mesh('dr',*ball(lambda u,v:sph(u,v),16,10),mat('sv',(.9,.97,1),0,trans=1));drops=[]
+    dk=danak_ob();dk.scale=[.30]*3;drop=mesh('dr',*ball(lambda u,v:sph(u,v),16,10),mat('sv',(.62,.84,.97),.08,emit=((.6,.85,1),.45),coat=1));drops=[]
     for q in range(26): o=bpy.data.objects.new('dr',drop.data);bpy.context.collection.objects.link(o);drops.append((o,rg.uniform(-.75,.75),rg.uniform(-.7,.5),rg.uniform(2.0,3.4),rg.uniform(.035,.06)))
     drop.hide_render=True;c=camera(35,5.6);z0=.2
     def pos(Q,t,g): # g — shoxning o'sgan qismi
@@ -168,7 +168,7 @@ def unish():
         ob[k]=mesh(k,*VF,m,old=ob.get(k));ob[k].hide_render=False
     def at(f):
         t=f/FPS;fall=np.clip((t-.25)/.55,0,1);dk.location=(0,0,2.3-(2.3-.18)*fall**2-.55*sm((t-.95)/.5));dk.rotation_euler=(.4+2*(1-fall),1.4,.4+3*(1-fall));dk.hide_render=t>1.6
-        for o,x,y,s,r in drops: q=(t-s)/.42;o.hide_render=not 0<q<1;o.location=(x*(1-.2*q),y,4.6-4.4*q*q);o.scale=(r*.8,r*.8,r*2.4)
+        for o,x,y,s,r in drops: q=(t-s)/.42;o.hide_render=not 0<q<1;o.location=(x*(1-.2*q),y,4.6-4.4*q*q);o.scale=(r*.6,r*.6,r*1.9)
         dry.inputs['Roughness'].default_value=.95-.4*sm((t-2.2)/1);g=0
         if t>3.5: g=.115*sm((t-3.5)/1.6)+.985*sm((t-4.9)/5.0)
         sc=.34+.66*sm((g-.05)/.7);V=[];LL=[];wind=lambda p:np.array([.05*math.sin(t*2+p[2]*.7),.02*math.sin(t*2.7+p[0]),0])*min(1,p[2]*sc/3)

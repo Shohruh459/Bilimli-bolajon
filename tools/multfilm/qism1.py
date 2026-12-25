@@ -12,9 +12,9 @@ V=json.load(open(D+'ovoz/vaqt.json'))
 NOM=dict(yusuf='Yusuf',maryam='Maryam',ona='Ona',hammasi='Hammasi');RANG=dict(yusuf=(46,125,91),maryam=(214,84,132),ona=(126,87,194),hammasi=(201,130,20))
 TXT={i:v['matn'].replace('de-en-ka','DNK').replace('Sir... mana','Sir mana').replace('Balki, ','Balki ') for i,v in V.items()}
 # (nom, davomiyligi, [(boshlanishi, replika)], [(boshi, oxiri, kim, matn)] — faqat yozuv, o'tish soniyasi)
-S=[('sarlavha',5.4,[],[],0),('suv',4.2,[],[],.5),('toxta',4.0,[(.45,'y1')],[],0),('meva',4.9,[(1.3,'y2')],[],.25),('ranglidir',2.7,[(.6,'m1')],[],.25),('momiq',3.7,[],[],0),('tiniq',3.6,[(.6,'y3')],[],0),
+S=[('sarlavha',5.4,[],[],0),('suv',4.2,[],[],.5),('toxta',4.0,[(.45,'y1')],[],0),('meva',4.9,[(1.3,'y2')],[],.25),('ranglidir',2.7,[(.6,'m1')],[],0),('momiq',3.7,[],[],0),('tiniq',3.6,[(.6,'y3')],[],0),
 ('tuproq',2.9,[(.6,'m2')],[],0),('ona',5.4,[(.6,'o1'),(3.45,'o2')],[],0),('danak',4.9,[(1.5,'y4')],[],.35),('dnk',10.3,[(.9,'o3'),(4.5,'o4')],[],.5),('chiqmas',4.0,[(.6,'m3')],[],.4),('kim',3.7,[(.7,'y5')],[],0),
-('jimlik',4.0,[],[],.4),('alloh',6.0,[],[(.8,5.6,'ona',"Alloh taolo. Anorni ham, Momiqni ham, sizni ham U yaratgan.")],.4),('unish',12.4,[(5.0,'y6'),(7.7,'o5')],[],.5),('xayr',7.6,[(2.9,'m4')],[(.4,2.4,'hammasi',"Alhamdulillah!")],.4),('kattalar',8.0,[],[],.5)]
+('jimlik',4.0,[],[],.4),('alloh',6.0,[],[(.8,5.6,'ona',"Alloh taolo. Anorni ham, Momiqni ham, sizni ham U yaratgan.")],.4),('unish',12.7,[(6.9,'y6'),(9.7,'o5')],[],.5),('xayr',7.6,[(2.9,'m4')],[(.4,2.4,'hammasi',"Alhamdulillah!")],.4),('kattalar',8.0,[],[],.5)]
 T0=[];t=0
 for s in S: T0.append(t);t+=s[1]
 DUR=t;N=int(DUR*FPS)
@@ -41,13 +41,13 @@ def jon(names,t,g,tg,ko=.9): # hamma qahramonga tabiiy harakat; t — sahna, tg 
         if g and g[0]==n: a.update(o=g[1],wd=g[2]);a['ang']+=ko*(1.5*math.sin(t*4.3)+1.2*g[1]);a['dy']+=ko*1.8*math.sin(t*5.1)*g[1]
         A[n]=a
     return A
-R=lru_cache(None)(lambda n,dof=0,K=2:Rasm(n,dof=dof,K=K))
+R=lru_cache(2)(lambda n,dof=0,K=2:Rasm(n,dof=dof,K=K))
 ez=lambda a,b,x:a+(b-a)*float(sm(x))
 def cam(a,b,x): return tuple(ez(p,q,x) for p,q in zip(a,b))
 @lru_cache(None)
 def oqim():
     m=np.zeros((941,1672),np.float32);cv2.fillPoly(m,[np.array([(1262,660),(1312,676),(1296,800),(1160,800)])],1.);return cv2.GaussianBlur(m,(0,0),7)
-@lru_cache(None)
+@lru_cache(2)
 def f3(n,i):
     p=lambda j:D+f'3d/{n}_{j:04d}.png';L=dict(meva=132,danak=120,dnk=250,unish=300)[n];i=min(i,L-1)
     rd=lambda j:cv2.resize(cv2.imread(p(j)),(W,H),interpolation=cv2.INTER_CUBIC)
@@ -146,6 +146,6 @@ if __name__=='__main__':
         with Pool(3) as p: F=p.map(frame,[int(float(a)*FPS) for a in sys.argv[2:]])
         F=[cv2.resize(f,(800,450),interpolation=3) for f in F];F+=[F[0]*0]*(-len(F)%3);cv2.imwrite(D+'tekshiruv.jpg',np.vstack([np.hstack(F[i:i+3]) for i in range(0,len(F),3)]));print('uzunlik',round(DUR,1),[ (s[0],round(a,1)) for s,a in zip(S,T0)]);sys.exit()
     P=subprocess.Popen(['ffmpeg','-y','-v','error','-f','rawvideo','-pix_fmt','bgr24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-i',D+'aralash.wav','-c:v','libx264','-crf','17','-preset','medium','-pix_fmt','yuv420p','-c:a','aac','-b:a','192k','-shortest','-movflags','+faststart',D+'qism1.mp4'],stdin=subprocess.PIPE)
-    with Pool(4) as q:
-        for f in q.imap(raw,range(N),chunksize=12):P.stdin.write(f)
+    with Pool(3) as q:
+        for f in q.imap(raw,range(N),chunksize=8):P.stdin.write(f)
     P.stdin.close();print(P.wait(),N)
