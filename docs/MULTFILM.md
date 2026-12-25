@@ -96,6 +96,27 @@ python3 -m venv .multfilm-work/venv
 
 `SHRIFT.woff2` — `@fontsource-variable/baloo-2` dagi `baloo-2-latin-wght-normal.woff2`.
 
+### 1-qism qanday yig'iladi
+
+| Fayl          | Vazifasi                                                                  |
+| ------------- | ------------------------------------------------------------------------- |
+| `siluet.py`   | rasmdagi qahramonni fondan ajratadi (`img/m<raqam>.png`)                  |
+| `qahramon.py` | rasmni jonlantiradi: og'iz, ko'z yumish, bosh, qo'l, barg, suv            |
+| `sahna3d.py`  | 3D sahnalar (Blender `bpy`): `meva`, `danak`, `dnk`, `unish`              |
+| `render.sh`   | hamma 3D kadrni chizadi; to'xtasa, davomidan boshlaydi                    |
+| `ovozlar.py`  | vaqtinchalik sun'iy ovozlar (`ovoz/`); jonli ovoz shu nom bilan qo'yiladi |
+| `aralash.py`  | tabiat foni, suv, aksa va ovozlar aralashmasi (musiqasiz)                 |
+| `qism1.py`    | montaj va yozuvlar; `s 12.5 30` — tekshiruv kadrlari                      |
+
+Tartib: `siluet` → `render.sh` va `ovozlar` → `aralash` → `qism1`. Papka `MULTFILM_DIR` orqali beriladi.
+
+Tajribadan:
+
+- Avval og'iz, keyin ko'z chiziladi: aks holda og'iz qatlami yumilgan ko'zni qayta ochib qo'yadi.
+- 3D da "AgX" ranglarni yuvib yuboradi; "Khronos PBR Neutral" rasmlar bilan mos tushadi.
+- Avval juft kadrlar chiziladi; toqlari yetishmasa, montaj ularni optik oqim bilan to'ldiradi.
+- Alloh haqidagi gap, "Alhamdulillah", oyat va hadis sun'iy ovozda aytilmaydi: qoralamada faqat yozuv turadi.
+
 **Rasm va videolar repoda yo'q** (`.multfilm-work/` git'ga kirmaydi): repo public, huquqi va pullik reja hal bo'lmagan.
 Asl rasmlarni egasi o'zida saqlaydi va yangi sessiyada qayta yuklaydi. Nomlari: `yusuf.jpg`, `kadr-1…8.jpg`.
 

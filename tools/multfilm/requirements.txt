@@ -2,3 +2,8 @@ numpy
 opencv-python-headless
 pillow
 fonttools[woff]
+scipy
+rembg
+onnxruntime
+edge-tts
+bpy
