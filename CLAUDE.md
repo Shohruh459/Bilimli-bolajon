@@ -132,7 +132,7 @@ docs/                   # ROADMAP, DINIY-MATNLAR, OVOZLAR, TTS, ATTRIBUTIONS, MU
 - **Maqtov/rag'bat iboralari** — hammasi `src/content/phrases.ts` da, bitta ro'yxatda.
 - **Rasmlar** — o'zimiz yasagan 3D WebP (`src/assets/rasm/`) va inline SVG (ikonlar, hali o'tkazilmagan o'yinlar);
   o'yinga xos — `src/games/<id>/art.ts` (lazy chunk). Stock rasm yo'q.
-  Oq predmetlar to'q kontur (`--c-navy`) bilan, qora predmetlar yorug' detallar bilan chiziladi —
+  Oq predmetlar yupqa ko'kish kontur (`siq.py`) bilan, qora predmetlar yorug' detallar bilan chiziladi —
   oq kartada ham, krem fonda ham ko'rinsin. Oq rang namunasi: `LearnColor.light` → kontur.
 - **Animatsiya nishoni:** tugmaning o'zi emas, ichidagi `.art` — aks holda `fill: forwards`
   tugmaning `:active` bosilish effektini bosib qoladi.
