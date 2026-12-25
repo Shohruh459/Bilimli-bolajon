@@ -46,6 +46,8 @@ o'rikka sarg'ish rangni karotinoid beradi.
 
 ## Ustozga savollar
 
+Tekshirishga beriladigan to'liq varaq (tarjima matnlari bilan): [USTOZGA.md](USTOZGA.md).
+
 Quyidagi joylar AI xotirasidan, **tekshirilmagan taklif**. Matnni ustoz tasdiqlangan tarjimadan beradi.
 
 | Sahna      | Taklif qilingan joy | Mavzusi                                        | Holat          |

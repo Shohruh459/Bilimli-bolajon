@@ -5,9 +5,15 @@
 
 ## Holat
 
-| Qism | Nomi                                                 | Ssenariy       | Dalillar       | Rasmlar       | Ovoz | Video          |
-| ---- | ---------------------------------------------------- | -------------- | -------------- | ------------- | ---- | -------------- |
-| 1    | [Bitta suv, ming xil meva](multfilm/01-bitta-suv.md) | egasiga ma'qul | TASDIQLANMAGAN | qisman tayyor | yo'q | faqat sinovlar |
+| Qism | Nomi                                                                      | Ssenariy       | Dalillar    | Rasmlar | Ovoz              | Video    |
+| ---- | ------------------------------------------------------------------------- | -------------- | ----------- | ------- | ----------------- | -------- |
+| 1    | [Bitta suv, ming xil meva](multfilm/01-bitta-suv.md)                      | egasiga ma'qul | TEKSHIRUVDA | bor     | qoralama (sun'iy) | qoralama |
+| 2    | [Momiq nega jim?](multfilm/02-momiq-chanqadi.md) (3–4 yosh)               | qoralama       | TEKSHIRUVDA | yo'q    | yo'q              | yo'q     |
+| 3    | [Ko'rinmas mehmonlar](multfilm/03-korinmas-mehmonlar.md) (3–4 yosh)       | qoralama       | TEKSHIRUVDA | yo'q    | yo'q              | yo'q     |
+| 4    | [Bir qoshiq asalning siri](multfilm/04-asal-siri.md) (5 yosh)             | qoralama       | TEKSHIRUVDA | yo'q    | yo'q              | yo'q     |
+| 5    | [Quyosh qayerga ketdi?](multfilm/05-quyosh-qayerga-ketdi.md) (5 yosh)     | qoralama       | TEKSHIRUVDA | yo'q    | yo'q              | yo'q     |
+| 6    | [Mitti nega yiqilmaydi?](multfilm/06-mitti-nega-yiqilmaydi.md) (6–7 yosh) | qoralama       | TEKSHIRUVDA | yo'q    | yo'q              | yo'q     |
+| 7    | [Eng birinchi ovoz](multfilm/07-birinchi-ovoz.md) (6–7 yosh)              | qoralama       | TEKSHIRUVDA | yo'q    | yo'q              | yo'q     |
 
 ## Qarorlar
 
@@ -35,8 +41,9 @@ Eski muqovadagi ko'rinish (oq do'ppi, yashil nimcha, ko'k qush) ishlatilmaydi.
 
 ## Diniy matn qoidasi
 
-1. Oyat, hadis, duo matni va tarjimasini AI **yozmaydi**. Ssenariyda `[OYAT — TASDIQLANMAGAN]` turadi.
-   AI faqat tekshirish uchun manba joyini taklif qilishi mumkin; u ham ustoz tasdig'isiz ishlatilmaydi.
+1. Oyat, hadis, duo matnini AI **to'qimaydi**. Egasi qarori (2026-12-25): o'zbekcha qoralama tayyorlanadi, egasi uni
+   masjid yoki diniy idoraga tekshirtiradi → [multfilm/USTOZGA.md](multfilm/USTOZGA.md). Oyat tarjimasi nashr etilgan
+   tarjimadan aynan olinadi; hadisning faqat qisqa mazmuni yoziladi. Tasdiqqacha ular videoga ham, ilovaga ham kirmaydi.
 2. Matnni egasi ustoz tasdiqlagan manbadan kiritadi → `docs/DINIY-MATNLAR.md` jarayoni.
 3. Ilmiy izoh oyatning tafsiri sifatida emas, yonma-yon, tafakkur sifatida beriladi.
 4. Oyat, hadis, duo sun'iy ovoz bilan o'qitilmaydi. Alloh haqidagi gaplarni ham jonli odam o'qishi tavsiya etiladi.
