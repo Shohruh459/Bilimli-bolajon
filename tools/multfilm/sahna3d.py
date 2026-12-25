@@ -108,7 +108,7 @@ def danak():
     a=fruit_apricot(M_ap());a.location=(2.7,2.7,1.15);a.scale=[1.2]*3;a.rotation_euler=(.3,.2,-1.1);c=camera(58,2.0)
     def at(f): k=sm(f/118);look(c,(-1.6+1.4*k,-8.6+5.6*k,3.2-1.2*k),(.35-.35*k,.1,.75-.22*k),None);c.data.dof.focus_distance=float(np.linalg.norm(np.array(c.location)-[0,-.3,.6]))
     return at
-def lathe(P,k=72): # (r,z) profil -> aylanma sirt
+def lathe(P,k=160): # (r,z) profil -> aylanma sirt
     P=np.asarray(P,float);a=np.linspace(0,2*np.pi,k,endpoint=False);V=np.stack([P[:,:1]*np.cos(a),P[:,:1]*np.sin(a),np.repeat(P[:,1:],k,1)],-1).reshape(-1,3);i,j=np.meshgrid(np.arange(k),np.arange(len(P)-1));q=j*k+i;w=j*k+(i+1)%k;return V,np.stack([q,w,w+k,q+k],-1).reshape(-1,4)
 def stakan(): # tiniq suvli stakan; suv rangsizligi ko'rinsin deb orqada mevalar turadi
     danak();[bpy.data.objects.remove(o) for o in list(bpy.data.objects) if o.name.startswith(('danak','orik','c','barg','fruit','ap')) or o.type=='CAMERA'];c=bpy.context.scene.cycles;c.max_bounces=10;c.transmission_bounces=10;c.transparent_max_bounces=8;c.glossy_bounces=4
@@ -118,7 +118,7 @@ def stakan(): # tiniq suvli stakan; suv rangsizligi ko'rinsin deb orqada mevalar
     a=fruit_apricot(M_ap());a.location=(2.35,1.7,1.0);a.scale=[1.05]*3;a.rotation_euler=(.3,.2,-1.1);p=fruit_pom(M_pom(),mat('toj',(.55,.05,.03),.5,noise=(4,(.75,.25,.08),.4,.8)));p.location=(-2.35,1.9,1.12);p.rotation_euler=(2.5,.5,.3);p.scale=[1.1]*3
     rg=np.random.default_rng(3);bunch(np.array([(-3.9,1.0,.12),(-3.2,.9,.16),(3.5,.7,.12),(4.2,.6,.12)]),6,rg,1.0,1.4,leafmat('b3',(.06,.2,.03),(.15,.36,.05)));nl=bpy.data.materials['b3'];nv=np.stack([np.linspace(-.75,.65,30),np.full(30,1.75),.10+1.55*np.linspace(0,1,30)**1.1],-1);mesh('shox',*tube(nv,np.linspace(.04,.015,30)),mat('nv',(.16,.12,.04),.8));q=np.arange(4,30,3);sg=np.where(np.arange(len(q))%2,1,-1);mesh('barg',*leaves(nv[q],np.stack([sg*.9,0*sg-.1,.45+0*sg],-1),np.tile([0,-1,.35],(len(q),1)),np.full(len(q),.62),.34),nl);cm=camera(50,3.2);st={}
     def at(f):
-        t=f/FPS;R=.892;h=1.95+.018*np.sin(r*15-t*5)*(1-r*.6);P=[(.001,.186),(.757,.186),(.80,.23),(R-.008,1.95)]+[(max(.001,x*(R-.01)),z) for x,z in zip(r[::-1],h[::-1])]
+        t=f/FPS;R=.850;h=1.95+.014*np.sin(r*15-t*5)*(1-r)**.5;P=[(.001,.20),(.72,.20),(.77,.25)]+[(.77+(R-.77)*q,.25+1.70*q) for q in np.linspace(.1,1,8)]+[(max(.001,x*R),z) for x,z in zip(r[::-1][1:],h[::-1][1:])] # devorga tegmaydi: tegsa sinish kadrdan kadrga sakraydi
         st['w']=mesh('sv',*lathe(P),w,old=st.get('w'));st['w'].visible_shadow=False;k=sm(t/5.4);look(cm,(-.9+1.5*k,-9.2+1.8*k,2.3-.1*k),(0,0,1.32),9.2-1.8*k)
     return at
 def orik(): # shaffof fonda bitta o'rik ("xat" ichidagi rasm)
