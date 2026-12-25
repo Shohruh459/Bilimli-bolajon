@@ -1,48 +1,28 @@
 # 1-qism. Bitta suv, ming xil meva
 
-Holat: ssenariy egasiga ma'qul; oyat va hadis **TASDIQLANMAGAN** — ustoz tekshiradi. 3–3,5 daqiqa.
+Holat: ssenariy egasiga ma'qul; oyat va hadis **TASDIQLANMAGAN** — ustoz tekshiradi. Taxminan 2 daqiqa, 4–7 yosh.
 
 ## Ssenariy
 
-**1. Jumboq.** _Ona bitta chelakdan anorga ham, o'rikka ham, gulga ham suv quyadi._
+Soddalashtirilgan matn (egasi 2026-12-25 da tasdiqladi).
 
-- **Yusuf:** To'xtang! Hammasi bitta suv ichdi-ku. Nega anor qizil, o'rik sariq?
-- **Maryam:** Balki suv rangli-dir?
-- _Momiq chelakka qaraydi, burni ho'l bo'ladi, aksiradi._
-- **Yusuf:** Yo'q, suv tiniq ekan!
+| #   | Kadr                         | Gap                                                                                                     | Soniya |
+| --- | ---------------------------- | ------------------------------------------------------------------------------------------------------- | ------ |
+| 1   | Hovli, Mitti uchadi          | Sarlavha                                                                                                | 6      |
+| 2   | Ona gul sug'oradi            | **Yusuf:** Hammasi bitta suv ichyapti!                                                                  | 9      |
+| 3   | Anor va o'rik                | **Yusuf:** Nega anor qizil, o'rik sariq?                                                                | 8      |
+| 4   | Stakanda tiniq suv           | **Maryam:** Balki suvi ranglidir? **Yusuf:** Yo'q. Suvning rangi yo'q.                                  | 11     |
+| 5   | Ona va bolalar, bitta kadr   | **Maryam:** Unda nega har xil? **Ona:** Siri urug'ida.                                                  | 10     |
+| 6   | Danak                        | **Ona:** Mana bu danak. O'rikning urug'i.                                                               | 8      |
+| 7   | Danak ichi, "xat"da o'rik    | **Ona:** Ichida kichkina xat bor. Unda: sen o'rik bo'lasan, deb yozilgan.                               | 12     |
+| 8   | Yusuf yaqindan               | **Yusuf:** Bu xatni kim yozgan?                                                                         | 6      |
+| 9   | Mitti gulli shoxda           | Jimlik: tomoshabin bola o'zi javob beradi                                                               | 4,5    |
+| 10  | Ona va bolalar               | **Ona:** Alloh taolo. Anorni ham, Momiqni ham, sizni ham U yaratgan. `[OYAT — TASDIQLANMAGAN]`          | 8      |
+| 11  | Danak ekiladi, daraxt o'sadi | **Maryam:** Kelinglar, ekamiz! **Ona:** Mevasini biz ham, qushlar ham yeydi. `[HADIS — TASDIQLANMAGAN]` | 17     |
+| 12  | Hammasi qo'l silkitadi       | **Ona:** Suv bitta, urug'i har xil. **Maryam:** Siz ham bitta urug' eking!                              | 11     |
+| 13  | Kattalar uchun (yozuv)       | "Xat" — DNK haqidagi o'xshatish; anorda antotsian, o'rikda karotinoid; manbalar                         | 10     |
 
-**2. Izlanish.**
-
-- **Maryam:** Balki tuprog'i boshqadir?
-- **Ona:** Tuproq ham bitta, quyosh ham bitta. Sir mana bu yerda.
-- _Ona kaftida mitti danakni ko'rsatadi._
-- **Yusuf:** Shu kichkina narsadami?!
-
-**3. Ilm.**
-
-- **Ona:** Har urug' ichida ko'zga ko'rinmas yo'riqnoma bor. Olimlar uni DNK deydi. Unda yozilgan: "Sen o'rik bo'lasan".
-- **Maryam:** Shuning uchun o'rikdan anor chiqmas ekan-da!
-
-**4. Eng katta savol.**
-
-- **Yusuf:** Unda bu yo'riqnomani kim yaratgan?
-- _Jimlik, 3 soniya: tomoshabin bola o'zi javob beradi._
-- **Ona:** Alloh taolo. Anorni ham, Momiqni ham, sizni ham U yaratgan.
-- `[OYAT — TASDIQLANMAGAN]`
-
-**5. Amal.** _Bolalar danak ekadi, Mitti tomosha qiladi._
-
-- **Yusuf:** Bu daraxtning mevasini kim yeydi?
-- **Ona:** Biz ham, qo'shnilar ham, qushlar ham.
-- `[HADIS — TASDIQLANMAGAN]`
-- **Hammasi:** Alhamdulillah!
-
-**6. Vazifa.**
-
-- **Maryam:** Siz ham bitta urug' eking. Nima chiqarkin?
-
-**Kattalar uchun, 15 soniya (yozuv):** oyat va hadis manbasi; ilmiy izoh: anorga qizil rangni antotsian,
-o'rikka sarg'ish rangni karotinoid beradi.
+**Sinov:** ssenariyni bilmagan bolaga ko'rsating va so'rang: "Nega mevalar har xil ekan?" Kutilgan javob: urug'i har xil.
 
 ## Ustozga savollar
 
@@ -57,8 +37,9 @@ Quyidagi joylar AI xotirasidan, **tekshirilmagan taklif**. Matnni ustoz tasdiqla
 | 5          | Buxoriy va Muslim   | ekilgan daraxtdan yeyilsa, ekkanga sadaqa      | TASDIQLANMAGAN |
 
 1. Oyat va hadis joyi to'g'rimi, qaysi tarjimadan olamiz?
-2. DNK haqidagi izohni oyat yonida, tafakkur sifatida berish to'g'rimi?
-3. Onaning "Alloh taolo. Anorni ham, Momiqni ham, sizni ham U yaratgan" gapi shu holicha to'g'rimi?
+2. "Bu xatni kim yozgan?" — "Alloh taolo": shunday o'xshatish joizmi yoki "kim yaratgan?" to'g'riroqmi?
+3. DNK haqidagi izohni oyat yonida, tafakkur sifatida berish to'g'rimi?
+4. Onaning "Alloh taolo. Anorni ham, Momiqni ham, sizni ham U yaratgan" gapi shu holicha to'g'rimi?
 
 ## Kerakli rasmlar
 

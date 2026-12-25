@@ -7,7 +7,7 @@
 
 ## 1-qism. Bitta suv, ming xil meva
 
-Bolalar bitta suvdan har xil meva chiqishiga hayron bo'ladi. Ona danakni ko'rsatib, uning ichidagi “yo'riqnoma” (DNK) haqida aytadi. Oxirida danak ekishadi.
+Bolalar bitta suvdan har xil meva chiqishiga hayron bo'ladi. Ona danakni ko'rsatib, “ichida kichkina xat bor, unda: sen o'rik bo'lasan, deb yozilgan” deydi (bu DNK haqidagi o'xshatish). Oxirida danak ekishadi.
 
 - **Ra'd surasi, 4-oyat** (Shayx Muhammad Sodiq Muhammad Yusuf tarjimasi): «Ва ер юзида қўшни бўлаклар бор. Шунингдек, узумлар, боғлар, экинзорлар, шохлаган ва шохламаган хурмолар бўлиб, бир хил сув ила суғориладилар ва уларнинг баъзиларининг мевасини баъзилариникидан афзал қилурмиз. Бунда, албатта, ақл ишлатувчи қавмлар учун оят-белгилар бордир.»
 - **Muqobil: Zumar surasi, 62-oyat** (Shayx Muhammad Sodiq Muhammad Yusuf tarjimasi): «Аллоҳ ҳар бир нарсанинг яратгувчисидир. Ва У ҳар бир нарсага вакилдир.»
@@ -15,8 +15,9 @@ Bolalar bitta suvdan har xil meva chiqishiga hayron bo'ladi. Ona danakni ko'rsat
 
 Savollar:
 
-1. DNK haqidagi izohni oyat yonida, tafsir sifatida emas, tafakkur sifatida berish joizmi?
-2. Onaning gapi: “Alloh taolo. Anorni ham, Momiqni ham, sizni ham U yaratgan.” Shu holicha to'g'rimi?
+1. Yusuf so'raydi: “Bu xatni kim yozgan?” Javob: “Alloh taolo.” Kichik bolalar uchun shunday o'xshatish joizmi yoki “kim yaratgan?” deyish to'g'riroqmi?
+2. DNK haqidagi izohni oyat yonida, tafsir sifatida emas, tafakkur sifatida berish joizmi?
+3. Onaning gapi: “Alloh taolo. Anorni ham, Momiqni ham, sizni ham U yaratgan.” Shu holicha to'g'rimi?
 
 ## 2-qism. Momiq nega jim?
 

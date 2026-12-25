@@ -5,7 +5,7 @@ Fon — .multfilm-work/img/8.png (hovli), xira. Kadrlar: .multfilm-work/3d/<sahn
 import math,os,sys
 import bpy,cv2,numpy as np
 D=os.path.abspath(os.environ.get('MULTFILM_DIR','.multfilm-work'))+'/';OUT=D+'3d/';os.makedirs(OUT,exist_ok=True)
-LEN=dict(meva=132,danak=120,dnk=250,unish=300);FPS=24
+LEN=dict(stakan=132,orik=1,meva=132,danak=120,dnk=250,unish=300);FPS=24
 sm=lambda x:float(np.clip(x,0,1)**2*(3-2*np.clip(x,0,1)))
 def reset(spp,sc,thr):
     bpy.ops.wm.read_factory_settings(use_empty=True);s=bpy.context.scene;s.render.engine='CYCLES';c=s.cycles;c.samples=spp;c.use_denoising=True;c.denoiser='OPENIMAGEDENOISE';c.max_bounces=3;c.diffuse_bounces=1;c.glossy_bounces=2;c.transmission_bounces=2;c.transparent_max_bounces=4;c.use_adaptive_sampling=True;c.adaptive_threshold=.05;c.caustics_reflective=c.caustics_refractive=False;c.sample_clamp_indirect=4
@@ -108,6 +108,23 @@ def danak():
     a=fruit_apricot(M_ap());a.location=(2.7,2.7,1.15);a.scale=[1.2]*3;a.rotation_euler=(.3,.2,-1.1);c=camera(58,2.0)
     def at(f): k=sm(f/118);look(c,(-1.6+1.4*k,-8.6+5.6*k,3.2-1.2*k),(.35-.35*k,.1,.75-.22*k),None);c.data.dof.focus_distance=float(np.linalg.norm(np.array(c.location)-[0,-.3,.6]))
     return at
+def lathe(P,k=72): # (r,z) profil -> aylanma sirt
+    P=np.asarray(P,float);a=np.linspace(0,2*np.pi,k,endpoint=False);V=np.stack([P[:,:1]*np.cos(a),P[:,:1]*np.sin(a),np.repeat(P[:,1:],k,1)],-1).reshape(-1,3);i,j=np.meshgrid(np.arange(k),np.arange(len(P)-1));q=j*k+i;w=j*k+(i+1)%k;return V,np.stack([q,w,w+k,q+k],-1).reshape(-1,4)
+def stakan(): # tiniq suvli stakan; suv rangsizligi ko'rinsin deb orqada mevalar turadi
+    danak();[bpy.data.objects.remove(o) for o in list(bpy.data.objects) if o.name.startswith(('danak','orik','c','barg','fruit','ap')) or o.type=='CAMERA'];c=bpy.context.scene.cycles;c.max_bounces=10;c.transmission_bounces=10;c.transparent_max_bounces=8;c.glossy_bounces=4
+    g=mat('shisha',(1,1,1),0,trans=1);g.node_tree.nodes['Principled BSDF'].inputs['IOR'].default_value=1.45;w=mat('suv',(.96,.99,1),0,trans=1);w.node_tree.nodes['Principled BSDF'].inputs['IOR'].default_value=1.09;cl=mat('mato',(.86,.85,.80),.9,bump=(60,.25,.02));mesh('mato',[(-16,-6,.012),(16,-6,.012),(16,7,.012),(-16,7,.012)],[[0,1,2,3]],cl)
+    o=mesh('stk',*lathe([(.001,.0),(.80,.0),(.86,.05),(.95,2.6),(.97,2.66),(.93,2.66),(.90,2.6),(.80,.22),(.76,.18),(.001,.18)]),g);o.visible_shadow=False
+    r=np.linspace(.001,1,26)
+    a=fruit_apricot(M_ap());a.location=(2.35,1.7,1.0);a.scale=[1.05]*3;a.rotation_euler=(.3,.2,-1.1);p=fruit_pom(M_pom(),mat('toj',(.55,.05,.03),.5,noise=(4,(.75,.25,.08),.4,.8)));p.location=(-2.35,1.9,1.12);p.rotation_euler=(2.5,.5,.3);p.scale=[1.1]*3
+    rg=np.random.default_rng(3);bunch(np.array([(-3.9,1.0,.12),(-3.2,.9,.16),(3.5,.7,.12),(4.2,.6,.12)]),6,rg,1.0,1.4,leafmat('b3',(.06,.2,.03),(.15,.36,.05)));nl=bpy.data.materials['b3'];nv=np.stack([np.linspace(-.75,.65,30),np.full(30,1.75),.10+1.55*np.linspace(0,1,30)**1.1],-1);mesh('shox',*tube(nv,np.linspace(.04,.015,30)),mat('nv',(.16,.12,.04),.8));q=np.arange(4,30,3);sg=np.where(np.arange(len(q))%2,1,-1);mesh('barg',*leaves(nv[q],np.stack([sg*.9,0*sg-.1,.45+0*sg],-1),np.tile([0,-1,.35],(len(q),1)),np.full(len(q),.62),.34),nl);cm=camera(50,3.2);st={}
+    def at(f):
+        t=f/FPS;R=.892;h=1.95+.018*np.sin(r*15-t*5)*(1-r*.6);P=[(.001,.186),(.757,.186),(.80,.23),(R-.008,1.95)]+[(max(.001,x*(R-.01)),z) for x,z in zip(r[::-1],h[::-1])]
+        st['w']=mesh('sv',*lathe(P),w,old=st.get('w'));st['w'].visible_shadow=False;k=sm(t/5.4);look(cm,(-.9+1.5*k,-9.2+1.8*k,2.3-.1*k),(0,0,1.32),9.2-1.8*k)
+    return at
+def orik(): # shaffof fonda bitta o'rik ("xat" ichidagi rasm)
+    s=bpy.context.scene;s.render.film_transparent=True;s.render.image_settings.color_mode='RGBA';world((.9,.9,1),.9);light('SUN',(0,0,5),(48,-32,0),3.6,.05,(1,.93,.8));o=fruit_apricot(M_ap());o.rotation_euler=(.12,.1,-1.2);bark=mat('p',(.16,.09,.05),.85);mesh('band',*tube([(0,0,.8),(.03,0,1.05),(.1,0,1.3)],[.05]*3),bark)
+    mesh('barg',*leaves([(.06,0,1.15),(.05,0,1.1)],[(1,-.2,.25),(-1,-.25,.2)],[(0,-.6,1)]*2,[1.0,.8],.32),leafmat('b',(.06,.22,.03),(.15,.38,.05)));c=camera(50)
+    return lambda f:look(c,(0,-9,.6),(0,0,.2),None)
 def dnk_fon():
     n=np.mgrid[0:256,0:512].astype(np.float32);y,x=n;q=lambda cx,cy,r:np.exp(-(((x-cx)/r/1.4)**2+((y-cy)/r)**2))[...,None];I=np.array([.045,.016,.012])+q(128,120,46)*[.50,.17,.035]+q(80,160,30)*[.22,.05,.04]+q(185,90,34)*[.10,.13,.17]
     w=bpy.context.scene.world.node_tree;g=bpy.data.images.new('g',512,256,float_buffer=True);g.pixels.foreach_set(np.dstack([I,np.ones((256,512))]).astype(np.float32).ravel());e=w.nodes.new('ShaderNodeTexEnvironment');e.image=g;w.links.new(e.outputs[0],w.nodes['Background'].inputs[0]);w.nodes['Background'].inputs[1].default_value=.42
