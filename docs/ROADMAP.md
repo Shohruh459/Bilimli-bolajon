@@ -74,6 +74,12 @@
 - [ ] 5. 6–7 yosh: bo'g'inlab o'qish, qo'shish-ayirish
 - [ ] 6. Diniy bo'lim — faqat egasi tasdiqlagan matnlar bilan
 
+## Multfilm "Kichkina musulmonlar" (`docs/MULTFILM.md`)
+
+- [x] Usul sinovi: rasmlarni kod bilan jonlantirish, Yusuf portreti
+- [ ] 1-qism "Bitta suv, ming xil meva": ustoz tasdig'i → rasmlar → ovoz → montaj
+- [ ] Ilovaga "Multfilmlar" joyi (tekin/pullik masalasi hal bo'lgach)
+
 ## Dizayn sayqali
 
 - [ ] Umumiy vizual til: tipografiya shkalasi, bo'shliqlar, kartalar, soyalar bir xil tizimga

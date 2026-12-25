@@ -11,7 +11,8 @@ Uni egasining yozma ruxsatisiz nusxalash, tarqatish, o'zgartirish yoki boshqa lo
 | Ovoz yozuvlari          | `src/assets/audio/**`                                                                                                          |
 | Rasmlar (SVG chizmalar) | `src/ui/art.ts`, `src/ui/garden-art.ts`, `src/games/**/art.ts` ichidagi SVG belgilashlar, `src/ui/icons.ts`, `public/icons/**` |
 | Kontent matnlari        | `src/content/**` (iboralar, rang/yosh nomlari, UI matnlari), `docs/OVOZLAR.md`                                                 |
-| Nom va brend            | "Ilmli Bolajon" nomi, maskot (do'ppili laylakcha)                                                                              |
+| Multfilm ssenariylari   | `docs/MULTFILM.md`, `docs/multfilm/**`                                                                                         |
+| Nom va brend            | "Ilmli Bolajon" nomi, maskot (do'ppili laylakcha), "Kichkina musulmonlar" nomi va qahramonlari                                 |
 
 `src/ui/art.ts`, `src/ui/garden-art.ts`, `src/games/**/art.ts` va `src/ui/icons.ts` fayllaridagi **dasturiy qism** (funksiyalar, tiplar) MIT
 ostida. Ulardagi **SVG chizmalarning o'zi** esa himoyalangan.

@@ -94,7 +94,8 @@ tools/tts/              # TTS sozlamasi (voice.json, seed 42) va sun'iy namuna o
 tests/e2e/              # Playwright (mobil viewport), skrinshotlar → screenshots/
 scripts/                # check-budget, gen-icons, gen-ovozlar, build-okina-font, contact-sheet,
                         #   TTS: tts-plan.ts (sof, test), tts-reja.ts, gen-tts.py, tts_vs.py, start_voice.sh
-docs/                   # ROADMAP, DINIY-MATNLAR, OVOZLAR, TTS, ATTRIBUTIONS
+tools/multfilm/         # rasmlarni jonlantirish (Python): seg, portret, tovush
+docs/                   # ROADMAP, DINIY-MATNLAR, OVOZLAR, TTS, ATTRIBUTIONS, MULTFILM + multfilm/ (ssenariylar)
 ```
 
 ## Arxitektura qarorlari
@@ -214,6 +215,12 @@ Hozir: barcha `mp3` precache. Ovozlar ko'paygach (> ~3 MB):
    (Workbox `CacheFirst` runtime route + progress ko'rsatkich "Yuklanmoqda…").
 4. Sozlamalarda "Hammasini offline saqlash" tugmasi (ota-ona uchun).
 5. Format: mp3 mono 64 kbps; kelajakda opus/webm + mp3 fallback ko'rib chiqiladi.
+
+## Multfilm: "Kichkina musulmonlar"
+
+Ish `docs/MULTFILM.md` dan boshlanadi (qarorlar, qahramonlar, montaj saboqlari, **yuborishdan oldin tekshiruv**);
+ssenariylar — `docs/multfilm/`, kod — `tools/multfilm/`. Yangi qaror, tuzatish yoki ssenariy o'zgarishi
+**shu zahoti** o'sha fayllarga yoziladi va push qilinadi. Rasm, ovoz namunasi va video repoga qo'yilmaydi.
 
 ## Buyruqlar
 
