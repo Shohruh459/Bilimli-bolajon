@@ -9,6 +9,8 @@ Ilovadagi 3D rasmlar shu yerdagi koddan yasaladi. Tashqi model, rasm yoki pullik
 | `bogcha.py`    | sahna fonlari, bog'dagi joylar, laylakcha, nihol bosqichlari |
 | `narsalar.py`  | Ranglar, Sanash, Katta-kichik predmetlari                    |
 | `rang.py`      | predmet rangi o'z toifasiga mosligini o'lchaydi              |
+| `shakllar.py`  | Shakllar predmetlari (old tomondan)                          |
+| `shakl.py`     | siluet o'z shakliga eng o'xshashligini o'lchaydi             |
 | `siq.py`       | PNG → WebP, soya chetlarini so'ndiradi                       |
 
 ```bash
@@ -16,6 +18,8 @@ pip install bpy numpy scipy scikit-image pillow   # videokarta shart emas
 python hayvonlar.py png/hayvon 360 mushuk        # nom yozilmasa — hammasi
 SHRIFT=baloo.ttf python bogcha.py png/bog fon34  # SHRIFT — Baloo 2 (TTF), rastadagi raqamlar uchun
 python narsalar.py png/narsa && python rang.py png/narsa
+python shakllar.py png/shakl && python shakl.py png/shakl
+python siq.py png/shakl ../../src/assets/rasm/shakl
 python siq.py png/narsa ../../src/assets/rasm/narsa
 python siq.py png/hayvon ../../src/assets/rasm/hayvon
 python siq.py png/bog ../../src/assets/rasm/bog

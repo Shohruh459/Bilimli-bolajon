@@ -30,7 +30,7 @@ for (const f of readdirSync(join(dist, 'assets')).filter((f) => f.endsWith('.js'
   if (size > LIMITS.chunk) report(`chunk ${f}`, size, LIMITS.chunk);
 }
 // Rasmlar (WebP, oldindan chizilgan 3D): har biri va hammasi — arzon telefon, sekin internet.
-const RASM = { bitta: 110, jami: 1200 };
+const RASM = { bitta: 110, jami: 1500 };
 const rasm = readdirSync(join(dist, 'assets'))
   .filter((f) => f.endsWith('.webp'))
   .map((f) => [f, statSync(join(dist, 'assets', f)).size / 1024]);

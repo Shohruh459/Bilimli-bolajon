@@ -13,7 +13,7 @@ describe('Shakllar — kontent', () => {
       expect(PHRASES[LEARN_SHAPES[s].ask], s).toBeTruthy();
     }
     for (const i of ITEMS) {
-      expect(SHAPE_ART[i.art], i.art).toMatch(/^<svg /);
+      expect(SHAPE_ART[i.art], i.art).toMatch(/^<svg .*href="[^"]+\.webp/);
       expect(PHRASES[i.tafakkur], i.art).toBeTruthy();
     }
     // Har rasm aynan bitta predmetga tegishli.

@@ -107,12 +107,13 @@ def yulduz():
     for i in range(5): a=i*1.2566;d=np.array([math.sin(a),0,math.cos(a)]);L.cap(np.array([0,0,.86])+d*.20,np.array([0,0,.86])+d*.72,.27,.105,Y_,.10)
     h.tayyor(None,150);yuzli(h,.14,.94,.070,.27,.80,(.80,.10,.06,.018),.06)
 ALL=dict(olma=(olma,0),qulupnay=(qulupnay,8),quyosh=(quyosh,0),banan=(banan,0),baliq=(baliq,8),shar=(shar_,0),barg=(barg,0),apelsin=(apelsin,0),sabzi=(sabzi,0),uzum=(uzum,0),baqlajon=(baqlajon,0),gul=(gul,0),muzqaymoq=(muzqaymoq,0),ayiqcha=(ayiqcha,14),qoziqorin=(qoziqorin,0),qorodam=(qorodam,-12),bulut=(bulut,0),qarga=(qarga,6),qoramushuk=(qoramushuk,-18),koptok=(koptok,0),yulduz=(yulduz,0))
-if __name__=='__main__':
+def yur(ALL,burchak=11):
     out=sys.argv[1];px=int(sys.argv[2]) if len(sys.argv)>2 else 360;th=int(os.environ.get('THR','4'));os.makedirs(out,exist_ok=True)
     for i in sys.argv[3:] or ALL:
         B._M.clear();s=sahna(px,int(os.environ.get('SPP','40')),th);s.view_settings.exposure=-.42;f,yaw=ALL[i];e0=set(bpy.data.objects)
         with Guruh() as g: f()
-        g.qoy((0,0,0),1,yaw);studiya();bpy.context.view_layer.update();pt=math.radians(11);cd=np.array([0,-math.cos(pt),math.sin(pt)]);up=np.array([0,math.sin(pt),math.cos(pt)]);dg=bpy.context.evaluated_depsgraph_get();P=[]
+        g.qoy((0,0,0),1,yaw);studiya();bpy.context.view_layer.update();pt=math.radians(burchak);cd=np.array([0,-math.cos(pt),math.sin(pt)]);up=np.array([0,math.sin(pt),math.cos(pt)]);dg=bpy.context.evaluated_depsgraph_get();P=[]
         for o in bpy.data.objects:
             if o.type=='MESH' and o not in e0 and o.name!='yer': m=o.evaluated_get(dg).to_mesh();a=np.empty(len(m.vertices)*3);m.vertices.foreach_get('co',a);M=np.array(o.matrix_world);P.append(a.reshape(-1,3)@M[:3,:3].T+M[:3,3])
         P=np.concatenate(P);u=P[:,0];v=P@up;w=max(np.ptp(u),np.ptp(v)*1.02)*1.09;c=np.array([(u.max()+u.min())/2,0,0])+up*(v.min()-.035*w+w/2);kamera(tuple(c+cd*12),tuple(c),w);chiz(f'{out}/{i}.png');print(i,flush=True)
+if __name__=='__main__': yur(ALL)

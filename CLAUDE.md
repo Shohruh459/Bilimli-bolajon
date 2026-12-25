@@ -206,7 +206,7 @@ docs/                   # ROADMAP, DINIY-MATNLAR, OVOZLAR, TTS, ATTRIBUTIONS, MU
 - **3D ko'rinish (egasi qarori, 2026-12-25):** rasmlar Blender'da oldindan chiziladi (`tools/rasm3d/README.md`), ilovada
   oddiy WebP (`src/assets/rasm/`). Telefonda 3D hisoblanmaydi, WebGL yo'q. `ui/rasm.ts` rasmni SVG satriga o'raydi, shuning uchun
   o'yin mantig'i, tugma o'lchami va animatsiyalar o'zgarmaydi. Sahna foni `content/garden.ts` koordinatalariga mos chizilgan:
-  joy yoki yo'l o'zgarsa — fon qayta chiziladi. Byudjet: rasm ≤ 110 KB, jami ≤ 1200 KB (`check-budget.mjs`).
+  joy yoki yo'l o'zgarsa — fon qayta chiziladi. Byudjet: rasm ≤ 110 KB, jami ≤ 1500 KB (`check-budget.mjs`).
   Yangi rasm: tabiiy ranglar, yumshoq "loy" uslubi, bir xil yorug'lik (`studiya()`).
 - **Yangi dizayn bosqichlari** — ROADMAP, "Ilm boği" bo'limi.
 
@@ -388,3 +388,8 @@ Pipe (`| grep`, `| tail`) ishlatilsa, exit kodi pipe'ning oxirgi buyrug'iniki bo
   - Ranglarning 20 predmeti, koptok va yulduz 3D: Ranglar, Sanash, Katta-kichik. `src/ui/art.ts` olib tashlandi.
   - Rang aniqligi `tools/rasm3d/rang.py` bilan o'lchanadi: rasm o'z toifasi rangiga eng yaqin bo'lishi shart.
   - Oq predmetlar (qor odam, bulut) ko'kish hoshiya bilan — oq kartada ko'rinadi. Keyingisi: Shakllar predmetlari.
+
+- **0.13.0 — 3D ko'rinish, 3-bosqich: shakllar, 2026-12-25**
+  - Shakllarning 19 predmeti 3D, old tomondan chizilgan. Siluet `tools/rasm3d/shakl.py` bilan 9 ta shakl bilan
+    solishtiriladi: o'z shakliga eng o'xshash bo'lishi shart. Rasmlar byudjeti jami 1500 KB ga oshirildi.
+  - Keyingisi: yosh tanlash, daraja va yakun ekranlari.
