@@ -130,7 +130,7 @@ docs/                   # ROADMAP, DINIY-MATNLAR, OVOZLAR, TTS, ATTRIBUTIONS, MU
 - **Service worker** — `registerType: 'prompt'` lekin prompt ko'rsatilmaydi: yangi versiya bola
   o'ynab turganda sahifani qayta yuklamaydi; faqat start ekranida (unlock'dan oldin) jim yangilanadi.
 - **Maqtov/rag'bat iboralari** — hammasi `src/content/phrases.ts` da, bitta ro'yxatda.
-- **Rasmlar** — o'zimiz chizgan inline SVG. Umumiy (maskot, kartalar) — `src/ui/art.ts`;
+- **Rasmlar** — o'zimiz yasagan 3D WebP (`src/assets/rasm/`) va inline SVG (ikonlar, hali o'tkazilmagan o'yinlar);
   o'yinga xos — `src/games/<id>/art.ts` (lazy chunk). Stock rasm yo'q.
   Oq predmetlar to'q kontur (`--c-navy`) bilan, qora predmetlar yorug' detallar bilan chiziladi —
   oq kartada ham, krem fonda ham ko'rinsin. Oq rang namunasi: `LearnColor.light` → kontur.
@@ -383,3 +383,8 @@ Pipe (`| grep`, `| tail`) ishlatilsa, exit kodi pipe'ning oxirgi buyrug'iniki bo
   - Bog' (3 yosh), start, nihol (6 bosqich), 11 ta joy, laylakcha va 12 hayvon — oldindan chizilgan 3D rasmlar.
   - O'yin mantig'i, matn va ovozlar o'zgarmadi. Offline: `webp` ham precache'da. Rasmlar uchun byudjet tekshiruvi.
   - Keyingisi: egasi ko'rib chiqadi → Ranglar va Shakllar predmetlari.
+
+- **0.12.0 — 3D ko'rinish, 2-bosqich: predmetlar, 2026-12-25**
+  - Ranglarning 20 predmeti, koptok va yulduz 3D: Ranglar, Sanash, Katta-kichik. `src/ui/art.ts` olib tashlandi.
+  - Rang aniqligi `tools/rasm3d/rang.py` bilan o'lchanadi: rasm o'z toifasi rangiga eng yaqin bo'lishi shart.
+  - Oq predmetlar (qor odam, bulut) ko'kish hoshiya bilan — oq kartada ko'rinadi. Keyingisi: Shakllar predmetlari.

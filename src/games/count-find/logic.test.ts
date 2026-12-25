@@ -9,7 +9,7 @@ import { getLevel, isCorrect, ITEMS, makeRounds } from './logic';
 describe('Sanash — kontent', () => {
   it('har predmet × son uchun rasm; soʻrash va sanash iboralari bor', () => {
     expect(ITEMS).toHaveLength(Object.keys(COUNT_OBJECTS).length * COUNT_IDS.length);
-    for (const i of ITEMS) expect(COUNT_ART[i.art], i.art).toMatch(/^<svg /);
+    for (const i of ITEMS) expect(COUNT_ART[i.art], i.art).toMatch(/^<svg .*href="[^"]+\.webp/);
     for (const c of Object.values(LEARN_COUNTS)) {
       expect(PHRASES[c.ask], c.id).toBeTruthy();
       // "Bir, ikki, uch. Uchta!" — sanash aynan n ta sondan iborat

@@ -3,15 +3,14 @@
  * bola sanaydi va ko'rib "taniydi". Mavjud predmet rasmlaridan foydalaniladi. O'yin chunk'ida.
  */
 import { LEARN_COUNTS, type CountId } from '../../content/counting';
-import { ART } from '../../ui/art';
-import { ITEM_ART } from '../colors-find/art';
+import { EXTRA_ART, ITEM_ART } from '../colors-find/art';
 
 export const COUNT_OBJECTS = {
   olma: ITEM_ART.olma,
   baliq: ITEM_ART.baliq,
   qulupnay: ITEM_ART.qulupnay,
   apelsin: ITEM_ART.apelsin,
-  yulduz: ART.yulduz,
+  yulduz: EXTRA_ART.yulduz,
 } as const;
 
 export type CountObject = keyof typeof COUNT_OBJECTS;

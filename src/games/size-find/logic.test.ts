@@ -10,7 +10,7 @@ describe('Katta — kichik — kontent', () => {
   it('har predmet × oʻlcham uchun rasm va ibora bor', () => {
     expect(ITEMS).toHaveLength(Object.keys(SIZE_OBJECTS).length * 4);
     for (const i of ITEMS) {
-      expect(SIZE_ART[i.art], i.art).toMatch(/^<svg /);
+      expect(SIZE_ART[i.art], i.art).toMatch(/^<svg .*href="[^"]+\.webp/);
       expect(PHRASES[i.tafakkur], i.art).toBeTruthy();
     }
     for (const s of Object.values(LEARN_SIZES)) expect(PHRASES[s.ask], s.id).toBeTruthy();
