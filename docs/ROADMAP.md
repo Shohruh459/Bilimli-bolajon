@@ -74,6 +74,13 @@
 - [ ] 5. 6–7 yosh: bo'g'inlab o'qish, qo'shish-ayirish
 - [ ] 6. Diniy bo'lim — faqat egasi tasdiqlagan matnlar bilan
 
+### 3D ko'rinish (`tools/rasm3d/`) — o'yinlar mantig'i o'zgarmaydi, faqat rasmlar almashadi
+
+- [x] 1. Bog', start, nihol, laylakcha, 12 hayvon (Hayvonlar, Juftini top, Katta-kichikdagi muşuk va ördak)
+- [ ] 2. Ranglar predmetlari (Sanash va Katta-kichik ham shulardan foydalanadi)
+- [ ] 3. Shakllar predmetlari — shakl aniq bilinib tursin
+- [ ] 4. Yosh tanlash, daraja va yakun ekranlari bir uslubga
+
 ## Multfilm "Kichkina musulmonlar" (`docs/MULTFILM.md`)
 
 - [x] Usul sinovi: rasmlarni kod bilan jonlantirish, Yusuf portreti

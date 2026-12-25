@@ -41,7 +41,7 @@ test.describe('Mening niholim', () => {
     await expectNoOverflow(page);
     await shot(page, info, '71-nihol-amal');
     await expectApart(page, '.nihol__amal', '.nihol__go');
-    await expectApart(page, '.nihol__text', '.nihol__plant svg > g');
+    await expectApart(page, '.nihol__text', '.nihol__plant svg > image');
 
     await page.getByTestId('nihol-home').click();
     await expect(page.getByTestId('game-ranglar')).toContainText('1');
@@ -72,6 +72,6 @@ test.describe('Mening niholim', () => {
     await expect(page.getByTestId('amal')).toBeVisible();
     await shot(page, info, '72-nihol-daraxt');
     await expectApart(page, '.nihol__amal', '.nihol__go');
-    await expectApart(page, '.nihol__text', '.nihol__plant svg > g');
+    await expectApart(page, '.nihol__text', '.nihol__plant svg > image');
   });
 });

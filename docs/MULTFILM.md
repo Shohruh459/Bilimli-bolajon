@@ -82,6 +82,28 @@ Egasi aytishini kutmasdan, har videoda shu kadrlar kattalashtirib ko'riladi; "ye
 
 AI tovushni eshita olmaydi: ovoz va talaffuzni egasi tekshiradi.
 
+## Keyingi reja (egasi, 2026-12-25)
+
+Hozir ish **o'yin tomonida** (`docs/ROADMAP.md`, "3D ko'rinish"). Multfilm quyidagi tartibda davom etadi.
+
+**Ovozlar**
+
+- **Ona:** hozirgi ovoz (`uz-UZ-MadinaNeural`), lekin **tezroq**: `ovozlar.py` da `-26%` o'rniga taxminan `-14%`. O' va g' — ʻ belgisi bilan (egasi tasdiqlagan).
+- **Yusuf, Maryam:** OmniVoice bilan yaratilgan bola ovozi (hech kimdan ko'chirilmagan). Namunalar egasida; `language="uz"`,
+  Yusuf `male, child, high pitch`, Maryam `female, child, high pitch`, `seed 1`. Birinchi gap namuna bo'ladi, qolganlari shu ovozda aytiladi.
+- Mashhur multfilm qahramonlari yoki real odam ovozi ko'chirilmaydi. OmniVoice modeli CC BY-NC — loyiha notijoriy bo'lsagina.
+- Alloh haqidagi gap, oyat va hadis — faqat jonli ovoz, ustoz tasdig'idan keyin.
+
+**To'liq 3D**
+
+1. Yusufning 3D modeli — egasi ko'radi. Yoqmasa, hozirgi aralash usul qoladi.
+2. Yusuf 10 soniya gapiradi (lab, ko'z, qo'l, yangi ovoz).
+3. Maryam, Ona, Momiq, Mitti, hovli.
+4. 1-qismning past sifatli qoralamasi → 5. to'liq sifat → 6. 2–7-qismlar.
+
+Tezlashtirish: hovli bir marta chiziladi, qahramonlar soniyasiga 12 kadrda; videokarta bo'lsa — undan foydalaniladi.
+Ustozdan javob kutilyapti: oyat, hadis va "Bu xatni kim yozgan?" iborasi (`USTOZGA.md`).
+
 ## Kod
 
 ```bash

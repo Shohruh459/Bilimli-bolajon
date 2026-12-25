@@ -1,0 +1,21 @@
+# 3D rasmlar
+
+Ilovadagi 3D rasmlar shu yerdagi koddan yasaladi. Tashqi model, rasm yoki pullik xizmat ishlatilmaydi.
+
+| Fayl           | Vazifasi                                                     |
+| -------------- | ------------------------------------------------------------ |
+| `loy.py`       | umumiy: "loy" shakllar, material, yorug'lik, kamera          |
+| `hayvonlar.py` | 12 hayvon                                                    |
+| `bogcha.py`    | sahna fonlari, bog'dagi joylar, laylakcha, nihol bosqichlari |
+| `siq.py`       | PNG → WebP, soya chetlarini so'ndiradi                       |
+
+```bash
+pip install bpy numpy scipy scikit-image pillow   # videokarta shart emas
+python hayvonlar.py png/hayvon 360 mushuk        # nom yozilmasa — hammasi
+SHRIFT=baloo.ttf python bogcha.py png/bog fon34  # SHRIFT — Baloo 2 (TTF), rastadagi raqamlar uchun
+python siq.py png/hayvon ../../src/assets/rasm/hayvon
+python siq.py png/bog ../../src/assets/rasm/bog
+```
+
+`SPP` — sifat (yakuniy 40), `THR` — oqimlar soni, `YARIM=1` — yarim o'lchamli tez sinov.
+Sahna koordinatasi ilovadagi bilan bir xil (360×640). Yo'l va ariq chiziqlari `bogcha.py` dagi `LONG`, `SHORT`, `ARIQ`.

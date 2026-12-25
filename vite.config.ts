@@ -69,7 +69,7 @@ export default defineConfig(({ command }) => ({
       },
       workbox: {
         // Hozircha hamma narsa (ovozlar ham) precache. Keyingi reja: CLAUDE.md → "Ovozlarni keshlash".
-        globPatterns: ['**/*.{js,css,html,svg,png,woff2,mp3,webmanifest}'],
+        globPatterns: ['**/*.{js,css,html,svg,png,webp,woff2,mp3,webmanifest}'],
         navigateFallback: 'index.html',
         cleanupOutdatedCaches: true,
         maximumFileSizeToCacheInBytes: 3 * 1024 * 1024,

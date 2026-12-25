@@ -1,6 +1,6 @@
 // Bundle byudjeti: bosh sahifa (index.html dan to'g'ridan-to'g'ri yuklanadigan) JS va CSS gzip hajmi.
 // O'yinlar lazy chunk — ular bu hisobga kirmaydi, lekin har biri alohida limitga ega.
-import { readFileSync, readdirSync } from 'node:fs';
+import { readFileSync, readdirSync, statSync } from 'node:fs';
 import { gzipSync } from 'node:zlib';
 import { join } from 'node:path';
 
@@ -29,6 +29,17 @@ for (const f of readdirSync(join(dist, 'assets')).filter((f) => f.endsWith('.js'
   const size = gz(join('assets', f));
   if (size > LIMITS.chunk) report(`chunk ${f}`, size, LIMITS.chunk);
 }
+// Rasmlar (WebP, oldindan chizilgan 3D): har biri va hammasi — arzon telefon, sekin internet.
+const RASM = { bitta: 110, jami: 1200 };
+const rasm = readdirSync(join(dist, 'assets'))
+  .filter((f) => f.endsWith('.webp'))
+  .map((f) => [f, statSync(join(dist, 'assets', f)).size / 1024]);
+const jami = rasm.reduce((a, [, kb]) => a + kb, 0);
+console.log(
+  `${jami <= RASM.jami ? '✓' : '✗'} rasmlar: ${jami.toFixed(0)} KB (limit ${RASM.jami} KB)`,
+);
+if (jami > RASM.jami) errors.push('rasmlar jami');
+for (const [f, kb] of rasm) if (kb > RASM.bitta) errors.push(`${f} ${kb.toFixed(0)} KB`);
 if (errors.length) {
   console.error(`Byudjet oshib ketdi: ${errors.join(', ')}`);
   process.exit(1);

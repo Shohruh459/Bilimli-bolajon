@@ -203,6 +203,11 @@ docs/                   # ROADMAP, DINIY-MATNLAR, OVOZLAR, TTS, ATTRIBUTIONS, MU
   harflar, strelkalar bilan) + Azizova/Uvarova "Yozuv daftari II qism" 2024 (infoedu.uz). Ö, Ğ yozma
   shakli daftarlarda bor; **Ş, Ç rasmiy yozma shakli 2027/28 darsliklari bilan chiqadi** — ungacha qo'shilmaydi.
 - **Uzun sarlavha** (≥ 8 harf) daraja ekranida kichikroq (`.screen-title.is-long`) — 360px ga sig'adi.
+- **3D ko'rinish (egasi qarori, 2026-12-25):** rasmlar Blender'da oldindan chiziladi (`tools/rasm3d/README.md`), ilovada
+  oddiy WebP (`src/assets/rasm/`). Telefonda 3D hisoblanmaydi, WebGL yo'q. `ui/rasm.ts` rasmni SVG satriga o'raydi, shuning uchun
+  o'yin mantig'i, tugma o'lchami va animatsiyalar o'zgarmaydi. Sahna foni `content/garden.ts` koordinatalariga mos chizilgan:
+  joy yoki yo'l o'zgarsa — fon qayta chiziladi. Byudjet: rasm ≤ 110 KB, jami ≤ 1200 KB (`check-budget.mjs`).
+  Yangi rasm: tabiiy ranglar, yumshoq "loy" uslubi, bir xil yorug'lik (`studiya()`).
 - **Yangi dizayn bosqichlari** — ROADMAP, "Ilm boği" bo'limi.
 
 ## Ovozlarni keshlash rejasi (keyinroq)
@@ -373,3 +378,8 @@ Pipe (`| grep`, `| tail`) ishlatilsa, exit kodi pipe'ning oxirgi buyrug'iniki bo
   - 10 ta yangi ibora (`nihol.*`, `amal.*`) — hali ovozsiz; `home.tanla`, `soon.tez-orada` olib tashlandi.
   - Keyingisi (2-bosqich): Sanash va Hayvonlarni sahnaga ko'chirish, so'ng 3–5 bola bilan sinash.
     Sinovgacha yangi o'yin qo'shilmaydi.
+
+- **0.11.0 — 3D ko'rinish, 1-bosqich, 2026-12-25**
+  - Bog' (3 yosh), start, nihol (6 bosqich), 11 ta joy, laylakcha va 12 hayvon — oldindan chizilgan 3D rasmlar.
+  - O'yin mantig'i, matn va ovozlar o'zgarmadi. Offline: `webp` ham precache'da. Rasmlar uchun byudjet tekshiruvi.
+  - Keyingisi: egasi ko'rib chiqadi → Ranglar va Shakllar predmetlari.
