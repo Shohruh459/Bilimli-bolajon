@@ -25,7 +25,9 @@
   width: 72px;
   height: 72px;
   border-radius: 50%;
-  background: var(--age-3-4);
+  /* do'mboq loy tugma — faqat gradient va ichki soya */
+  background: radial-gradient(circle at 36% 26%, #ffb1a8, var(--age-3-4) 58%);
+  box-shadow: inset 0 -6px 0 rgb(200 50 50 / 0.35);
   font-size: 2.4rem;
   font-weight: 1000;
   line-height: 1;
@@ -44,6 +46,17 @@
   height: 24px;
 }
 
+.lp-level__preview.is-rasm {
+  display: grid;
+  grid-template-columns: auto auto;
+  gap: 0 10px;
+}
+
+.lp-level__preview.is-rasm svg {
+  width: 40px;
+  height: 40px;
+}
+
 .lp-level__stars,
 .lp-level__lock {
   flex: none;
@@ -57,14 +70,13 @@
 }
 
 .lp-level__stars svg {
-  width: 34px;
-  height: 34px;
-  color: var(--c-sun-deep);
+  width: 42px;
+  height: 42px;
 }
 
 .lp-level__lock > svg {
-  width: 34px;
-  height: 34px;
+  width: 42px;
+  height: 42px;
 }
 
 .lp-level__need {
@@ -77,14 +89,6 @@
   height: 20px;
 }
 
-.lp-level__need .is-got {
-  color: var(--c-sun-deep);
-}
-
-.lp-level__need .is-empty {
-  color: var(--c-line);
-}
-
 .lp-level.is-locked {
   --btn-edge: var(--c-line);
   border-color: var(--c-line);
@@ -92,7 +96,8 @@
 }
 
 .lp-level.is-locked .lp-level__num {
-  background: var(--c-line);
+  background: radial-gradient(circle at 36% 26%, #f1f5ea, var(--c-line) 58%);
+  box-shadow: inset 0 -6px 0 rgb(90 110 80 / 0.25);
   color: var(--c-navy-soft);
 }
 
@@ -210,4 +215,54 @@
 .lp--grid .lp-level__lock > svg {
   width: 26px;
   height: 26px;
+}
+
+/* Yotiq telefon: darajalar yonma-yon; sig'masa — suriladi (pastdagi karta yo'qolib qolmasin) */
+@media (max-height: 480px) and (orientation: landscape) {
+  .lp-levels,
+  .lp--grid .lp-levels {
+    min-height: 0;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-auto-rows: max-content;
+    align-content: start;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    touch-action: pan-y;
+  }
+
+  .lp-level {
+    flex-direction: column;
+    justify-content: center;
+    gap: 6px;
+    padding: 8px 6px;
+  }
+
+  .lp-levels .lp-extra {
+    flex-direction: column;
+    justify-content: center;
+    gap: 6px;
+    height: 100%;
+    padding: 8px 6px;
+  }
+
+  .lp-level__num {
+    width: 48px;
+    height: 48px;
+    font-size: 1.6rem;
+  }
+
+  .lp-level__preview {
+    flex: none;
+  }
+
+  .lp-level__preview.is-rasm {
+    grid-template-columns: repeat(4, auto);
+    gap: 0;
+  }
+
+  .lp-level__preview.is-rasm svg {
+    width: 34px;
+    height: 34px;
+  }
 }

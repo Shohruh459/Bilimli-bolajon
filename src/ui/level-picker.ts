@@ -11,6 +11,7 @@ import { sfx } from '../engine/sfx';
 import { say } from '../engine/voice';
 import { iconButton } from './button';
 import { h, svg } from './dom';
+import { LOCK, STAR, STAR_EMPTY } from './garden-art';
 import { ICONS } from './icons';
 import { topBar } from './topbar';
 
@@ -62,21 +63,23 @@ export function showLevelPicker(root: HTMLElement, scope: Scope, o: PickerOption
         ? h(
             'span',
             { class: 'lp-level__stars', 'aria-label': `${lvl.stars} ta yulduzcha` },
-            svg(ICONS.star),
+            svg(STAR),
             String(lvl.stars),
           )
         : h(
             'span',
             { class: 'lp-level__lock', 'aria-label': `Yopiq: yana ${lvl.need} ta yulduzcha` },
-            svg(ICONS.lock),
+            svg(LOCK),
             h(
               'span',
               { class: 'lp-level__need' },
               ...Array.from({ length: STARS_TO_UNLOCK }, (_, i) =>
-                svg(ICONS.star, i < STARS_TO_UNLOCK - lvl.need ? 'is-got' : 'is-empty'),
+                svg(i < STARS_TO_UNLOCK - lvl.need ? STAR : STAR_EMPTY),
               ),
             ),
           );
+    // 3D rasmli belgilar (hayvonlar) kattaroq, ikki qatorda — tanib bo'lsin.
+    const rasm = lvl.preview.some((n) => n instanceof Element && n.querySelector('image'));
     const card = h(
       'button',
       {
@@ -88,7 +91,7 @@ export function showLevelPicker(root: HTMLElement, scope: Scope, o: PickerOption
         'aria-label': `${lvl.level}-daraja${lvl.open ? '' : ' (yopiq)'}`,
       },
       h('span', { class: 'lp-level__num' }, String(lvl.level)),
-      h('span', { class: 'lp-level__preview' }, ...lvl.preview),
+      h('span', { class: `lp-level__preview${rasm ? ' is-rasm' : ''}` }, ...lvl.preview),
       status,
     );
     scope.on(card, 'click', () => {

@@ -79,7 +79,7 @@
 - [x] 1. Bog', start, nihol, laylakcha, 12 hayvon (Hayvonlar, Juftini top, Katta-kichikdagi muşuk va ördak)
 - [x] 2. Ranglar predmetlari (Sanash va Katta-kichik ham shulardan foydalanadi)
 - [x] 3. Shakllar predmetlari — shakl aniq bilinib tursin
-- [ ] 4. Yosh tanlash, daraja va yakun ekranlari bir uslubga
+- [x] 4. Yosh tanlash, daraja va yakun ekranlari bir uslubga
 
 ## Multfilm "Kichkina musulmonlar" (`docs/MULTFILM.md`)
 

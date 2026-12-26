@@ -11,6 +11,7 @@ Ilovadagi 3D rasmlar shu yerdagi koddan yasaladi. Tashqi model, rasm yoki pullik
 | `rang.py`      | predmet rangi o'z toifasiga mosligini o'lchaydi              |
 | `shakllar.py`  | Shakllar predmetlari (old tomondan)                          |
 | `shakl.py`     | siluet o'z shakliga eng o'xshashligini o'lchaydi             |
+| `belgilar.py`  | yulduzcha, bo'sh yulduzcha, qulf                             |
 | `siq.py`       | PNG → WebP, soya chetlarini so'ndiradi                       |
 
 ```bash

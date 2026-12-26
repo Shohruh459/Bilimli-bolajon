@@ -47,6 +47,9 @@
 
 .choose-age__note {
   margin: 0;
+  padding: 6px 14px;
+  border-radius: var(--radius);
+  background: var(--c-paper);
   font-size: var(--fs-sm);
   text-align: center;
 }
@@ -62,14 +65,14 @@
 
 .age-card {
   justify-content: flex-start;
-  gap: 24px;
-  padding: 10px 28px;
+  gap: 20px;
+  padding: 10px 22px;
   border-radius: var(--radius-lg);
 }
 
 .age-card__art svg {
-  width: min(104px, 14vh);
-  height: min(104px, 14vh);
+  width: min(124px, 17vh);
+  height: min(124px, 17vh);
 }
 
 .age-card__title {
@@ -98,10 +101,20 @@
   text-align: center;
 }
 
+.finish__hero {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 4px;
+}
+
+.finish__hero .stork {
+  width: min(36vw, 17.5vh, 156px);
+}
+
 .finish__star svg {
-  width: min(40vw, 22vh, 170px);
+  width: min(36vw, 17.5vh, 156px);
   height: auto;
-  color: var(--c-sun);
 }
 
 .finish__text {
@@ -115,18 +128,19 @@
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  margin: 0 0 16px;
-  color: var(--c-navy-soft);
+  margin: 0 0 8px;
+  padding: 2px 16px;
+  border-radius: 16px;
+  background: var(--c-paper);
 }
 
 .finish__count svg {
-  width: 28px;
-  height: 28px;
-  color: var(--c-sun-deep);
+  width: 32px;
+  height: 32px;
 }
 
 .finish__note {
-  margin: -4px 0 20px;
+  margin: -4px 0 8px;
   padding: 10px 18px;
   border-radius: var(--radius);
   background: var(--c-grass);
@@ -153,15 +167,16 @@
 
 /* Asosiy taklif: yig'ilgan suv bilan niholni sug'orish */
 .finish__water {
-  width: 168px;
-  height: 168px;
-  margin-bottom: 8px;
+  flex: none;
+  width: min(168px, 21vh);
+  height: min(168px, 21vh);
+  margin-bottom: 4px;
   padding: 0;
   border-radius: 50%;
 }
 
 .finish__water > span {
-  width: 116px;
+  width: 69%;
 }
 
 /* --- Ota-ona darvozasi --- */
@@ -300,4 +315,62 @@
   margin: 8px 0 0;
   color: #1f5c38;
   font-size: var(--fs-sm);
+}
+
+/* --- Yotiq telefon (balandligi kichik): kartalar yonma-yon, ustma-ust tushmasin --- */
+@media (max-height: 480px) and (orientation: landscape) {
+  .age-list {
+    grid-auto-rows: auto;
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .age-card {
+    flex-direction: column;
+    gap: 4px;
+    padding: 10px;
+  }
+
+  .age-card__art svg {
+    width: 26vh;
+    height: 26vh;
+  }
+
+  .age-card__title {
+    font-size: 1.6rem;
+  }
+
+  .finish {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-content: center;
+    justify-items: center;
+    gap: 4px 24px;
+  }
+
+  .finish__hero .stork,
+  .finish__star svg {
+    width: 24vh;
+  }
+
+  .finish__hero,
+  .finish__text,
+  .finish__count,
+  .finish__note {
+    grid-column: 1;
+    margin: 0;
+  }
+
+  .finish__water {
+    grid-area: 1 / 2 / 3 / 3;
+    width: 128px;
+    height: 128px;
+  }
+
+  .finish__water > span {
+    width: 88px;
+  }
+
+  .finish__actions {
+    grid-area: 3 / 2 / 6 / 3;
+  }
 }

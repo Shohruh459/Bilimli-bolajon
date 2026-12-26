@@ -231,6 +231,8 @@ def fon(nom,thr):
         for i,(u,v) in enumerate(((183,561),(172,574),(158,587),(146,600),(136,613))): shar(y.nuq(u,v)+[0,0,-.045],(.145,.13,.06),C('#D3CCBE',.8),rot(0,0,i*40),24)
     elif nom=='fon67':
         q=[(176,290,176,184)];y=Yer(SHORT);y.qur();toglar();y.bezak(q,5);[y.terak(*a) for a in((14,196,.75),(38,199,.95),(150,190,.6),(172,192,.72),(352,196,.8))];y.daraxt(66,338,.72);y.daraxt(318,264,.45,seed=3);y.daraxt(28,470,.6,meva=False,seed=4);butasi(y.nuq(330,560),1.2,4,'#FF9EC1');butasi(y.nuq(40,600),1.1,5,'#FFFFFF')
+    elif nom=='maydon': # o'yin, daraja, yakun ekranlari foni: sokin tekislik (siq.py qirqadi)
+        y=Yer(None,False,330);y.qur();toglar(150);y.bezak([],8,370,60);[y.terak(*a) for a in((0,346,1.0),(34,342,.62),(360,346,1.12),(330,342,.6))];butasi(y.nuq(306,396),.7,3,'#FFFFFF');butasi(y.nuq(48,404),.65,4,'#FF9EC1')
     elif nom=='start':
         y=Yer(None,False,330);y.qur();toglar(150);y.bezak([(36,520,288,120)],6,360,50);[y.terak(*a) for a in((12,342,1.05),(42,346,1.3),(346,342,1.0))];y.daraxt(66,470,1.32);butasi(y.nuq(330,498),1.0,3,'#FF9EC1');butasi(y.nuq(16,510),.9,4,'#FFFFFF')
         with Guruh() as g: uy()
@@ -256,7 +258,7 @@ def bitta(nom,thr):
     for o in bpy.data.objects:
         if o.type in('MESH','FONT') and o.name!='yer' and o not in e0: q=o.evaluated_get(dg);m=q.to_mesh();a=np.empty(len(m.vertices)*3);m.vertices.foreach_get('co',a);M=np.array(o.matrix_world);P.append(a.reshape(-1,3)@M[:3,:3].T+M[:3,3])
     P=np.concatenate(P);u=P[:,0];v=P@up;as_=px[0]/px[1];W=max(np.ptp(u),np.ptp(v)*as_)*keng;H=W/as_;b=v.min()-(keng-1)*.32*H;c=np.array([(u.max()+u.min())/2,0,0])+up*(b+H/2);kamera(tuple(c+cd*20),tuple(c),max(W,H))
-FON=['fon34','fon5','fon67','start','nihol'];BOR=list(JOY)+['laylak','suvdon','quyosh','bulut']+[f'nihol{i}' for i in range(6)]
+FON=['fon34','fon5','fon67','start','nihol','maydon'];BOR=list(JOY)+['laylak','suvdon','quyosh','bulut']+[f'nihol{i}' for i in range(6)]
 if __name__=='__main__':
     out=sys.argv[1];thr=int(os.environ.get('THR','4'));os.makedirs(out,exist_ok=True)
     for n in sys.argv[2:] or FON+BOR:

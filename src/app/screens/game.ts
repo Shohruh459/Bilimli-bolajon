@@ -6,7 +6,7 @@ import { addStar, addWater } from '../../engine/storage';
 import { sayAll } from '../../engine/voice';
 import { findGame } from '../../games/registry';
 import { h, svg } from '../../ui/dom';
-import { CAN, STORK } from '../../ui/garden-art';
+import { CAN, STAR, STORK } from '../../ui/garden-art';
 import { ICONS } from '../../ui/icons';
 import type { ScreenCtx } from '../screen';
 
@@ -74,7 +74,7 @@ function showFinish(
   nihol: () => void,
   on: (el: HTMLElement, type: 'click', fn: () => void) => void,
 ): void {
-  const star = h('div', { class: 'finish__star moves' }, svg(ICONS.star));
+  const star = h('div', { class: 'finish__star moves' }, svg(STAR));
   const again = h(
     'button',
     {
@@ -109,9 +109,9 @@ function showFinish(
     h(
       'section',
       { class: 'screen finish', 'data-testid': 'finish' },
-      star,
+      h('div', { class: 'finish__hero' }, h('div', { class: 'stork' }, svg(STORK)), star),
       h('p', { class: 'finish__text' }, 'Barakalla!'),
-      h('p', { class: 'finish__count' }, svg(ICONS.star), `× ${stars}`),
+      h('p', { class: 'finish__count' }, svg(STAR), `× ${stars}`),
       note ? h('p', { class: 'finish__note', 'data-testid': 'finish-note' }, note.text) : null,
       water,
       h('div', { class: 'finish__actions' }, toMenu, again),

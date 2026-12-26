@@ -126,9 +126,8 @@
 }
 
 .place__name svg {
-  width: 17px;
-  height: 17px;
-  color: var(--c-sun-deep);
+  width: 20px;
+  height: 20px;
 }
 
 .nihol-btn {

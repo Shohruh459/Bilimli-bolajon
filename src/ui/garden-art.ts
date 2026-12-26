@@ -58,13 +58,20 @@ const plant = (stage: number, x: number, y: number, size: number): string => {
   const top = (size * (PLANT_TOP[stage] ?? 0)) / 720;
   return image(url(`nihol${stage}`), x, y + top, size, size - top);
 };
-const ICON_BOX = ['95 190 170 170', '35 110 290 250', '45 40 270 320'] as const;
+/** O'simlikning haqiqiy chegarasi — barglar kesilmasin. */
+const ICON_BOX = ['50 160 280 200', '40 125 300 235', '50 105 260 255'] as const;
 /** Yuqori paneldagi kichik belgi. */
 export const plantIcon = (stage: number): string =>
   `<svg viewBox="${ICON_BOX[stage] ?? '20 10 320 350'}">${plant(stage, 0, 0, 360)}</svg>`;
 /** Nihol ekranidagi katta o'simlik (viewBox 360×360, asosi pastda markazda). */
 export const plantArt = (stage: number): string =>
   `<svg viewBox="0 0 360 360">${plant(stage, 36, 66, 288)}</svg>`;
+const belgi = (id: string): string =>
+  `<svg viewBox="0 0 100 100">${image(url(id), 0, 0, 100, 100)}</svg>`;
+/** Yulduzcha, hali yig'ilmagan yulduzcha va yopiq daraja qulfi. */
+export const STAR = belgi('yulduz');
+export const STAR_EMPTY = belgi('yulduzbosh');
+export const LOCK = belgi('qulf');
 export const CAN = bottom('suvdon', 100, 80);
 export const DROP =
   '<svg viewBox="0 0 24 30"><path d="M12 1c6 9 10 13 10 18a10 10 0 0 1-20 0C2 14 6 10 12 1z" fill="#2F8FBF"/><path d="M7 19a5 5 0 0 0 4 5" stroke="#D5F1FA" stroke-width="2.5" fill="none" stroke-linecap="round"/></svg>';

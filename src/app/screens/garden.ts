@@ -7,8 +7,7 @@ import { getNihol, getStarsTotal } from '../../engine/storage';
 import { sayAll } from '../../engine/voice';
 import { findGame } from '../../games/registry';
 import { h, svg } from '../../ui/dom';
-import { DROP, gardenScene, PLACE_ART, plantIcon, STORK } from '../../ui/garden-art';
-import { ICONS } from '../../ui/icons';
+import { DROP, gardenScene, PLACE_ART, plantIcon, STAR, STORK } from '../../ui/garden-art';
 import { gate, parentGateButton } from '../../ui/parent-gate';
 import { put, scenePage } from '../../ui/scene';
 import type { ScreenCtx } from '../screen';
@@ -46,7 +45,7 @@ export function gardenScreen({ root, scope, app }: ScreenCtx, age: AgeId, greet 
           'span',
           { class: 'place__name' },
           game.title,
-          ...(stars ? [svg(ICONS.star), String(stars)] : []),
+          ...(stars ? [svg(STAR), String(stars)] : []),
         ),
       ),
       p.x,

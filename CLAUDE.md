@@ -392,4 +392,6 @@ Pipe (`| grep`, `| tail`) ishlatilsa, exit kodi pipe'ning oxirgi buyrug'iniki bo
 - **0.13.0 — 3D ko'rinish, 3-bosqich: shakllar, 2026-12-25**
   - Shakllarning 19 predmeti 3D, old tomondan chizilgan. Siluet `tools/rasm3d/shakl.py` bilan 9 ta shakl bilan
     solishtiriladi: o'z shakliga eng o'xshash bo'lishi shart. Rasmlar byudjeti jami 1500 KB ga oshirildi.
-  - Keyingisi: yosh tanlash, daraja va yakun ekranlari.
+- **0.14.0 — 3D ko'rinish, 4-bosqich (oxirgi): ekranlar, 2026-12-26**
+  - O'yin, daraja, yakun, yosh va sozlamalar foni — bitta sokin 3D tekislik (`maydon.webp`, `body` fonida takrorlanadi).
+  - 3D yulduzcha va qulf (`tools/rasm3d/belgilar.py`), yakunda laylakcha. Yotiq telefonda kartalar yonma-yon.

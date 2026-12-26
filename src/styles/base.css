@@ -22,10 +22,9 @@ body {
 body {
   position: fixed;
   inset: 0;
-  /* O'yin va sozlamalar foni: bog' osmoni va tepaliklar — rasm fayli yo'q, statik */
+  /* O'yin, daraja, yakun foni: osmon va sokin 3D tekislik (tools/rasm3d → maydon), yonga takrorlanadi */
   background:
-    radial-gradient(150% 70px at 15% 100%, var(--c-bog) 99%, transparent),
-    radial-gradient(140% 120px at 90% 100%, var(--c-bog-och) 99%, transparent),
+    url('../assets/rasm/bog/maydon.webp') 0 100% / auto clamp(190px, 38vh, 420px) repeat-x,
     linear-gradient(var(--c-bog-osmon), #eef7e2 70%);
   color: var(--c-navy);
   font-family: var(--font);
