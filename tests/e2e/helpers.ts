@@ -48,6 +48,14 @@ export async function expectNoOverflow(page: Page): Promise<void> {
   expect(o.appBottom).toBeLessThanOrEqual(o.vh + 1);
 }
 
+/** Yosh avval tanlangan (birinchi ochilish emas). Faqat bo'sh bo'lsa yoziladi. */
+export async function seedAge(page: Page, age: string): Promise<void> {
+  await page.addInitScript((a) => {
+    if (!localStorage.getItem('ilmli:v1:settings'))
+      localStorage.setItem('ilmli:v1:settings', JSON.stringify({ age: a }));
+  }, age);
+}
+
 /** Yulduzlarni oldindan yozib qo'yish (darajalarni ochish uchun). Har navigatsiyada qayta yoziladi. */
 export async function seedStars(page: Page, stars: Record<string, number>): Promise<void> {
   await page.addInitScript((s) => {
@@ -125,4 +133,15 @@ export async function trace(page: Page, opts: { to?: number; dy?: number } = {})
   for (let i = from + 1; i <= to; i += 2) await page.mouse.move(...at(pts[i]!));
   await page.mouse.move(...at(pts[to]!));
   await page.mouse.up();
+}
+
+/** Ikki element ekranda bir-birining ustiga chiqmaydi. */
+export async function expectApart(page: Page, a: string, b: string): Promise<void> {
+  const [p, q] = await Promise.all([a, b].map((s) => page.locator(s).first().boundingBox()));
+  const apart =
+    p!.x + p!.width <= q!.x + 1 ||
+    q!.x + q!.width <= p!.x + 1 ||
+    p!.y + p!.height <= q!.y + 1 ||
+    q!.y + q!.height <= p!.y + 1;
+  expect(apart, `${a} va ${b} ustma-ust`).toBe(true);
 }

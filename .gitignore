@@ -9,3 +9,6 @@ screenshots/
 .DS_Store
 .tts-work/
 __pycache__/
+
+# Multfilm rasmlari, ovoz namunalari va videolar (repo public)
+.multfilm-work/

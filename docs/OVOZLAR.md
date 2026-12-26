@@ -3,7 +3,7 @@
 > Bu fayl avtomatik yaratiladi: `npm run ovozlar` (manba — `src/content/phrases.ts`).
 > Qo'lda tahrirlamang — matnni phrases.ts da o'zgartiring.
 
-**Holat:** 0 / 271 qoʻlda yozilgan, 226 ta vaqtinchalik sunʼiy ovoz (🤖 TTS).
+**Holat:** 0 / 279 qoʻlda yozilgan, 224 ta vaqtinchalik sunʼiy ovoz (🤖 TTS).
 
 🤖 — sunʼiy ovoz (`docs/TTS.md`). Qoʻlda yozilgan fayl qoʻyilsa, uni manifestdan
 (`src/assets/audio/uz/tts.json`) olib tashlang — keyin TTS unga hech qachon tegmaydi.
@@ -23,12 +23,20 @@
 | ------------------------------------ | ------------------------------------------------------- | -------------------------------------- | ----- |
 | **start**                            |                                                         |                                        |       |
 | `start.salom.mp3`                    | Salom, bolajon! Kel, birga öynaymiz!                    | quvnoq, iliq                           | 🤖    |
-| **home**                             |                                                         |                                        |       |
-| `home.tanla.mp3`                     | Yoşingni tanla!                                         | mayin                                  | 🤖    |
 | **menu**                             |                                                         |                                        |       |
 | `menu.tanla.mp3`                     | Qaysi öyinni öynaymiz?                                  | qiziqtiruvchi                          | 🤖    |
-| **soon**                             |                                                         |                                        |       |
-| `soon.tez-orada.mp3`                 | Bu yerda tez orada yangi öyinlar böladi!                | sirli, quvnoq                          | 🤖    |
+| **nihol**                            |                                                         |                                        |       |
+| `nihol.suv-quy.mp3`                  | Niholingga suv quy!                                     | quvnoq                                 | ⬜    |
+| `nihol.osyapti.mp3`                  | Qara, niholing ösyapti!                                 | hayratli                               | ⬜    |
+| `nihol.daraxt.mp3`                   | Kiçkina niholdan katta daraxt ösdi!                     | hayratli, bayramona                    | ⬜    |
+| `nihol.suv-kerak.mp3`                | Niholga suv kerak. Kel, öynab suv yiğamiz!              | mayin                                  | ⬜    |
+| **amal**                             |                                                         |                                        |       |
+| `amal.gul.mp3`                       | Endi uyda: oyijon bilan gulga suv quy!                  | iliq                                   | ⬜    |
+| `amal.oyinchoq.mp3`                  | Endi uyda: öyinçoqlaringni joyiga yiğ!                  | iliq                                   | ⬜    |
+| `amal.dasturxon.mp3`                 | Endi uyda: dasturxon yozişga yordam ber!                | iliq                                   | ⬜    |
+| `amal.qol.mp3`                       | Endi uyda: ovqatdan oldin qölingni yuv!                 | iliq                                   | ⬜    |
+| `amal.rahmat.mp3`                    | Endi uyda: oyijon va dadajonga rahmat ayt!              | iliq                                   | ⬜    |
+| `amal.dumaloq.mp3`                   | Endi uyda: uçta dumaloq narsa top!                      | qiziqtiruvchi                          | ⬜    |
 | **praise**                           |                                                         |                                        |       |
 | `praise.barakalla.mp3`               | Barakalla!                                              | xursand                                | 🤖    |
 | `praise.ofarin.mp3`                  | Ofarin!                                                 | xursand                                | 🤖    |

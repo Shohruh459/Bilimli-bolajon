@@ -57,7 +57,7 @@ export default defineConfig(({ command }) => ({
         scope: BASE_PATH,
         display: 'standalone',
         orientation: 'portrait',
-        background_color: '#FFF8E7',
+        background_color: '#BFE6F2',
         theme_color: '#4FB0E8',
         categories: ['education', 'kids'],
         icons: [
@@ -69,7 +69,7 @@ export default defineConfig(({ command }) => ({
       },
       workbox: {
         // Hozircha hamma narsa (ovozlar ham) precache. Keyingi reja: CLAUDE.md → "Ovozlarni keshlash".
-        globPatterns: ['**/*.{js,css,html,svg,png,woff2,mp3,webmanifest}'],
+        globPatterns: ['**/*.{js,css,html,svg,png,webp,woff2,mp3,webmanifest}'],
         navigateFallback: 'index.html',
         cleanupOutdatedCaches: true,
         maximumFileSizeToCacheInBytes: 3 * 1024 * 1024,

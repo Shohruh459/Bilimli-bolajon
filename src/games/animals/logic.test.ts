@@ -11,7 +11,7 @@ describe('Hayvonlar — kontent', () => {
     expect(ANIMAL_IDS).toHaveLength(12);
     for (const id of ANIMAL_IDS) {
       const a = LEARN_ANIMALS[id];
-      expect(ANIMAL_ART[id], id).toMatch(/^<svg /);
+      expect(ANIMAL_ART[id], id).toMatch(/^<svg .*href="[^"]+\.webp/);
       for (const k of [a.nameSay, a.find, a.tafakkur]) expect(PHRASES[k], k).toBeTruthy();
     }
     expect(ITEMS.map((i) => i.cat).sort()).toEqual([...ANIMAL_IDS].sort());

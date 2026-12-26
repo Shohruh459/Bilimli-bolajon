@@ -6,7 +6,8 @@ describe('router', () => {
     ['', { name: 'home' }],
     ['#/', { name: 'home' }],
     ['#/yosh/3-4', { name: 'age', age: '3-4' }],
-    ['#/yosh/diniy', { name: 'age', age: 'diniy' }],
+    ['#/yosh/diniy', { name: 'home' }], // tasdiqlangan matnlar tayyor bo'lguncha yashirin
+    ['#/nihol', { name: 'nihol' }],
     ['#/oyin/ranglar', { name: 'game', id: 'ranglar' }],
     ['#/oyin/ranglar/2', { name: 'game', id: 'ranglar', level: 2 }],
     ['#/oyin/ranglar/0', { name: 'game', id: 'ranglar' }],
@@ -28,6 +29,7 @@ describe('router', () => {
       { name: 'game', id: 'ranglar' },
       { name: 'game', id: 'ranglar', level: 3 },
       { name: 'game', id: 'hayvonlar', mode: 'tanishuv' },
+      { name: 'nihol' },
       { name: 'settings' },
     ];
     for (const r of routes) expect(parseHash(routeHash(r))).toEqual(r);

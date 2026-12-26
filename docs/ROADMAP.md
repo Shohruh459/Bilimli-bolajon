@@ -65,9 +65,29 @@
 - [ ] "Dam olish vaqti" eslatmasi (vaqt limiti)
 - [ ] Ovozlarni yosh bo'yicha offline saqlash (CLAUDE.md → keshlash rejasi)
 
-## Dizayn sayqali (alohida bosqich)
+## "Ilm boği" — yangi dizayn (hozirgi asosiy ish)
 
-Hozircha dizayn ataylab katta o'zgartirilmayapti — funksionallik birinchi. Bu bosqichda:
+- [x] 1. Uslub, laylakcha, bog' xaritasi, nihol, yoshni ota-ona bir marta tanlaydi
+- [ ] 2. Sanash (o'rik terish) va Hayvonlar (hovlida qidirish) sahnaga → **3–5 bola bilan sinov**
+- [ ] 3. Ranglar (gul ekish), Shakllar (uy qurish), Katta-kichik
+- [ ] 4. 5 yosh o'yinlari va yetishmayotgan ovozlar (`nihol.*`, `amal.*`, chiziqlar, husnixat)
+- [ ] 5. 6–7 yosh: bo'g'inlab o'qish, qo'shish-ayirish
+- [ ] 6. Diniy bo'lim — faqat egasi tasdiqlagan matnlar bilan
+
+### 3D ko'rinish (`tools/rasm3d/`) — o'yinlar mantig'i o'zgarmaydi, faqat rasmlar almashadi
+
+- [x] 1. Bog', start, nihol, laylakcha, 12 hayvon (Hayvonlar, Juftini top, Katta-kichikdagi muşuk va ördak)
+- [x] 2. Ranglar predmetlari (Sanash va Katta-kichik ham shulardan foydalanadi)
+- [x] 3. Shakllar predmetlari — shakl aniq bilinib tursin
+- [x] 4. Yosh tanlash, daraja va yakun ekranlari bir uslubga
+
+## Multfilm "Kichkina musulmonlar" (`docs/MULTFILM.md`)
+
+- [x] Usul sinovi: rasmlarni kod bilan jonlantirish, Yusuf portreti
+- [ ] 1-qism "Bitta suv, ming xil meva": ustoz tasdig'i → rasmlar → ovoz → montaj
+- [ ] Ilovaga "Multfilmlar" joyi (tekin/pullik masalasi hal bo'lgach)
+
+## Dizayn sayqali
 
 - [ ] Umumiy vizual til: tipografiya shkalasi, bo'shliqlar, kartalar, soyalar bir xil tizimga
 - [ ] Ekranlar o'rtasida o'tish animatsiyalari (arzon telefonda 60fps saqlagan holda)

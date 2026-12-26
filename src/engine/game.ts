@@ -1,6 +1,5 @@
 import type { AgeId } from '../content/ages';
 import type { PhraseKey } from '../content/phrases';
-import type { ArtId } from '../ui/art';
 import type { Scope } from './scope';
 
 /** O'yin yakunidagi qo'shimcha ma'lumot. */
@@ -35,7 +34,6 @@ export interface GameMeta {
   readonly id: string;
   readonly age: AgeId;
   readonly title: string;
-  readonly art: ArtId;
   /** Lazy chunk — bosh sahifa bundle'iga kirmaydi. */
   readonly load: () => Promise<{ default: GameFactory }>;
 }

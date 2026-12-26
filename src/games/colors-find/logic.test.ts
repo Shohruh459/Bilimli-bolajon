@@ -12,7 +12,7 @@ describe('Ranglar — kontent', () => {
       expect(PHRASES[LEARN_COLORS[c].ask], c).toBeTruthy();
     }
     for (const i of ITEMS) {
-      expect(ITEM_ART[i.art], i.art).toMatch(/^<svg /);
+      expect(ITEM_ART[i.art], i.art).toMatch(/^<svg .*href="[^"]+\.webp/);
       expect(PHRASES[i.tafakkur], i.art).toBeTruthy();
     }
   });

@@ -22,7 +22,10 @@ body {
 body {
   position: fixed;
   inset: 0;
-  background: var(--c-cream);
+  /* O'yin, daraja, yakun foni: osmon va sokin 3D tekislik (tools/rasm3d → maydon), yonga takrorlanadi */
+  background:
+    url('../assets/rasm/bog/maydon.webp') 0 100% / auto clamp(190px, 38vh, 420px) repeat-x,
+    linear-gradient(var(--c-bog-osmon), #eef7e2 70%);
   color: var(--c-navy);
   font-family: var(--font);
   font-weight: 700;
@@ -97,6 +100,8 @@ button {
 }
 
 .btn--icon {
+  border-radius: 50%;
+  background: var(--btn-bg, var(--c-paper));
   width: var(--tap-min);
   height: var(--tap-min);
   padding: 0;

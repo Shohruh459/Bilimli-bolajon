@@ -1,0 +1,237 @@
+/* To'liq ekranli sahnalar: start, bog', nihol (ui/scene.ts) */
+.scene {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  background: linear-gradient(#7cc9e8, #e4f3e4 60%);
+}
+
+.scene--dusk {
+  background: linear-gradient(#f9c98a, #fdf0cf 60%);
+}
+
+.stage {
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  width: min(100vw, 56.25vh);
+  width: min(100vw, 56.25dvh);
+  aspect-ratio: 360 / 640;
+  transform: translateX(-50%);
+}
+
+.stage > * {
+  position: absolute;
+}
+
+.stage__bg {
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.scene__bar {
+  position: absolute;
+  z-index: 2;
+  top: max(8px, env(safe-area-inset-top));
+  left: 50%;
+  width: min(100%, var(--maxw));
+  padding: 0 10px;
+  transform: translateX(-50%);
+  display: flex;
+  justify-content: space-between;
+}
+
+.stork {
+  pointer-events: none;
+}
+
+.stork svg {
+  width: 100%;
+  height: auto;
+}
+
+.stork.is-flip svg {
+  transform: scaleX(-1);
+}
+
+/* --- Start --- */
+.start__title {
+  position: absolute;
+  z-index: 1;
+  top: max(24px, env(safe-area-inset-top));
+  left: 0;
+  right: 0;
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 3.1rem;
+  font-weight: 800;
+  line-height: 1;
+  text-align: center;
+}
+
+.btn--start {
+  border-radius: 999px;
+  font-family: var(--font-display);
+  font-size: 2.4rem;
+  font-weight: 800;
+}
+
+.btn--start svg {
+  width: 42px;
+  height: 42px;
+}
+
+/* --- Bog' --- */
+.place {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0;
+  border-radius: 24px;
+  background: none;
+}
+
+.place:focus-visible {
+  outline: 4px solid var(--c-navy);
+}
+
+.place__art {
+  flex: 1;
+  min-height: 0;
+  width: 100%;
+  transform-origin: 50% 100%;
+}
+
+.place__art svg {
+  width: 100%;
+  height: 100%;
+}
+
+.place__name {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  margin-top: -4px;
+  padding: 1px 12px;
+  border-radius: 16px;
+  background: var(--c-paper);
+  font-family: var(--font-display);
+  font-size: clamp(1rem, min(5.1vw, 2.87vh), 1.9rem); /* sahna bilan birga kattalashadi */
+  font-weight: 800;
+  line-height: 1.35;
+  white-space: nowrap;
+}
+
+.place__name svg {
+  width: 20px;
+  height: 20px;
+}
+
+.nihol-btn {
+  position: relative;
+  background: var(--c-sun);
+}
+
+.nihol-btn > svg {
+  width: 68px;
+  height: 68px;
+}
+
+.nihol-btn__water {
+  position: absolute;
+  right: -4px;
+  bottom: -4px;
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  padding: 2px 9px;
+  border-radius: 16px;
+  background: var(--c-paper);
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  font-weight: 800;
+}
+
+.nihol-btn__water svg {
+  width: 15px;
+  height: 19px;
+}
+
+/* --- Nihol --- */
+.nihol__text {
+  position: absolute;
+  z-index: 1;
+  top: max(116px, calc(env(safe-area-inset-top) + 108px));
+  left: 16px;
+  right: 16px;
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.8rem;
+  font-weight: 800;
+  line-height: 1.12;
+  text-align: center;
+}
+
+.nihol__plant {
+  transform-origin: 50% 100%;
+}
+
+.nihol__plant svg {
+  width: 100%;
+  height: auto;
+}
+
+.nihol__can {
+  aspect-ratio: 1;
+  padding: 0;
+  border-radius: 50%;
+  background: var(--c-sun);
+  display: grid;
+  place-items: center;
+}
+
+.nihol__can > span {
+  width: 72%;
+}
+
+.nihol__can .nihol-btn__water {
+  width: auto;
+  right: 0;
+  bottom: 2px;
+}
+
+.nihol__drop {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.nihol__drop svg {
+  width: 100%;
+  height: auto;
+}
+
+.nihol__amal {
+  margin: 0;
+  padding: 10px 16px;
+  border-radius: 24px;
+  background: var(--c-paper);
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  font-weight: 800;
+  line-height: 1.12;
+}
+
+.nihol__go {
+  border-radius: 999px;
+  font-family: var(--font-display);
+  font-size: 1.7rem;
+  font-weight: 800;
+}
+
+.nihol__go svg {
+  width: 34px;
+  height: 34px;
+}

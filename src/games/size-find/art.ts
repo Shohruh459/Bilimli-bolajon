@@ -4,9 +4,8 @@
  * O'yin chunk'ida turadi.
  */
 import { LEARN_SIZES, type SizeId } from '../../content/sizes';
-import { ART } from '../../ui/art';
 import { ANIMAL_ART } from '../animals/art';
-import { ITEM_ART } from '../colors-find/art';
+import { EXTRA_ART, ITEM_ART } from '../colors-find/art';
 
 /** Bir raundda bitta guruh: hamma kartada shu predmet. */
 export const SIZE_OBJECTS = {
@@ -15,7 +14,7 @@ export const SIZE_OBJECTS = {
   ayiqcha: ITEM_ART.ayiqcha,
   mushuk: ANIMAL_ART.mushuk,
   ordak: ANIMAL_ART.ordak,
-  koptok: ART.koptok,
+  koptok: EXTRA_ART.koptok,
 } as const;
 
 export type SizeObject = keyof typeof SIZE_OBJECTS;

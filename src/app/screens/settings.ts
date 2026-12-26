@@ -1,8 +1,9 @@
+import { AGES } from '../../content/ages';
 import { PHRASES, type PhraseKey } from '../../content/phrases';
 import { APP_VERSION } from '../../content/ui';
 import { getAudioState } from '../../engine/audio';
 import { sfx } from '../../engine/sfx';
-import { getSettings, resetProgress, updateSettings } from '../../engine/storage';
+import { getAge, getSettings, resetProgress, updateSettings } from '../../engine/storage';
 import { hasRecording, voiceSourceFor } from '../../engine/voice';
 import { iconButton } from '../../ui/button';
 import { h, svg } from '../../ui/dom';
@@ -49,11 +50,37 @@ export async function settingsScreen({ root, scope, app }: ScreenCtx): Promise<v
     sfx.tap();
   });
 
+  // Bola yoshi — bog' shunga qarab o'zgaradi
+  const ageRow = h('div', {
+    class: 'setting-ages',
+    role: 'group',
+    'aria-label': 'Farzandingiz yoşi',
+  });
+  const ageBtns = AGES.map((a) => {
+    const b = h(
+      'button',
+      { type: 'button', class: 'btn setting-age', 'data-testid': `set-age-${a.id}` },
+      `${a.title} ${a.subtitle}`,
+    );
+    scope.on(b, 'click', () => {
+      updateSettings({ age: a.id });
+      renderAge();
+      sfx.tap();
+    });
+    ageRow.append(b);
+    return [a.id, b] as const;
+  });
+  const renderAge = () => {
+    const age = getAge();
+    for (const [id, b] of ageBtns) b.setAttribute('aria-pressed', String(id === age));
+  };
+  renderAge();
+
   // Progressni tozalash — ikki bosqichli tasdiq
   const resetBtn = h(
     'button',
     { type: 'button', class: 'btn setting setting--danger' },
-    'Yulduzçalarni tozalaş',
+    'Yulduz va niholni tozalaş',
   );
   let armed = false;
   scope.on(resetBtn, 'click', () => {
@@ -62,7 +89,7 @@ export async function settingsScreen({ root, scope, app }: ScreenCtx): Promise<v
       resetBtn.textContent = 'Işonçingiz komilmi? Yana bosing';
       scope.later(4000, () => {
         armed = false;
-        resetBtn.textContent = 'Yulduzçalarni tozalaş';
+        resetBtn.textContent = 'Yulduz va niholni tozalaş';
       });
       return;
     }
@@ -81,11 +108,12 @@ export async function settingsScreen({ root, scope, app }: ScreenCtx): Promise<v
     h(
       'section',
       { class: 'screen settings', 'data-testid': 'settings' },
-      topBar(back, h('h1', { class: 'screen-title' }, 'Sozlamalar'), null),
+      topBar(back, h('h1', { class: 'screen-title is-long' }, 'Sozlamalar'), null),
       h(
         'div',
         // Ota-ona ekrani uzun bo'lishi mumkin — bola himoyasi faqat shu yerda scroll'ga ruxsat beradi.
         { class: 'settings__list', 'data-scroll': '' },
+        ageRow,
         soundBtn,
         resetBtn,
         h(
@@ -103,6 +131,8 @@ export async function settingsScreen({ root, scope, app }: ScreenCtx): Promise<v
           h('dd', null, tts ? 'bor' : 'yöq (yozuv bölmasa — jim)'),
           h('dt', null, 'Audio'),
           h('dd', null, getAudioState()),
+          h('dt', null, 'Diniy bölim'),
+          h('dd', null, 'tekşirilgan matnlar bilan tayyorlanmoqda'),
           h('dt', null, 'Versiya'),
           h('dd', null, APP_VERSION),
         ),
