@@ -395,3 +395,6 @@ Pipe (`| grep`, `| tail`) ishlatilsa, exit kodi pipe'ning oxirgi buyrug'iniki bo
 - **0.14.0 — 3D ko'rinish, 4-bosqich (oxirgi): ekranlar, 2026-12-26**
   - O'yin, daraja, yakun, yosh va sozlamalar foni — bitta sokin 3D tekislik (`maydon.webp`, `body` fonida takrorlanadi).
   - 3D yulduzcha va qulf (`tools/rasm3d/belgilar.py`), yakunda laylakcha. Yotiq telefonda kartalar yonma-yon.
+- **0.15.0 — yetishmagan ovozlar, 2026-12-26**
+  - Nihol, amal, Chiziqlar, Husnixat: 55 ta sun'iy ovoz (jami 279/279). `gen-tts.py --lokal` — backend'siz.
+  - Bitta undoshli harf nomi gap boshida yutilsa, `say` da "Endi … harfini yoz!" (ekranda `text` o'zgarmaydi).

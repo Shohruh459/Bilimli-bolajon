@@ -6,6 +6,116 @@
   "seed": 42,
   "speed": 1,
   "files": {
+    "amal.dasturxon": {
+      "text": "Endi uyda: dasturxon yozişga yordam ber!",
+      "say": "Endi uyda: dasturxon yozishga yordam ber!",
+      "date": "2026-12-26"
+    },
+    "amal.dumaloq": {
+      "text": "Endi uyda: uçta dumaloq narsa top!",
+      "say": "Endi uyda: uchta dumaloq narsa top!",
+      "date": "2026-12-26"
+    },
+    "amal.gul": {
+      "text": "Endi uyda: oyijon bilan gulga suv quy!",
+      "say": "Endi uyda: oyijon bilan gulga suv quy!",
+      "date": "2026-12-26"
+    },
+    "amal.oyinchoq": {
+      "text": "Endi uyda: öyinçoqlaringni joyiga yiğ!",
+      "say": "Endi uyda: o'yinchoqlaringni joyiga yig'!",
+      "date": "2026-12-26"
+    },
+    "amal.qol": {
+      "text": "Endi uyda: ovqatdan oldin qölingni yuv!",
+      "say": "Endi uyda: ovqatdan oldin qo'lingni yuv!",
+      "date": "2026-12-26"
+    },
+    "amal.rahmat": {
+      "text": "Endi uyda: oyijon va dadajonga rahmat ayt!",
+      "say": "Endi uyda: oyijon va dadajonga rahmat ayt!",
+      "date": "2026-12-26"
+    },
+    "chiziq.arra": {
+      "text": "Arra tişlarini çiz!",
+      "say": "Arra tishlarini chiz!",
+      "date": "2026-12-26"
+    },
+    "chiziq.boshla": {
+      "text": "Yaşil nuqtadan boşla!",
+      "say": "Yashil nuqtadan boshla!",
+      "date": "2026-12-26"
+    },
+    "chiziq.daraja-ochildi": {
+      "text": "Yangi daraja oçildi! Endi çiziqlar qiyinroq!",
+      "say": "Yangi daraja ochildi! Endi chiziqlar qiyinroq!",
+      "date": "2026-12-26"
+    },
+    "chiziq.doira": {
+      "text": "Doira çiz — tepadan boşla!",
+      "say": "Doira chiz, tepadan boshla!",
+      "date": "2026-12-26"
+    },
+    "chiziq.ilgak": {
+      "text": "Ilgak çiz — pastga, keyin qayril!",
+      "say": "Ilgak chiz, pastga, keyin qayril!",
+      "date": "2026-12-26"
+    },
+    "chiziq.ilmoq": {
+      "text": "Ilmoqlar çiz!",
+      "say": "Ilmoqlar chiz!",
+      "date": "2026-12-26"
+    },
+    "chiziq.intro": {
+      "text": "Barmoğing bilan nuqtalar ustidan yur!",
+      "say": "Barmog'ing bilan nuqtalar ustidan yur!",
+      "date": "2026-12-26"
+    },
+    "chiziq.koprik": {
+      "text": "Köprik çiz!",
+      "say": "Ko'prik chiz!",
+      "date": "2026-12-26"
+    },
+    "chiziq.kosa": {
+      "text": "Kosa çiz!",
+      "say": "Kosa chiz!",
+      "date": "2026-12-26"
+    },
+    "chiziq.oval": {
+      "text": "Oval çiz — xuddi tuxumdek!",
+      "say": "Oval chiz, xuddi tuxumdek!",
+      "date": "2026-12-26"
+    },
+    "chiziq.qiya": {
+      "text": "Qiya çiziq çiz!",
+      "say": "Qiya chiziq chiz!",
+      "date": "2026-12-26"
+    },
+    "chiziq.spiral": {
+      "text": "Şilliqqurtning uyini çiz!",
+      "say": "Shilliqqurtning uyini chiz!",
+      "date": "2026-12-26"
+    },
+    "chiziq.tepalik": {
+      "text": "Tepalik çiz — yuqoriga, keyin pastga!",
+      "say": "Tepalik chiz, yuqoriga, keyin pastga!",
+      "date": "2026-12-26"
+    },
+    "chiziq.tik": {
+      "text": "Tik çiziq çiz — yuqoridan pastga!",
+      "say": "Tik chiziq chiz, yuqoridan pastga!",
+      "date": "2026-12-26"
+    },
+    "chiziq.tolqin": {
+      "text": "Dengiz tölqinini çiz!",
+      "say": "Dengiz to'lqinini chiz!",
+      "date": "2026-12-26"
+    },
+    "chiziq.yotiq": {
+      "text": "Yotiq çiziq çiz — çapdan öngga!",
+      "say": "Yotiq chiziq chiz, chapdan o'ngga!",
+      "date": "2026-12-26"
+    },
     "daraja.tanla": {
       "text": "Qaysi darajani öynaymiz?",
       "say": "Qaysi darajani o'ynaymiz?",
@@ -541,6 +651,151 @@
       "say": "Qara, u mana shu yerda!",
       "date": "2026-10-24"
     },
+    "husnixat.daraja-ochildi": {
+      "text": "Yangi daraja oçildi! Endi yangi harflar!",
+      "say": "Yangi daraja ochildi! Endi yangi harflar!",
+      "date": "2026-12-26"
+    },
+    "husnixat.intro": {
+      "text": "Kel, harflarni çiroyli qilib yozamiz!",
+      "say": "Kel, harflarni chiroyli qilib yozamiz!",
+      "date": "2026-12-26"
+    },
+    "husnixat.keyingi": {
+      "text": "Endi keyingi çiziqni yoz!",
+      "say": "Endi keyingi chiziqni yoz!",
+      "date": "2026-12-26"
+    },
+    "husnixat.yoz.a": {
+      "text": "A harfini yoz!",
+      "say": "Endi, a harfini yoz!",
+      "date": "2026-12-26"
+    },
+    "husnixat.yoz.b": {
+      "text": "Be harfini yoz!",
+      "say": "Endi be harfini yoz!",
+      "date": "2026-12-26"
+    },
+    "husnixat.yoz.d": {
+      "text": "De harfini yoz!",
+      "say": "Endi de harfini yoz!",
+      "date": "2026-12-26"
+    },
+    "husnixat.yoz.e": {
+      "text": "E harfini yoz!",
+      "say": "Endi e harfini yoz!",
+      "date": "2026-12-26"
+    },
+    "husnixat.yoz.f": {
+      "text": "Fe harfini yoz!",
+      "say": "Endi fe harfini yoz!",
+      "date": "2026-12-26"
+    },
+    "husnixat.yoz.g": {
+      "text": "Ge harfini yoz!",
+      "say": "Endi ge harfini yoz!",
+      "date": "2026-12-26"
+    },
+    "husnixat.yoz.gg": {
+      "text": "Ğe harfini yoz!",
+      "say": "Endi g'e harfini yoz!",
+      "date": "2026-12-26"
+    },
+    "husnixat.yoz.h": {
+      "text": "He harfini yoz!",
+      "say": "Endi he harfini yoz!",
+      "date": "2026-12-26"
+    },
+    "husnixat.yoz.i": {
+      "text": "I harfini yoz!",
+      "say": "Endi i harfini yoz!",
+      "date": "2026-12-26"
+    },
+    "husnixat.yoz.j": {
+      "text": "Je harfini yoz!",
+      "say": "Endi je harfini yoz!",
+      "date": "2026-12-26"
+    },
+    "husnixat.yoz.k": {
+      "text": "Ke harfini yoz!",
+      "say": "Ke harfini yoz!",
+      "date": "2026-12-26"
+    },
+    "husnixat.yoz.l": {
+      "text": "Le harfini yoz!",
+      "say": "Endi le harfini yoz!",
+      "date": "2026-12-26"
+    },
+    "husnixat.yoz.m": {
+      "text": "Me harfini yoz!",
+      "say": "Endi me harfini yoz!",
+      "date": "2026-12-26"
+    },
+    "husnixat.yoz.n": {
+      "text": "Ne harfini yoz!",
+      "say": "Endi ne harfini yoz!",
+      "date": "2026-12-26"
+    },
+    "husnixat.yoz.o": {
+      "text": "O harfini yoz!",
+      "say": "Endi o harfini yoz!",
+      "date": "2026-12-26"
+    },
+    "husnixat.yoz.oo": {
+      "text": "Ö harfini yoz!",
+      "say": "Endi o' harfini yoz!",
+      "date": "2026-12-26"
+    },
+    "husnixat.yoz.p": {
+      "text": "Pe harfini yoz!",
+      "say": "Endi pe harfini yoz!",
+      "date": "2026-12-26"
+    },
+    "husnixat.yoz.q": {
+      "text": "Qe harfini yoz!",
+      "say": "Endi qe harfini yoz!",
+      "date": "2026-12-26"
+    },
+    "husnixat.yoz.r": {
+      "text": "Re harfini yoz!",
+      "say": "Re harfini yoz!",
+      "date": "2026-12-26"
+    },
+    "husnixat.yoz.s": {
+      "text": "Se harfini yoz!",
+      "say": "Endi se harfini yoz!",
+      "date": "2026-12-26"
+    },
+    "husnixat.yoz.t": {
+      "text": "Te harfini yoz!",
+      "say": "Endi te harfini yoz!",
+      "date": "2026-12-26"
+    },
+    "husnixat.yoz.u": {
+      "text": "U harfini yoz!",
+      "say": "Endi u harfini yoz!",
+      "date": "2026-12-26"
+    },
+    "husnixat.yoz.v": {
+      "text": "Ve harfini yoz!",
+      "say": "Ve harfini yoz!",
+      "date": "2026-12-26"
+    },
+    "husnixat.yoz.x": {
+      "text": "Xe harfini yoz!",
+      "say": "Endi xe harfini yoz!",
+      "date": "2026-12-26"
+    },
+    "husnixat.yoz.y": {
+      "text": "Ye harfini yoz!",
+      "say": "Endi ye harfini yoz!",
+      "date": "2026-12-26"
+    },
+    "husnixat.yoz.z": {
+      "text": "Ze harfini yoz!",
+      "say": "Endi ze harfini yoz!",
+      "date": "2026-12-26"
+    },
     "juft.daraja-ochildi": {
       "text": "Yangi daraja oçildi! Endi kartalar köproq!",
       "say": "Yangi daraja ochildi! Endi kartalar ko'proq!",
@@ -590,6 +845,26 @@
       "text": "Qaysi öyinni öynaymiz?",
       "say": "Qaysi o'yinni o'ynaymiz?",
       "date": "2026-10-24"
+    },
+    "nihol.daraxt": {
+      "text": "Kiçkina niholdan katta daraxt ösdi!",
+      "say": "Kichkina niholdan katta daraxt o'sdi!",
+      "date": "2026-12-26"
+    },
+    "nihol.osyapti": {
+      "text": "Qara, niholing ösyapti!",
+      "say": "Qara, niholing o'syapti!",
+      "date": "2026-12-26"
+    },
+    "nihol.suv-kerak": {
+      "text": "Niholga suv kerak. Kel, öynab suv yiğamiz!",
+      "say": "Niholga suv kerak. Kel, o'ynab suv yig'amiz!",
+      "date": "2026-12-26"
+    },
+    "nihol.suv-quy": {
+      "text": "Niholingga suv quy!",
+      "say": "Niholingga suv quy!",
+      "date": "2026-12-26"
     },
     "praise.barakalla": {
       "text": "Barakalla!",
