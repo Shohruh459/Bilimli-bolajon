@@ -916,6 +916,31 @@
       "say": "Ha, qator davom etdi!",
       "date": "2026-10-28"
     },
+    "qoshish.ayir": {
+      "text": "Bir neçtasi ketdi. Neçta qoldi?",
+      "say": "Bir nechtasi ketdi. Nechta qoldi?",
+      "date": "2026-12-27"
+    },
+    "qoshish.daraja-ochildi": {
+      "text": "Yangi daraja oçildi! Endi yangi misollar!",
+      "say": "Yangi daraja ochildi! Endi yangi misollar!",
+      "date": "2026-12-27"
+    },
+    "qoshish.intro": {
+      "text": "Kel, qöşamiz va ayiramiz!",
+      "say": "Kel, qo'shamiz va ayiramiz!",
+      "date": "2026-12-27"
+    },
+    "qoshish.qosh": {
+      "text": "Yana qöşildi. Hammasi neçta böldi?",
+      "say": "Yana qo'shildi. Hammasi nechta bo'ldi?",
+      "date": "2026-12-27"
+    },
+    "qoshish.sana": {
+      "text": "Kel, sanab köramiz!",
+      "say": "Kel, sanab ko'ramiz!",
+      "date": "2026-12-27"
+    },
     "ranglar.daraja-ochildi": {
       "text": "Yangi daraja oçildi! Yangi ranglar seni kutmoqda!",
       "say": "Yangi daraja ochildi! Yangi ranglar seni kutmoqda!",

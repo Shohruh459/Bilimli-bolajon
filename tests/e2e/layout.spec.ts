@@ -1,5 +1,12 @@
 import { expect, test } from '@playwright/test';
-import { seedAge, start } from './helpers';
+import {
+  expectApart,
+  expectBigButtons,
+  expectNoOverflow,
+  seedAge,
+  seedStars,
+  start,
+} from './helpers';
 
 test.describe('Joylashuv', () => {
   test('yotiq telefonda yosh kartalari ustma-ust tushmaydi', async ({ page }) => {
@@ -27,5 +34,26 @@ test.describe('Joylashuv', () => {
     const last = page.getByTestId('level-3');
     await last.scrollIntoViewIfNeeded();
     await expect(last).toBeInViewport({ ratio: 0.9 });
+  });
+
+  test('yotiq telefonda misol va javoblar ustma-ust tushmaydi', async ({ page }) => {
+    await page.setViewportSize({ width: 800, height: 360 });
+    await seedStars(page, { 'qoshish-ayirish.1': 3 });
+    await start(page, '#/oyin/qoshish-ayirish/2');
+    await expect(page.getByTestId('sum-game')).toHaveAttribute('data-sum', /.+/, {
+      timeout: 15_000,
+    });
+    // Eng ko'p joy oladigan holat: 9 ta predmet (3 qator)
+    await page.evaluate(() => {
+      const g = document.querySelector('.as-group')!;
+      while (g.children.length < 9) g.append(g.children[0]!.cloneNode(true));
+      document.querySelector<HTMLElement>('.as-table')!.dataset.size = 's';
+    });
+    await expectApart(page, '.as-group', '.as-option');
+    await expectApart(page, '.as-item:nth-child(9)', '.as-option');
+    await expectApart(page, '.as-table', '.as-line');
+    await expectApart(page, '.as-group', '.topbar');
+    await expectNoOverflow(page);
+    await expectBigButtons(page);
   });
 });

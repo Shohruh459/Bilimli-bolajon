@@ -398,3 +398,7 @@ Pipe (`| grep`, `| tail`) ishlatilsa, exit kodi pipe'ning oxirgi buyrug'iniki bo
 - **0.15.0 — yetishmagan ovozlar, 2026-12-26**
   - Nihol, amal, Chiziqlar, Husnixat: 55 ta sun'iy ovoz (jami 279/279). `gen-tts.py --lokal` — backend'siz.
   - Bitta undoshli harf nomi gap boshida yutilsa, `say` da "Endi … harfini yoz!" (ekranda `text` o'zgarmaydi).
+- **0.16.0 — "Qöşiş — ayiriş" (6–7 yosh), 2026-12-27**
+  - `games/add-sub/`: 5 gacha → 10 gacha → ayirish. Avval predmetlar (keladi/ketadi), keyin misol va 3 javob;
+    xatoda birga sanaladi, 2 xatodan keyin raqam bilan. Natija ovozi — mavjud `raqamlar.bu.*`.
+  - 6–7 yosh sahnasi (`fon67`) qayta chizildi: 2 joy + keyingi o'yin uchun bo'sh joy [222, 268, 134, 148].

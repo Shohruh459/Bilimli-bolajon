@@ -47,7 +47,7 @@
 - [ ] Husnixat: Ş Ç — rasmiy yozma shakli chiqqach (2027/28 darsliklari)
 - [ ] Husnixat: harf shakllarini egasi daftar bilan solishtirib tasdiqlaydi
 - [ ] Bo'g'inlab o'qish
-- [ ] Qo'shish / ayirish (10 gacha)
+- [x] Qo'shish / ayirish (10 gacha): 3 daraja (5 gacha → 10 gacha → ayirish), predmetlar koʻrinib keladi/ketadi
 - [ ] Mantiqiy topishmoqlar
 - [ ] Murakkab shakllar: trapetsiya, beshburchak — "Shakllarni topish" 4-darajasi yoki alohida o'yin (romb va olti burchak 3–4 yoshga koʻchirildi)
 - [ ] Soat

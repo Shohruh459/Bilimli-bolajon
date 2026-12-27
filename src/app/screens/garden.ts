@@ -15,14 +15,7 @@ import type { ScreenCtx } from '../screen';
 /** Bosh ekran — "Ilm boği": har joy bitta mashg'ulot. Laylakcha eng kam o'ynalganini ko'rsatadi. */
 export function gardenScreen({ root, scope, app }: ScreenCtx, age: AgeId, greet = false): void {
   const places = GARDEN[age];
-  const { page, stage } = scenePage(
-    'garden',
-    'garden',
-    gardenScene(
-      places.some((p) => p.game === 'chiziqlar'),
-      places.length === 1,
-    ),
-  );
+  const { page, stage } = scenePage('garden', 'garden', gardenScene(age));
   page.dataset.age = age;
 
   let next = { place: places[0], stars: Infinity, art: null as Element | null };

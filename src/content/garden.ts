@@ -54,5 +54,9 @@ export const GARDEN: Readonly<Record<AgeId, readonly Place[]>> = {
     place('ketma-ketlik', ...S2),
     place('chiziqlar', ...S5),
   ],
-  '6-7': [place('husnixat', [176, 290, 176, 184], [104, 386])],
+  // [222, 268, 134, 148] — keyingi o'yin uchun bo'sh joy (yo'l yonida).
+  '6-7': [
+    place('husnixat', [204, 114, 148, 136], [140, 146]),
+    place('qoshish-ayirish', [18, 350, 156, 128], [178, 410]),
+  ],
 };

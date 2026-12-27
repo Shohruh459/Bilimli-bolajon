@@ -134,6 +134,20 @@ def j_ketma():
     d=C('#9A6640',.65);[(sil((x,0,0),.06,1.28,d,.02),shar((x,0,1.31),.095,C('#FFC83A',.4,.2),n=24)) for x in(-.98,.98)];F=lambda x:1.16-.24*(1-(x/.98)**2);trubka([(x,0,F(x)) for x in np.linspace(-.95,.95,9)],.018,C('#FFFBEF'))
     for i in range(5): x=-.74+i*.37;s=.15;z=F(x);plita([(x-s,z),(x+s,z),(x,z-.36)],-.0,.05,C(['#E8453C','#2F86C9'][i%2],.5,.1),.02)
     for i in range(5): x=-.66+i*.33;c=['#E8453C','#2F86C9'][i%2];shar((x,-.25,.12),.12,C(c,.35,.3)) if i%2==0 else kub((x,-.25,.11),(.21,.21,.21),C(c,.4,.2),.03)
+def savat(x,y,r,h): # to'qilgan savat
+    a=C('#C98F56',.7);b=C('#E0AE72',.7);aylan([(0,0),(r*.78,0),(r*.98,h),(r*.86,h),(r*.7,.05),(0,.05)],a,(x,y,0),40)
+    for j in range(4):
+        z=h*(j+.5)/4;q=r*(.80+.20*z/h);[shar((x+q*math.cos(t),y+q*math.sin(t),z),(.045,.075,h*.12),b if (i+j)%2 else a,rot(0,0,math.degrees(t)),12) for i,t in enumerate(np.linspace(0,2*np.pi,19)[:-1])]
+    trubka([(x+r*.98*math.cos(t),y+r*.98*math.sin(t),h) for t in np.linspace(0,2*np.pi,41)],.045,b,10)
+def olmacha(p,r,c):
+    aylan([(0,.12*r),(.35*r,0),(.8*r,.35*r),(r,.95*r),(.8*r,1.6*r),(.4*r,1.78*r),(0,1.55*r)],C(c,.32,.5),p,32);p=np.array(p,float);trubka([p+[0,0,1.5*r],p+[.03,0,2.15*r]],.02,C('#7A4C2E'),8);shar(p+[.13*r+.04,-.02,2.0*r],(.42*r,.12*r,.2*r),C('#5CB653'),rot(0,-25,0),14)
+def j_qoshish(): # ikki savat olma va + − belgili taxtacha
+    d=C('#8E5B37',.7);sil((0,.25,0),.055,1.0,d,.02);kub((0,.20,1.19),(1.08,.09,.62),C('#C98F56',.65),.05);kub((0,.145,1.19),(.96,.03,.50),C('#FFF9EA'),.03)
+    g=C('#43A047',.4,.2);q=C('#E53935',.4,.2);kub((-.23,.11,1.19),(.36,.05,.115),g,.02);kub((-.23,.11,1.19),(.115,.06,.36),g,.02);kub((.23,.11,1.19),(.36,.05,.115),q,.02)
+    savat(-.60,-.12,.44,.40);savat(.60,-.12,.44,.40);R='#E53935'
+    for x,y,z in((-.79,-.18,.40),(-.42,-.18,.40)): olmacha((x,y,z),.185,R)
+    for x,y,z in((.41,-.22,.38),(.79,-.22,.38),(.60,.06,.46)): olmacha((x,y,z),.185,'#FFB52E')
+    olmacha((0,-.62,0),.17,R)
 def j_koprik():
     d=C('#8E5B37',.7);w=C('#C98F56',.65);F=lambda x:.12+.62*math.cos(x/1.15*np.pi/2)**1.1 if abs(x)<1.15 else .12
     for i,x in enumerate(np.linspace(-1.1,1.1,19)): s=(F(x+.03)-F(x-.03))/.06;kub((x,0,F(x)),(.112,.86,.075),w if i%2 else C('#D9A066',.65),.018,rot(0,-math.degrees(math.atan(s)),0))
@@ -175,7 +189,7 @@ def bez(d): # 'M..C..S..' -> nuqtalar
         else: a,b,e=2*cur-c2,f(0),f(1);i+=4
         s=np.linspace(0,1,60)[:,None];P.append((1-s)**3*cur+3*(1-s)**2*s*a+3*(1-s)*s*s*b+s**3*e);cur,c2=e,b
     return np.concatenate(P)
-LONG='M120 660C120 596 196 580 196 530 196 470 176 460 190 416 202 374 196 350 178 318 160 280 206 268 280 226';SHORT='M96 660C96 580 264 590 264 446';ARIQ='M-20 570C40 554 90 588 170 572S300 556 380 570'
+LONG='M120 660C120 596 196 580 196 530 196 470 176 460 190 416 202 374 196 350 178 318 160 280 206 268 280 226';ARIQ='M-20 570C40 554 90 588 170 572S300 556 380 570'
 class Yer:
     """Sahna yeri: har (u,v) nuqta ekranda aynan o'z joyida chiqadi."""
     def __init__(s,yol,ariq=False,tepa=182,yumsh=1.,ora=()):
@@ -222,6 +236,7 @@ def toglar(dv=0,qor=.62): # uzoqdagi qorli tog'lar
     for px,py,v in pk: th=np.arctan2(YY-Y-py,X-px);d=np.hypot(X-px,(YY-Y-py)*1.05);H=np.maximum(H,s(v+dv)-d*1.18*(1+.16*np.sin(th*5+px*3)+.08*np.sin(th*11+px)))
     H+=.03*np.sin(X*11+YY*7)*np.sin(YY*13);t=H-s(84+dv)+.09*np.sin(X*13)+.05*np.sin(X*29+YY*9);w=np.clip(t/.03,0,1)[...,None];g=np.clip((H+1.5)/2.5,0,1)[...,None];col=(lin('#86B3D6')*(1-g)+lin('#6E9CC8')*g)*(1-w)+lin('#FFFFFF')*w;i,j=np.meshgrid(np.arange(n-1),np.arange(149));q=(j*n+i).ravel();qur('tog_',np.stack([X,YY,H],-1).reshape(-1,3),np.stack([q,q+1,q+n+1,q+n],1),mat('tog',None,.85,bump=(5,.3,.04)),col.reshape(-1,3))
 R34=[(6,194,130,120),(212,116,136,128),(4,346,154,124),(212,492,142,128),(222,268,134,148)]
+R67=[(204,114,148,136),(18,350,156,128),(222,268,134,148)] # Husnixat, Qo'shish, kelajakdagi joy
 def fon(nom,thr):
     sahna((720,1360),int(os.environ.get('SPP','40')),thr,False);shom=nom=='nihol'
     if nom=='fon34':
@@ -230,7 +245,7 @@ def fon(nom,thr):
         y=Yer(LONG,True);y.qur();toglar();y.bezak(R34,4);[y.terak(*a) for a in((14,196,.75),(38,199,.95),(150,190,.6),(172,192,.72),(352,196,.8))];butasi(y.nuq(30,530),1.0,4,'#FF9EC1');butasi(y.nuq(346,470),.8,6,'#FFFFFF')
         for i,(u,v) in enumerate(((183,561),(172,574),(158,587),(146,600),(136,613))): shar(y.nuq(u,v)+[0,0,-.045],(.145,.13,.06),C('#D3CCBE',.8),rot(0,0,i*40),24)
     elif nom=='fon67':
-        q=[(176,290,176,184)];y=Yer(SHORT);y.qur();toglar();y.bezak(q,5);[y.terak(*a) for a in((14,196,.75),(38,199,.95),(150,190,.6),(172,192,.72),(352,196,.8))];y.daraxt(66,338,.72);y.daraxt(318,264,.45,seed=3);y.daraxt(28,470,.6,meva=False,seed=4);butasi(y.nuq(330,560),1.2,4,'#FF9EC1');butasi(y.nuq(40,600),1.1,5,'#FFFFFF')
+        y=Yer(LONG);y.qur();toglar();y.bezak(R67,5);[y.terak(*a) for a in((14,196,.75),(38,199,.95),(150,190,.6),(172,192,.72),(352,196,.8))];y.daraxt(60,306,.62);y.daraxt(26,262,.42,seed=3);y.daraxt(24,634,.6,meva=False,seed=4);butasi(y.nuq(338,470),.9,4,'#FF9EC1');butasi(y.nuq(66,560),1.0,5,'#FFFFFF')
     elif nom=='maydon': # o'yin, daraja, yakun ekranlari foni: sokin tekislik (siq.py qirqadi)
         y=Yer(None,False,330);y.qur();toglar(150);y.bezak([],8,370,60);[y.terak(*a) for a in((0,346,1.0),(34,342,.62),(360,346,1.12),(330,342,.6))];butasi(y.nuq(306,396),.7,3,'#FFFFFF');butasi(y.nuq(48,404),.65,4,'#FF9EC1')
     elif nom=='start':
@@ -240,8 +255,8 @@ def fon(nom,thr):
     else:
         y=Yer(None,False,326,.8,[(180,446,80,20,'#7E5236')]);y.qur('#D3DE86','#6DB257');toglar(170);y.bezak([(110,430,150,40)],7,360,46);[y.terak(*a) for a in((338,340,1.0),(312,338,.8))];butasi(y.nuq(344,470),.9,3,'#FFFFFF')
     nur('SUN',(46,0,-34),3.2 if not shom else 3.0,.25,(1,.94,.84) if not shom else (1,.80,.56));nur('SUN',(60,0,60),.7,.6,(.75,.87,1) if not shom else (1,.75,.72));kamera(tuple(UP*3.40-FW*30),tuple(UP*3.40),6.80)
-JOY=dict(ranglar=(j_ranglar,0),shakllar=(j_shakllar,-14),hayvonlar=(j_hayvonlar,0),kattakichik=(j_katta,0),sanash=(j_sanash,0),maktab=(j_maktab,0),raqamlar=(j_raqamlar,-12),juftini=(j_juft,0),ketma=(j_ketma,0),koprik=(j_koprik,8))
-KEN=dict(ranglar=(420,300),shakllar=(420,330),hayvonlar=(480,310),kattakichik=(420,310),sanash=(400,400),maktab=(520,440),raqamlar=(420,360),juftini=(440,300),ketma=(420,300),koprik=(440,300))
+JOY=dict(ranglar=(j_ranglar,0),shakllar=(j_shakllar,-14),hayvonlar=(j_hayvonlar,0),kattakichik=(j_katta,0),sanash=(j_sanash,0),maktab=(j_maktab,0),raqamlar=(j_raqamlar,-12),juftini=(j_juft,0),ketma=(j_ketma,0),koprik=(j_koprik,8),qoshish=(j_qoshish,0))
+KEN=dict(ranglar=(420,300),shakllar=(420,330),hayvonlar=(480,310),kattakichik=(420,310),sanash=(400,400),maktab=(520,440),raqamlar=(420,360),juftini=(440,300),ketma=(420,300),koprik=(440,300),qoshish=(440,330))
 def bitta(nom,thr):
     spp=int(os.environ.get('SPP','48'));e=None;pitch=A;soya=True;keng=1.10;px=None
     if nom in JOY: px=KEN[nom];sahna(px,spp,thr,nom!='koprik');f,yaw=JOY[nom]

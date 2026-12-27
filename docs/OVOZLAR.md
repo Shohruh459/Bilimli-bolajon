@@ -3,7 +3,7 @@
 > Bu fayl avtomatik yaratiladi: `npm run ovozlar` (manba — `src/content/phrases.ts`).
 > Qo'lda tahrirlamang — matnni phrases.ts da o'zgartiring.
 
-**Holat:** 0 / 279 qoʻlda yozilgan, 279 ta vaqtinchalik sunʼiy ovoz (🤖 TTS).
+**Holat:** 0 / 284 qoʻlda yozilgan, 284 ta vaqtinchalik sunʼiy ovoz (🤖 TTS).
 
 🤖 — sunʼiy ovoz (`docs/TTS.md`). Qoʻlda yozilgan fayl qoʻyilsa, uni manifestdan
 (`src/assets/audio/uz/tts.json`) olib tashlang — keyin TTS unga hech qachon tegmaydi.
@@ -252,6 +252,12 @@
 | `chiziq.ilmoq.mp3`                   | Ilmoqlar çiz!                                           | quvnoq                                 | 🤖    |
 | `chiziq.spiral.mp3`                  | Şilliqqurtning uyini çiz!                               | öyinqaroq                              | 🤖    |
 | `chiziq.daraja-ochildi.mp3`          | Yangi daraja oçildi! Endi çiziqlar qiyinroq!            | bayramona                              | 🤖    |
+| **qoshish**                          |                                                         |                                        |       |
+| `qoshish.intro.mp3`                  | Kel, qöşamiz va ayiramiz!                               | quvnoq                                 | 🤖    |
+| `qoshish.qosh.mp3`                   | Yana qöşildi. Hammasi neçta böldi?                      | qiziqtiruvchi                          | 🤖    |
+| `qoshish.ayir.mp3`                   | Bir neçtasi ketdi. Neçta qoldi?                         | qiziqtiruvchi                          | 🤖    |
+| `qoshish.sana.mp3`                   | Kel, sanab köramiz!                                     | mayin, dalda bilan                     | 🤖    |
+| `qoshish.daraja-ochildi.mp3`         | Yangi daraja oçildi! Endi yangi misollar!               | tantanali, quvnoq                      | 🤖    |
 | **husnixat**                         |                                                         |                                        |       |
 | `husnixat.intro.mp3`                 | Kel, harflarni çiroyli qilib yozamiz!                   | quvnoq                                 | 🤖    |
 | `husnixat.keyingi.mp3`               | Endi keyingi çiziqni yoz!                               | mayin                                  | 🤖    |

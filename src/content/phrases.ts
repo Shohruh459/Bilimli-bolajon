@@ -339,6 +339,16 @@ export const PHRASES = {
     tone: 'bayramona',
   },
 
+  // --- Öyin: Qöşiş — ayiriş (6–7 yoş). Natija: raqamlar.bu.* ---
+  'qoshish.intro': { text: 'Kel, qöşamiz va ayiramiz!', tone: 'quvnoq' },
+  'qoshish.qosh': { text: 'Yana qöşildi. Hammasi neçta böldi?', tone: 'qiziqtiruvchi' },
+  'qoshish.ayir': { text: 'Bir neçtasi ketdi. Neçta qoldi?', tone: 'qiziqtiruvchi' },
+  'qoshish.sana': { text: 'Kel, sanab köramiz!', tone: 'mayin, dalda bilan' },
+  'qoshish.daraja-ochildi': {
+    text: 'Yangi daraja oçildi! Endi yangi misollar!',
+    tone: 'tantanali, quvnoq',
+  },
+
   // --- Öyin: Husnixat (6–7 yoş) ---
   'husnixat.intro': { text: 'Kel, harflarni çiroyli qilib yozamiz!', tone: 'quvnoq' },
   'husnixat.keyingi': { text: 'Endi keyingi çiziqni yoz!', tone: 'mayin' },

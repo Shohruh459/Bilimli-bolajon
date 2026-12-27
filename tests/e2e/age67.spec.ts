@@ -20,10 +20,11 @@ async function writeLetter(page: Page): Promise<void> {
 }
 
 test.describe('6–7 yoş', () => {
-  test('menyu: Husnixat', async ({ page }, info) => {
+  test('menyu: Husnixat, Qöşiş — ayiriş', async ({ page }, info) => {
     await start(page);
     await page.getByTestId('age-6-7').click();
     await expect(page.getByTestId('game-husnixat')).toBeVisible();
+    await expect(page.getByTestId('game-qoshish-ayirish')).toBeVisible();
     await expectBigButtons(page);
     await expectNoOverflow(page);
     await shot(page, info, '60-age-6-7');
@@ -79,5 +80,80 @@ test.describe('Husnixat', () => {
       await writeLetter(page);
     }
     await expect(page.getByTestId('finish')).toBeVisible({ timeout: 15_000 });
+  });
+});
+
+/** Joriy raundning to'g'ri javobini bosadi */
+async function answer(page: Page): Promise<void> {
+  const game = page.getByTestId('sum-game');
+  const id = (await game.getAttribute('data-sum'))!;
+  await page.locator(`.as-option[data-n="${await game.getAttribute('data-target')}"]`).click();
+  await expect(page.locator('.as-option.is-correct')).toHaveCount(1);
+  await expect(game.and(page.locator(`[data-sum="${id}"]`))).toHaveCount(0, { timeout: 15_000 });
+}
+
+test.describe('Qöşiş — ayiriş', () => {
+  test('1-daraja: misol predmetlarga mos, 6 raund, yulduz', async ({ page }, info) => {
+    test.setTimeout(120_000);
+    await start(page, '#/oyin/qoshish-ayirish');
+    await expect(page.getByTestId('sum-levels')).toBeVisible();
+    await expect(page.locator('.lp-level')).toHaveCount(3);
+    await expectBigButtons(page);
+    await expectNoOverflow(page);
+    await expectTopbarFits(page);
+    await shot(page, info, '65-sum-levels');
+
+    await page.getByTestId('level-1').click();
+    const game = page.getByTestId('sum-game');
+    for (let i = 0; i < 6; i++) {
+      await expect(game).toHaveAttribute('data-sum', /\d\+\d/, { timeout: 15_000 });
+      const [a, b] = (await game.getAttribute('data-sum'))!.split('+').map(Number);
+      await expect(page.locator('.as-group').nth(0).locator('.as-item')).toHaveCount(a!);
+      await expect(page.locator('.as-group').nth(1).locator('.as-item')).toHaveCount(b!);
+      await expect(game).toHaveAttribute('data-target', String(a! + b!));
+      if (i === 0) {
+        await expectBigButtons(page);
+        await expectNoOverflow(page);
+        await expectTopbarFits(page);
+        await page.waitForTimeout(800);
+        await shot(page, info, '66-sum-1');
+      }
+      await answer(page);
+    }
+    await expect(page.getByTestId('finish')).toBeVisible({ timeout: 15_000 });
+  });
+
+  test('3-daraja: ayirilganlari xiralaşadi; 2 xatodan keyin sanab yordam beradi', async ({
+    page,
+  }, info) => {
+    test.setTimeout(60_000);
+    await seedStars(page, { 'qoshish-ayirish.1': 3, 'qoshish-ayirish.2': 3 });
+    await start(page, '#/oyin/qoshish-ayirish/3');
+    const game = page.getByTestId('sum-game');
+    await expect(game).toHaveAttribute('data-sum', /\d+-\d/, { timeout: 15_000 });
+    const [a, b] = (await game.getAttribute('data-sum'))!.split('-').map(Number);
+    await expect(page.locator('.as-item')).toHaveCount(a!);
+    await expect(page.locator('.as-item.is-part')).toHaveCount(b!);
+    await expect
+      .poll(() =>
+        page
+          .locator('.is-part')
+          .last()
+          .evaluate((e) => +getComputedStyle(e).opacity),
+      )
+      .toBeLessThan(0.3);
+    await expectNoOverflow(page);
+    await shot(page, info, '67-sum-3');
+
+    const bad = page.locator(`.as-option:not([data-n="${a! - b!}"])`).first();
+    for (let i = 0; i < 2; i++) {
+      await bad.click();
+      await expect(bad).toHaveClass(/is-busy/);
+      await expect(bad).not.toHaveClass(/is-busy/, { timeout: 10_000 });
+    }
+    // Yordam: qolganlar raqam bilan sanaladi, oxirgisi — javob
+    await expect(page.locator(`.as-item[data-n="${a! - b!}"]`)).toHaveCount(1, { timeout: 10_000 });
+    await expect(page.locator('.as-item.is-part[data-n]')).toHaveCount(0);
+    await answer(page);
   });
 });
