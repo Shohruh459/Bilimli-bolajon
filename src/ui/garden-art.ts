@@ -3,6 +3,7 @@
  * Hammasi oldindan chizilgan 3D (`tools/rasm3d/bogcha.py`). Sahna 360×640, yo'l va ariq shu
  * koordinatalarda chizilgan — joylar `content/garden.ts` bilan mos.
  */
+import type { AgeId } from '../content/ages';
 import { image, nomla } from './rasm';
 
 const RASM = nomla(
@@ -46,6 +47,8 @@ export const PLACE_ART: Readonly<Record<string, string>> = {
   'juftini-top': bottom('juftini', 440, 300),
   'ketma-ketlik': bottom('ketma', 420, 300),
   chiziqlar: bottom('koprik', 440, 300),
+  oqish: bottom('oqish', 440, 380),
+  'qoshish-ayirish': bottom('qoshish', 440, 330),
   husnixat: bottom('maktab', 520, 440),
 };
 
@@ -76,9 +79,10 @@ export const CAN = bottom('suvdon', 100, 80);
 export const DROP =
   '<svg viewBox="0 0 24 30"><path d="M12 1c6 9 10 13 10 18a10 10 0 0 1-20 0C2 14 6 10 12 1z" fill="#2F8FBF"/><path d="M7 19a5 5 0 0 0 4 5" stroke="#D5F1FA" stroke-width="2.5" fill="none" stroke-linecap="round"/></svg>';
 
-/** Bosh ekran — bog'. Ariq faqat ko'prik (Chiziqlar) bor joyda. */
-export const gardenScene = (river: boolean, onePlace = false): string =>
-  scene(onePlace ? 'fon67' : river ? 'fon5' : 'fon34', sun(180, 28, 84) + cloud(262, 34, 78));
+/** Bosh ekran — bog': har yoshning o'z sahnasi (ariq faqat 5 yoshda — ko'prik, "Chiziqlar"). */
+const FON: Readonly<Record<AgeId, string>> = { '3-4': 'fon34', '5': 'fon5', '6-7': 'fon67' };
+export const gardenScene = (age: AgeId): string =>
+  scene(FON[age], sun(180, 28, 84) + cloud(262, 34, 78));
 
 export const startScene = (): string =>
   scene('start', sun(286, 116, 116) + cloud(18, 96, 104) + cloud(196, 40, 60));

@@ -38,7 +38,7 @@
 - [x] Ketma-ketlikni davom ettir: AB → AAB/ABB → ABC
 - [x] Butun ilova yangi alifboda (Ö Ğ Ş Ç)
 - [x] Chiziqlar (yozuvga tayyorgarlik): barmoq bilan nuqtali chiziq ustidan, 3 daraja
-- [ ] Chiziqlar iboralari uchun ovoz (TTS)
+- [x] Chiziqlar iboralari uchun ovoz (TTS)
 
 ## 3-bosqich — 6–7 yosh
 
@@ -46,8 +46,8 @@
 - [ ] Husnixat: bosh (katta) yozma harflar
 - [ ] Husnixat: Ş Ç — rasmiy yozma shakli chiqqach (2027/28 darsliklari)
 - [ ] Husnixat: harf shakllarini egasi daftar bilan solishtirib tasdiqlaydi
-- [ ] Bo'g'inlab o'qish
-- [ ] Qo'shish / ayirish (10 gacha)
+- [x] Bo'g'inlab o'qish: 26 soʻz, 3 daraja (oʻqib rasmini topish → 2 boʻgʻindan → 3 boʻgʻindan soʻz yasash)
+- [x] Qo'shish / ayirish (10 gacha): 3 daraja (5 gacha → 10 gacha → ayirish), predmetlar koʻrinib keladi/ketadi
 - [ ] Mantiqiy topishmoqlar
 - [ ] Murakkab shakllar: trapetsiya, beshburchak — "Shakllarni topish" 4-darajasi yoki alohida o'yin (romb va olti burchak 3–4 yoshga koʻchirildi)
 - [ ] Soat
@@ -71,7 +71,7 @@
 - [ ] 2. Sanash (o'rik terish) va Hayvonlar (hovlida qidirish) sahnaga → **3–5 bola bilan sinov**
 - [ ] 3. Ranglar (gul ekish), Shakllar (uy qurish), Katta-kichik
 - [ ] 4. 5 yosh o'yinlari va yetishmayotgan ovozlar (`nihol.*`, `amal.*`, chiziqlar, husnixat)
-- [ ] 5. 6–7 yosh: bo'g'inlab o'qish, qo'shish-ayirish
+- [x] 5. 6–7 yosh: bo'g'inlab o'qish, qo'shish-ayirish
 - [ ] 6. Diniy bo'lim — faqat egasi tasdiqlagan matnlar bilan
 
 ### 3D ko'rinish (`tools/rasm3d/`) — o'yinlar mantig'i o'zgarmaydi, faqat rasmlar almashadi

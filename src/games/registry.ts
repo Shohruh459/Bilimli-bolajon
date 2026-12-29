@@ -63,6 +63,18 @@ export const GAMES: readonly GameMeta[] = [
     load: () => import('./lines/index'),
   },
   {
+    id: 'qoshish-ayirish',
+    age: '6-7',
+    title: 'Qöşiş — ayiriş',
+    load: () => import('./add-sub/index'),
+  },
+  {
+    id: 'oqish',
+    age: '6-7',
+    title: 'Böğinlab öqiş',
+    load: () => import('./syllables/index'),
+  },
+  {
     id: 'husnixat',
     age: '6-7',
     title: 'Husnixat',

@@ -45,6 +45,9 @@ npm run ovozlar                           # docs/OVOZLAR.md: ✅ qo'lda, 🤖 TT
 # yoki bittada: npm run tts
 ```
 
+Backend'siz (VoiceStudio o'rnatilmagan sessiyada): `pip install omnivoice soundfile`, so'ng
+`python3 scripts/gen-tts.py --lokal` — ovoz, namuna va seed bir xil (`scripts/tts_lokal.py`). `--only KALIT …` — faqat shu iboralar.
+
 Uzilib qolsa — qayta ishga tushiring: tayyor fayllar o'tkazib yuboriladi.
 Bitta iborani qayta yaratish: `npm run tts:reja -- --only praise.zor --force`.
 Ibora `phrases.ts` dan o'chirilsa — `npm run tts:reja -- --tozala` uning TTS faylini va manifest yozuvini

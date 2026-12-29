@@ -27,4 +27,4 @@ python siq.py png/bog ../../src/assets/rasm/bog
 ```
 
 `SPP` — sifat (yakuniy 40), `THR` — oqimlar soni, `YARIM=1` — yarim o'lchamli tez sinov.
-Sahna koordinatasi ilovadagi bilan bir xil (360×640). Yo'l va ariq chiziqlari `bogcha.py` dagi `LONG`, `SHORT`, `ARIQ`.
+Sahna koordinatasi ilovadagi bilan bir xil (360×640). Yo'l va ariq chiziqlari `bogcha.py` dagi `LONG`, `ARIQ`.

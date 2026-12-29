@@ -43,8 +43,14 @@ def to_mp3(wav: pathlib.Path, out: pathlib.Path) -> None:
                     "-map_metadata", "-1", str(out)], check=True)
 
 
+LOKAL = False  # --lokal: backend'siz, OmniVoice shu jarayonda (scripts/tts_lokal.py)
+
+
 def synth(pid: str, say: str, seed: int, speed: float, tries: int = 3) -> bytes:
     """Backend endigina ishga tushganda (model yuklanayotganda) birinchi so'rov 400/5xx qaytarishi mumkin."""
+    if LOKAL:
+        import tts_lokal
+        return tts_lokal.synth_line(pid, say, seed, speed)
     for n in range(1, tries + 1):
         try:
             return tts_vs.synth_line(pid, say, seed, speed)
@@ -60,11 +66,17 @@ def main() -> None:
     p = argparse.ArgumentParser()
     p.add_argument("--limit", type=int, default=0, help="faqat birinchi N ta (sinov)")
     p.add_argument("--out", help="namuna papkasi: manifest o'zgarmaydi")
+    p.add_argument("--lokal", action="store_true", help="VoiceStudio backend'isiz (pip install omnivoice)")
+    p.add_argument("--only", nargs="*", help="faqat shu kalitlar")
     a = p.parse_args()
+    global LOKAL
+    LOKAL = a.lokal
 
     if not PLAN.exists():
         sys.exit("XATO: avval reja: npm run tts:reja")
     items = json.loads(PLAN.read_text(encoding="utf-8"))
+    if a.only:
+        items = [it for it in items if it["key"] in a.only]
     if a.limit:
         items = items[: a.limit]
     manifest = json.loads(MANIFEST.read_text(encoding="utf-8"))
@@ -74,8 +86,9 @@ def main() -> None:
     out_dir = pathlib.Path(a.out) if a.out else AUDIO
     out_dir.mkdir(parents=True, exist_ok=True)
 
-    tts_vs.check_backend()
-    pid = tts_vs.ensure_profile()
+    if not LOKAL:
+        tts_vs.check_backend()
+    pid = "" if LOKAL else tts_vs.ensure_profile()
     tmp = pathlib.Path(tempfile.mkdtemp())
     for i, it in enumerate(items, 1):
         key, say = it["key"], it["say"]

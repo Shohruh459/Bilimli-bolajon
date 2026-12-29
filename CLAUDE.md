@@ -395,3 +395,15 @@ Pipe (`| grep`, `| tail`) ishlatilsa, exit kodi pipe'ning oxirgi buyrug'iniki bo
 - **0.14.0 — 3D ko'rinish, 4-bosqich (oxirgi): ekranlar, 2026-12-26**
   - O'yin, daraja, yakun, yosh va sozlamalar foni — bitta sokin 3D tekislik (`maydon.webp`, `body` fonida takrorlanadi).
   - 3D yulduzcha va qulf (`tools/rasm3d/belgilar.py`), yakunda laylakcha. Yotiq telefonda kartalar yonma-yon.
+- **0.15.0 — yetishmagan ovozlar, 2026-12-26**
+  - Nihol, amal, Chiziqlar, Husnixat: 55 ta sun'iy ovoz (jami 279/279). `gen-tts.py --lokal` — backend'siz.
+  - Bitta undoshli harf nomi gap boshida yutilsa, `say` da "Endi … harfini yoz!" (ekranda `text` o'zgarmaydi).
+- **0.16.0 — "Qöşiş — ayiriş" (6–7 yosh), 2026-12-27**
+  - `games/add-sub/`: 5 gacha → 10 gacha → ayirish. Avval predmetlar (keladi/ketadi), keyin misol va 3 javob;
+    xatoda birga sanaladi, 2 xatodan keyin raqam bilan. Natija ovozi — mavjud `raqamlar.bu.*`.
+  - 6–7 yosh sahnasi (`fon67`) qayta chizildi: 2 joy + keyingi o'yin uchun bo'sh joy [222, 268, 134, 148].
+- **0.17.0 — "Böğinlab öqiş" (6–7 yosh), 2026-12-29**
+  - `games/syllables/`, so'zlar `content/words.ts` (26 ta, faqat tayyor rasmi borlari): o'qib rasmini topish →
+    2 bo'g'indan → 3 bo'g'indan so'z yasash. Ortiqcha bo'g'in boshqa so'z yasamaydi (`extraTiles`).
+  - So'z ovozi bo'g'inlab: `say` da har bo'g'in alohida qatorda ("Ol.\nMa.\nOlma!") — bitta qatorda juda tez chiqadi.
+- **0.17.1, 2026-12-29** — "ğildirak" imlosi tuzatildi (egasi topdi). Yangi so'z qo'shilganda imlo lug'atdan tekshiriladi, ayniqsa Ğ/Ö.

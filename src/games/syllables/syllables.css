@@ -1,0 +1,184 @@
+/* "Bo'g'inlab o'qish" — o'yin chunk'i bilan yuklanadi */
+.rd-body {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+}
+
+.rd-word,
+.rd-slots {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.rd-word {
+  width: 100%;
+  min-height: 130px;
+  background: var(--c-white);
+  border-radius: var(--radius-lg);
+  box-shadow: 0 var(--edge) 0 var(--c-line);
+}
+
+.rd-part,
+.rd-slot,
+.rd-tile__text {
+  font-size: 3.4rem;
+  font-weight: 1000;
+  line-height: 1.2;
+}
+
+.rd-part + .rd-part::before {
+  content: '-';
+  padding: 0 4px;
+  color: var(--c-navy-soft);
+}
+
+.is-a {
+  color: #c93a3a;
+}
+
+.is-b {
+  color: #1f6fb5;
+}
+
+.rd-card {
+  flex: 0 1 190px;
+  aspect-ratio: 1;
+  min-height: 0;
+  padding: 10px;
+  background: var(--c-white);
+  border-radius: var(--radius-lg);
+  box-shadow: 0 var(--edge) 0 var(--c-line);
+}
+
+.rd-card .art,
+.rd-card .art svg,
+.rd-picture .art svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.rd-slots {
+  gap: 8px;
+}
+
+.rd-slot {
+  display: grid;
+  place-items: center;
+  min-width: 96px;
+  height: 72px;
+  padding: 0 8px;
+  background: rgb(255 255 255 / 70%);
+  border: 3px dashed var(--c-line);
+  border-radius: 16px;
+  font-size: 2.6rem;
+}
+
+.rd-slot.is-next {
+  border-color: var(--c-coral);
+}
+
+.rd-slot.is-full {
+  background: var(--c-white);
+  border: 3px solid var(--c-grass);
+}
+
+.rd-options {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  padding-bottom: 8px;
+}
+
+.rd-options[data-count='4'] {
+  grid-template-columns: 1fr 1fr;
+}
+
+.rd-picture {
+  aspect-ratio: 1;
+  min-width: var(--tap-min);
+  padding: 0;
+}
+
+.rd-picture .art {
+  width: 88%;
+  height: 88%;
+}
+
+.rd-tile {
+  min-width: var(--tap-min);
+  height: var(--tap-min);
+  padding: 0;
+}
+
+.rd-tile__text {
+  font-size: 2.6rem;
+}
+
+.rd-tile.is-used {
+  opacity: 0.25;
+}
+
+.rd-picture.is-correct {
+  --btn-bg: #e9f8eb;
+  --btn-edge: var(--c-grass);
+  outline: 5px solid var(--c-grass);
+  outline-offset: -5px;
+}
+
+.rd-picture.is-dim {
+  opacity: 0.35;
+  transition: opacity 250ms ease;
+}
+
+.rd-dots {
+  display: flex;
+  gap: 5px;
+}
+
+.rd-dots .dot {
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  background: var(--c-line);
+}
+
+.rd-dots .dot.is-done {
+  background: var(--c-sun);
+}
+
+.rd-dots .dot.is-now {
+  background: var(--c-coral);
+}
+
+/* Yotiq past ekran: rasm va kataklar yonma-yon, bo'g'inlar bir qatorda */
+@media (orientation: landscape) and (max-height: 520px) {
+  .rd-body {
+    flex-direction: row;
+  }
+
+  .rd-word {
+    min-height: 84px;
+  }
+
+  .rd-card {
+    flex: none;
+    width: 92px;
+    padding: 4px;
+  }
+
+  .rd-options[data-count='4'] {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .rd-options--top {
+    justify-content: center;
+    grid-template-columns: repeat(3, 110px);
+  }
+}

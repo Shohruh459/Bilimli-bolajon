@@ -3,7 +3,7 @@
 > Bu fayl avtomatik yaratiladi: `npm run ovozlar` (manba — `src/content/phrases.ts`).
 > Qo'lda tahrirlamang — matnni phrases.ts da o'zgartiring.
 
-**Holat:** 0 / 279 qoʻlda yozilgan, 224 ta vaqtinchalik sunʼiy ovoz (🤖 TTS).
+**Holat:** 0 / 314 qoʻlda yozilgan, 314 ta vaqtinchalik sunʼiy ovoz (🤖 TTS).
 
 🤖 — sunʼiy ovoz (`docs/TTS.md`). Qoʻlda yozilgan fayl qoʻyilsa, uni manifestdan
 (`src/assets/audio/uz/tts.json`) olib tashlang — keyin TTS unga hech qachon tegmaydi.
@@ -26,17 +26,17 @@
 | **menu**                             |                                                         |                                        |       |
 | `menu.tanla.mp3`                     | Qaysi öyinni öynaymiz?                                  | qiziqtiruvchi                          | 🤖    |
 | **nihol**                            |                                                         |                                        |       |
-| `nihol.suv-quy.mp3`                  | Niholingga suv quy!                                     | quvnoq                                 | ⬜    |
-| `nihol.osyapti.mp3`                  | Qara, niholing ösyapti!                                 | hayratli                               | ⬜    |
-| `nihol.daraxt.mp3`                   | Kiçkina niholdan katta daraxt ösdi!                     | hayratli, bayramona                    | ⬜    |
-| `nihol.suv-kerak.mp3`                | Niholga suv kerak. Kel, öynab suv yiğamiz!              | mayin                                  | ⬜    |
+| `nihol.suv-quy.mp3`                  | Niholingga suv quy!                                     | quvnoq                                 | 🤖    |
+| `nihol.osyapti.mp3`                  | Qara, niholing ösyapti!                                 | hayratli                               | 🤖    |
+| `nihol.daraxt.mp3`                   | Kiçkina niholdan katta daraxt ösdi!                     | hayratli, bayramona                    | 🤖    |
+| `nihol.suv-kerak.mp3`                | Niholga suv kerak. Kel, öynab suv yiğamiz!              | mayin                                  | 🤖    |
 | **amal**                             |                                                         |                                        |       |
-| `amal.gul.mp3`                       | Endi uyda: oyijon bilan gulga suv quy!                  | iliq                                   | ⬜    |
-| `amal.oyinchoq.mp3`                  | Endi uyda: öyinçoqlaringni joyiga yiğ!                  | iliq                                   | ⬜    |
-| `amal.dasturxon.mp3`                 | Endi uyda: dasturxon yozişga yordam ber!                | iliq                                   | ⬜    |
-| `amal.qol.mp3`                       | Endi uyda: ovqatdan oldin qölingni yuv!                 | iliq                                   | ⬜    |
-| `amal.rahmat.mp3`                    | Endi uyda: oyijon va dadajonga rahmat ayt!              | iliq                                   | ⬜    |
-| `amal.dumaloq.mp3`                   | Endi uyda: uçta dumaloq narsa top!                      | qiziqtiruvchi                          | ⬜    |
+| `amal.gul.mp3`                       | Endi uyda: oyijon bilan gulga suv quy!                  | iliq                                   | 🤖    |
+| `amal.oyinchoq.mp3`                  | Endi uyda: öyinçoqlaringni joyiga yiğ!                  | iliq                                   | 🤖    |
+| `amal.dasturxon.mp3`                 | Endi uyda: dasturxon yozişga yordam ber!                | iliq                                   | 🤖    |
+| `amal.qol.mp3`                       | Endi uyda: ovqatdan oldin qölingni yuv!                 | iliq                                   | 🤖    |
+| `amal.rahmat.mp3`                    | Endi uyda: oyijon va dadajonga rahmat ayt!              | iliq                                   | 🤖    |
+| `amal.dumaloq.mp3`                   | Endi uyda: uçta dumaloq narsa top!                      | qiziqtiruvchi                          | 🤖    |
 | **praise**                           |                                                         |                                        |       |
 | `praise.barakalla.mp3`               | Barakalla!                                              | xursand                                | 🤖    |
 | `praise.ofarin.mp3`                  | Ofarin!                                                 | xursand                                | 🤖    |
@@ -236,52 +236,89 @@
 | `qator.togri.mp3`                    | Ha, qator davom etdi!                                   | xursand                                | 🤖    |
 | `qator.daraja-ochildi.mp3`           | Yangi daraja oçildi! Endi qatorlar uzunroq!             | bayramona                              | 🤖    |
 | **chiziq**                           |                                                         |                                        |       |
-| `chiziq.intro.mp3`                   | Barmoğing bilan nuqtalar ustidan yur!                   | qiziqtiruvçi                           | ⬜    |
-| `chiziq.boshla.mp3`                  | Yaşil nuqtadan boşla!                                   | mayin                                  | ⬜    |
-| `chiziq.tik.mp3`                     | Tik çiziq çiz — yuqoridan pastga!                       | aniq                                   | ⬜    |
-| `chiziq.yotiq.mp3`                   | Yotiq çiziq çiz — çapdan öngga!                         | aniq                                   | ⬜    |
-| `chiziq.qiya.mp3`                    | Qiya çiziq çiz!                                         | aniq                                   | ⬜    |
-| `chiziq.tepalik.mp3`                 | Tepalik çiz — yuqoriga, keyin pastga!                   | quvnoq                                 | ⬜    |
-| `chiziq.arra.mp3`                    | Arra tişlarini çiz!                                     | quvnoq                                 | ⬜    |
-| `chiziq.kosa.mp3`                    | Kosa çiz!                                               | quvnoq                                 | ⬜    |
-| `chiziq.koprik.mp3`                  | Köprik çiz!                                             | quvnoq                                 | ⬜    |
-| `chiziq.tolqin.mp3`                  | Dengiz tölqinini çiz!                                   | mayin                                  | ⬜    |
-| `chiziq.ilgak.mp3`                   | Ilgak çiz — pastga, keyin qayril!                       | aniq                                   | ⬜    |
-| `chiziq.doira.mp3`                   | Doira çiz — tepadan boşla!                              | aniq                                   | ⬜    |
-| `chiziq.oval.mp3`                    | Oval çiz — xuddi tuxumdek!                              | quvnoq                                 | ⬜    |
-| `chiziq.ilmoq.mp3`                   | Ilmoqlar çiz!                                           | quvnoq                                 | ⬜    |
-| `chiziq.spiral.mp3`                  | Şilliqqurtning uyini çiz!                               | öyinqaroq                              | ⬜    |
-| `chiziq.daraja-ochildi.mp3`          | Yangi daraja oçildi! Endi çiziqlar qiyinroq!            | bayramona                              | ⬜    |
+| `chiziq.intro.mp3`                   | Barmoğing bilan nuqtalar ustidan yur!                   | qiziqtiruvçi                           | 🤖    |
+| `chiziq.boshla.mp3`                  | Yaşil nuqtadan boşla!                                   | mayin                                  | 🤖    |
+| `chiziq.tik.mp3`                     | Tik çiziq çiz — yuqoridan pastga!                       | aniq                                   | 🤖    |
+| `chiziq.yotiq.mp3`                   | Yotiq çiziq çiz — çapdan öngga!                         | aniq                                   | 🤖    |
+| `chiziq.qiya.mp3`                    | Qiya çiziq çiz!                                         | aniq                                   | 🤖    |
+| `chiziq.tepalik.mp3`                 | Tepalik çiz — yuqoriga, keyin pastga!                   | quvnoq                                 | 🤖    |
+| `chiziq.arra.mp3`                    | Arra tişlarini çiz!                                     | quvnoq                                 | 🤖    |
+| `chiziq.kosa.mp3`                    | Kosa çiz!                                               | quvnoq                                 | 🤖    |
+| `chiziq.koprik.mp3`                  | Köprik çiz!                                             | quvnoq                                 | 🤖    |
+| `chiziq.tolqin.mp3`                  | Dengiz tölqinini çiz!                                   | mayin                                  | 🤖    |
+| `chiziq.ilgak.mp3`                   | Ilgak çiz — pastga, keyin qayril!                       | aniq                                   | 🤖    |
+| `chiziq.doira.mp3`                   | Doira çiz — tepadan boşla!                              | aniq                                   | 🤖    |
+| `chiziq.oval.mp3`                    | Oval çiz — xuddi tuxumdek!                              | quvnoq                                 | 🤖    |
+| `chiziq.ilmoq.mp3`                   | Ilmoqlar çiz!                                           | quvnoq                                 | 🤖    |
+| `chiziq.spiral.mp3`                  | Şilliqqurtning uyini çiz!                               | öyinqaroq                              | 🤖    |
+| `chiziq.daraja-ochildi.mp3`          | Yangi daraja oçildi! Endi çiziqlar qiyinroq!            | bayramona                              | 🤖    |
+| **oqish**                            |                                                         |                                        |       |
+| `oqish.intro.mp3`                    | Kel, böğinlab öqiymiz!                                  | quvnoq                                 | 🤖    |
+| `oqish.top.mp3`                      | Sözni öqi va rasmini top!                               | aniq                                   | 🤖    |
+| `oqish.yasa.mp3`                     | Rasmga qara va böğinlardan söz yasa!                    | aniq                                   | 🤖    |
+| `oqish.daraja-ochildi.mp3`           | Yangi daraja oçildi! Endi sözlarni özing yasaysan!      | tantanali, quvnoq                      | 🤖    |
+| `oqish.soz.olma.mp3`                 | Ol-ma. Olma!                                            | böğinlab, sekin                        | 🤖    |
+| `oqish.soz.banan.mp3`                | Ba-nan. Banan!                                          | böğinlab, sekin                        | 🤖    |
+| `oqish.soz.baliq.mp3`                | Ba-liq. Baliq!                                          | böğinlab, sekin                        | 🤖    |
+| `oqish.soz.uzum.mp3`                 | U-zum. Uzum!                                            | böğinlab, sekin                        | 🤖    |
+| `oqish.soz.sabzi.mp3`                | Sab-zi. Sabzi!                                          | böğinlab, sekin                        | 🤖    |
+| `oqish.soz.eshik.mp3`                | E-şik. Eşik!                                            | böğinlab, sekin                        | 🤖    |
+| `oqish.soz.qovun.mp3`                | Qo-vun. Qovun!                                          | böğinlab, sekin                        | 🤖    |
+| `oqish.soz.sigir.mp3`                | Si-gir. Sigir!                                          | böğinlab, sekin                        | 🤖    |
+| `oqish.soz.tuxum.mp3`                | Tu-xum. Tuxum!                                          | böğinlab, sekin                        | 🤖    |
+| `oqish.soz.kitob.mp3`                | Ki-tob. Kitob!                                          | böğinlab, sekin                        | 🤖    |
+| `oqish.soz.ordak.mp3`                | Ör-dak. Ördak!                                          | böğinlab, sekin                        | 🤖    |
+| `oqish.soz.tarvuz.mp3`               | Tar-vuz. Tarvuz!                                        | böğinlab, sekin                        | 🤖    |
+| `oqish.soz.tovuq.mp3`                | To-vuq. Tovuq!                                          | böğinlab, sekin                        | 🤖    |
+| `oqish.soz.bulut.mp3`                | Bu-lut. Bulut!                                          | böğinlab, sekin                        | 🤖    |
+| `oqish.soz.yulduz.mp3`               | Yul-duz. Yulduz!                                        | böğinlab, sekin                        | 🤖    |
+| `oqish.soz.koptok.mp3`               | Kop-tok. Koptok!                                        | böğinlab, sekin                        | 🤖    |
+| `oqish.soz.qarga.mp3`                | Qar-ğa. Qarğa!                                          | böğinlab, sekin                        | 🤖    |
+| `oqish.soz.apelsin.mp3`              | A-pel-sin. Apelsin!                                     | böğinlab, sekin                        | 🤖    |
+| `oqish.soz.qulupnay.mp3`             | Qu-lup-nay. Qulupnay!                                   | böğinlab, sekin                        | 🤖    |
+| `oqish.soz.deraza.mp3`               | De-ra-za. Deraza!                                       | böğinlab, sekin                        | 🤖    |
+| `oqish.soz.baqlajon.mp3`             | Baq-la-jon. Baqlajon!                                   | böğinlab, sekin                        | 🤖    |
+| `oqish.soz.soyabon.mp3`              | So-ya-bon. Soyabon!                                     | böğinlab, sekin                        | 🤖    |
+| `oqish.soz.ayiqcha.mp3`              | A-yiq-ça. Ayiqça!                                       | böğinlab, sekin                        | 🤖    |
+| `oqish.soz.qurbaqa.mp3`              | Qur-ba-qa. Qurbaqa!                                     | böğinlab, sekin                        | 🤖    |
+| `oqish.soz.gildirak.mp3`             | Ğil-di-rak. Ğildirak!                                   | böğinlab, sekin                        | 🤖    |
+| `oqish.soz.muzqaymoq.mp3`            | Muz-qay-moq. Muzqaymoq!                                 | böğinlab, sekin                        | 🤖    |
+| **qoshish**                          |                                                         |                                        |       |
+| `qoshish.intro.mp3`                  | Kel, qöşamiz va ayiramiz!                               | quvnoq                                 | 🤖    |
+| `qoshish.qosh.mp3`                   | Yana qöşildi. Hammasi neçta böldi?                      | qiziqtiruvchi                          | 🤖    |
+| `qoshish.ayir.mp3`                   | Bir neçtasi ketdi. Neçta qoldi?                         | qiziqtiruvchi                          | 🤖    |
+| `qoshish.sana.mp3`                   | Kel, sanab köramiz!                                     | mayin, dalda bilan                     | 🤖    |
+| `qoshish.daraja-ochildi.mp3`         | Yangi daraja oçildi! Endi yangi misollar!               | tantanali, quvnoq                      | 🤖    |
 | **husnixat**                         |                                                         |                                        |       |
-| `husnixat.intro.mp3`                 | Kel, harflarni çiroyli qilib yozamiz!                   | quvnoq                                 | ⬜    |
-| `husnixat.keyingi.mp3`               | Endi keyingi çiziqni yoz!                               | mayin                                  | ⬜    |
-| `husnixat.yoz.a.mp3`                 | A harfini yoz!                                          | aniq, harf nomini urğu bilan           | ⬜    |
-| `husnixat.yoz.b.mp3`                 | Be harfini yoz!                                         | aniq, harf nomini urğu bilan           | ⬜    |
-| `husnixat.yoz.d.mp3`                 | De harfini yoz!                                         | aniq, harf nomini urğu bilan           | ⬜    |
-| `husnixat.yoz.e.mp3`                 | E harfini yoz!                                          | aniq, harf nomini urğu bilan           | ⬜    |
-| `husnixat.yoz.f.mp3`                 | Fe harfini yoz!                                         | aniq, harf nomini urğu bilan           | ⬜    |
-| `husnixat.yoz.g.mp3`                 | Ge harfini yoz!                                         | aniq, harf nomini urğu bilan           | ⬜    |
-| `husnixat.yoz.h.mp3`                 | He harfini yoz!                                         | aniq, harf nomini urğu bilan           | ⬜    |
-| `husnixat.yoz.i.mp3`                 | I harfini yoz!                                          | aniq, harf nomini urğu bilan           | ⬜    |
-| `husnixat.yoz.j.mp3`                 | Je harfini yoz!                                         | aniq, harf nomini urğu bilan           | ⬜    |
-| `husnixat.yoz.k.mp3`                 | Ke harfini yoz!                                         | aniq, harf nomini urğu bilan           | ⬜    |
-| `husnixat.yoz.l.mp3`                 | Le harfini yoz!                                         | aniq, harf nomini urğu bilan           | ⬜    |
-| `husnixat.yoz.m.mp3`                 | Me harfini yoz!                                         | aniq, harf nomini urğu bilan           | ⬜    |
-| `husnixat.yoz.n.mp3`                 | Ne harfini yoz!                                         | aniq, harf nomini urğu bilan           | ⬜    |
-| `husnixat.yoz.o.mp3`                 | O harfini yoz!                                          | aniq, harf nomini urğu bilan           | ⬜    |
-| `husnixat.yoz.p.mp3`                 | Pe harfini yoz!                                         | aniq, harf nomini urğu bilan           | ⬜    |
-| `husnixat.yoz.q.mp3`                 | Qe harfini yoz!                                         | aniq, harf nomini urğu bilan           | ⬜    |
-| `husnixat.yoz.r.mp3`                 | Re harfini yoz!                                         | aniq, harf nomini urğu bilan           | ⬜    |
-| `husnixat.yoz.s.mp3`                 | Se harfini yoz!                                         | aniq, harf nomini urğu bilan           | ⬜    |
-| `husnixat.yoz.t.mp3`                 | Te harfini yoz!                                         | aniq, harf nomini urğu bilan           | ⬜    |
-| `husnixat.yoz.u.mp3`                 | U harfini yoz!                                          | aniq, harf nomini urğu bilan           | ⬜    |
-| `husnixat.yoz.v.mp3`                 | Ve harfini yoz!                                         | aniq, harf nomini urğu bilan           | ⬜    |
-| `husnixat.yoz.x.mp3`                 | Xe harfini yoz!                                         | aniq, harf nomini urğu bilan           | ⬜    |
-| `husnixat.yoz.y.mp3`                 | Ye harfini yoz!                                         | aniq, harf nomini urğu bilan           | ⬜    |
-| `husnixat.yoz.z.mp3`                 | Ze harfini yoz!                                         | aniq, harf nomini urğu bilan           | ⬜    |
-| `husnixat.yoz.oo.mp3`                | Ö harfini yoz!                                          | aniq, harf nomini urğu bilan           | ⬜    |
-| `husnixat.yoz.gg.mp3`                | Ğe harfini yoz!                                         | aniq, harf nomini urğu bilan           | ⬜    |
-| `husnixat.daraja-ochildi.mp3`        | Yangi daraja oçildi! Endi yangi harflar!                | bayramona                              | ⬜    |
+| `husnixat.intro.mp3`                 | Kel, harflarni çiroyli qilib yozamiz!                   | quvnoq                                 | 🤖    |
+| `husnixat.keyingi.mp3`               | Endi keyingi çiziqni yoz!                               | mayin                                  | 🤖    |
+| `husnixat.yoz.a.mp3`                 | A harfini yoz!                                          | aniq, harf nomini urğu bilan           | 🤖    |
+| `husnixat.yoz.b.mp3`                 | Be harfini yoz!                                         | aniq, harf nomini urğu bilan           | 🤖    |
+| `husnixat.yoz.d.mp3`                 | De harfini yoz!                                         | aniq, harf nomini urğu bilan           | 🤖    |
+| `husnixat.yoz.e.mp3`                 | E harfini yoz!                                          | aniq, harf nomini urğu bilan           | 🤖    |
+| `husnixat.yoz.f.mp3`                 | Fe harfini yoz!                                         | aniq, harf nomini urğu bilan           | 🤖    |
+| `husnixat.yoz.g.mp3`                 | Ge harfini yoz!                                         | aniq, harf nomini urğu bilan           | 🤖    |
+| `husnixat.yoz.h.mp3`                 | He harfini yoz!                                         | aniq, harf nomini urğu bilan           | 🤖    |
+| `husnixat.yoz.i.mp3`                 | I harfini yoz!                                          | aniq, harf nomini urğu bilan           | 🤖    |
+| `husnixat.yoz.j.mp3`                 | Je harfini yoz!                                         | aniq, harf nomini urğu bilan           | 🤖    |
+| `husnixat.yoz.k.mp3`                 | Ke harfini yoz!                                         | aniq, harf nomini urğu bilan           | 🤖    |
+| `husnixat.yoz.l.mp3`                 | Le harfini yoz!                                         | aniq, harf nomini urğu bilan           | 🤖    |
+| `husnixat.yoz.m.mp3`                 | Me harfini yoz!                                         | aniq, harf nomini urğu bilan           | 🤖    |
+| `husnixat.yoz.n.mp3`                 | Ne harfini yoz!                                         | aniq, harf nomini urğu bilan           | 🤖    |
+| `husnixat.yoz.o.mp3`                 | O harfini yoz!                                          | aniq, harf nomini urğu bilan           | 🤖    |
+| `husnixat.yoz.p.mp3`                 | Pe harfini yoz!                                         | aniq, harf nomini urğu bilan           | 🤖    |
+| `husnixat.yoz.q.mp3`                 | Qe harfini yoz!                                         | aniq, harf nomini urğu bilan           | 🤖    |
+| `husnixat.yoz.r.mp3`                 | Re harfini yoz!                                         | aniq, harf nomini urğu bilan           | 🤖    |
+| `husnixat.yoz.s.mp3`                 | Se harfini yoz!                                         | aniq, harf nomini urğu bilan           | 🤖    |
+| `husnixat.yoz.t.mp3`                 | Te harfini yoz!                                         | aniq, harf nomini urğu bilan           | 🤖    |
+| `husnixat.yoz.u.mp3`                 | U harfini yoz!                                          | aniq, harf nomini urğu bilan           | 🤖    |
+| `husnixat.yoz.v.mp3`                 | Ve harfini yoz!                                         | aniq, harf nomini urğu bilan           | 🤖    |
+| `husnixat.yoz.x.mp3`                 | Xe harfini yoz!                                         | aniq, harf nomini urğu bilan           | 🤖    |
+| `husnixat.yoz.y.mp3`                 | Ye harfini yoz!                                         | aniq, harf nomini urğu bilan           | 🤖    |
+| `husnixat.yoz.z.mp3`                 | Ze harfini yoz!                                         | aniq, harf nomini urğu bilan           | 🤖    |
+| `husnixat.yoz.oo.mp3`                | Ö harfini yoz!                                          | aniq, harf nomini urğu bilan           | 🤖    |
+| `husnixat.yoz.gg.mp3`                | Ğe harfini yoz!                                         | aniq, harf nomini urğu bilan           | 🤖    |
+| `husnixat.daraja-ochildi.mp3`        | Yangi daraja oçildi! Endi yangi harflar!                | bayramona                              | 🤖    |
 | **tafakkur**                         |                                                         |                                        |       |
 | `tafakkur.olma.mp3`                  | Qara, olma qanday çiroyli qizil!                        | hayratli                               | 🤖    |
 | `tafakkur.qulupnay.mp3`              | Qulupnay qizil va şirin!                                | iliq                                   | 🤖    |
