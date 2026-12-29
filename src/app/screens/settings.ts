@@ -11,6 +11,7 @@ import { ICONS } from '../../ui/icons';
 import { gate } from '../../ui/parent-gate';
 import { topBar } from '../../ui/topbar';
 import type { ScreenCtx } from '../screen';
+import { natijalar } from './natijalar';
 
 /** OmniVoice audio tokenizer (Higgs Audio 2 / Meta Llama 3) litsenziyasi, 1.b.i — matn o'zgartirilmaydi. */
 const TOKENIZER_NOTICE =
@@ -70,8 +71,10 @@ export async function settingsScreen({ root, scope, app }: ScreenCtx): Promise<v
     ageRow.append(b);
     return [a.id, b] as const;
   });
+  const results = h('div');
   const renderAge = () => {
     const age = getAge();
+    results.replaceChildren(...(age ? [natijalar(age)] : []));
     for (const [id, b] of ageBtns) b.setAttribute('aria-pressed', String(id === age));
   };
   renderAge();
@@ -94,6 +97,7 @@ export async function settingsScreen({ root, scope, app }: ScreenCtx): Promise<v
       return;
     }
     resetProgress();
+    renderAge();
     armed = false;
     resetBtn.textContent = 'Tozalandi ✓';
   });
@@ -108,11 +112,12 @@ export async function settingsScreen({ root, scope, app }: ScreenCtx): Promise<v
     h(
       'section',
       { class: 'screen settings', 'data-testid': 'settings' },
-      topBar(back, h('h1', { class: 'screen-title is-long' }, 'Sozlamalar'), null),
+      topBar(back, h('h1', { class: 'screen-title is-long' }, 'Ota-ona uçun'), null),
       h(
         'div',
         // Ota-ona ekrani uzun bo'lishi mumkin — bola himoyasi faqat shu yerda scroll'ga ruxsat beradi.
         { class: 'settings__list', 'data-scroll': '' },
+        results,
         ageRow,
         soundBtn,
         resetBtn,

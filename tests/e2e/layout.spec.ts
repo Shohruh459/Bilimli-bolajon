@@ -68,4 +68,17 @@ test.describe('Joylashuv', () => {
     await expectNoOverflow(page);
     await expectBigButtons(page);
   });
+
+  test('yotiq telefonda sahna foni ikkala çetgaça yetadi', async ({ page }) => {
+    await page.setViewportSize({ width: 800, height: 360 });
+    await seedAge(page, '6-7');
+    await start(page);
+    await expect(page.getByTestId('garden')).toBeVisible();
+    const tiles = await page
+      .getByTestId('garden')
+      .locator('.stage__bg image[href*="fon"]')
+      .evaluateAll((els) => els.map((e) => e.getBoundingClientRect().toJSON() as DOMRect));
+    expect(Math.min(...tiles.map((r) => r.left))).toBeLessThanOrEqual(0);
+    expect(Math.max(...tiles.map((r) => r.right))).toBeGreaterThanOrEqual(800);
+  });
 });

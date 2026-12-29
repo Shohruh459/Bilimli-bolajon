@@ -407,3 +407,15 @@ Pipe (`| grep`, `| tail`) ishlatilsa, exit kodi pipe'ning oxirgi buyrug'iniki bo
     2 bo'g'indan → 3 bo'g'indan so'z yasash. Ortiqcha bo'g'in boshqa so'z yasamaydi (`extraTiles`).
   - So'z ovozi bo'g'inlab: `say` da har bo'g'in alohida qatorda ("Ol.\nMa.\nOlma!") — bitta qatorda juda tez chiqadi.
 - **0.17.1, 2026-12-29** — "ğildirak" imlosi tuzatildi (egasi topdi). Yangi so'z qo'shilganda imlo lug'atdan tekshiriladi, ayniqsa Ğ/Ö.
+- **0.18.0 — film kabi ochilish, 2026-12-29**
+  - `app/screens/kirish.ts`: tong → kamera bog'ga tushadi → laylakcha uchib qo'nadi (3 kadr) → gullar → nom → tugma.
+    To'liq (7,6 s) faqat birinchi safar, ekranga tegsa o'tadi; keyin ~2 s, tugma darrov tayyor. Faqat transform/opacity.
+  - Brauzer bosishgacha ovoz chiqarmaydi: kuy (`sfx.enter`) "Boğga kir" bosilganda, kamera yaqinlashadi.
+  - Testlarda film `storageState` bayrog'i bilan qisqa; to'liq film — `tests/e2e/kirish.spec.ts`.
+- **0.19.0 — jonli bog', Soat, O'rik terish, ota-ona natijalari, 2026-12-29**
+  - Jonli bog' (`app/screens/jonli.ts`): kapalaklar, tebranadigan daraxt, laylakchaga tegsa uchib aylanib keladi.
+    `fon67` dagi o'rik daraxti endi fonda emas — alohida tebranadigan rasm (bir xil joyda, 4,200,112).
+  - "Soat" (6–7, `games/clock`): 1) siferblat → "3:00" 2) "3:00" → siferblat 3) yarim. Yordam: kerakli mil "nafas oladi".
+  - "O'rik terish" (3–4, `games/pick`): "Sanash" ichidagi rejim (`#/oyin/sanash/orik`), yulduzi `sanash.orik`.
+  - Natijalar (`app/screens/natijalar.ts`, darvoza ortida): oxirgi 7 kun, yulduzlar, tavsiya. Kunlik hisob
+    `ilmli:v1:kunlar` (31 kun) — faqat qurilmada; "tozalash" uni ham o'chiradi.

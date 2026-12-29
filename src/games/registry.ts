@@ -75,6 +75,12 @@ export const GAMES: readonly GameMeta[] = [
     load: () => import('./syllables/index'),
   },
   {
+    id: 'soat',
+    age: '6-7',
+    title: 'Soat',
+    load: () => import('./clock/index'),
+  },
+  {
     id: 'husnixat',
     age: '6-7',
     title: 'Husnixat',

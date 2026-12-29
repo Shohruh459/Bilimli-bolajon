@@ -4,7 +4,7 @@ import numpy as np
 from PIL import Image
 TEPA={f'nihol{i}':t for i,t in enumerate((420,290,215,175,100,100))}
 OQ=('qorodam','bulut')
-SOYASIZ=('yulduz','yulduzbosh','qulf')
+SOYASIZ=('yulduz','yulduzbosh','qulf','uchish0','uchish1','uchish2','ochgul0','ochgul1','ochgul2','kapalak','orik','orikxom')
 src,out=sys.argv[1:3];os.makedirs(out,exist_ok=True);jami=0
 for p in sorted(glob.glob(src+'/*.png')):
     n=os.path.basename(p)[:-4];a=np.asarray(Image.open(p).convert('RGBA')).astype(float);n=n.replace('shar_','shar');fon=n.startswith('fon') or n in('start','nihol','maydon')

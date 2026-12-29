@@ -83,6 +83,64 @@
   height: 42px;
 }
 
+/* Harf-harf tushadi (kirish filmi) */
+.start__title span {
+  display: inline-block;
+  white-space: pre;
+}
+
+.btn--start.is-wait {
+  visibility: hidden;
+}
+
+/* --- Kirish filmi (app/screens/kirish.ts) --- */
+.film {
+  inset: 0;
+  transform-origin: 55% 42%;
+  will-change: transform;
+}
+
+.film > * {
+  position: absolute;
+}
+
+.film__l {
+  inset: 0;
+  pointer-events: none;
+}
+
+.film__gul {
+  transform-origin: 50% 100%;
+}
+
+.film__gul svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.film__uch {
+  pointer-events: none;
+}
+
+.film__uch[hidden] {
+  display: none;
+}
+
+.film__uch svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+/* Tong oldi: butun ekran ustida, sahnadan keng */
+.stage > .film__tong {
+  inset: -100vh -100vw 0;
+  background: linear-gradient(rgb(28 34 88 / 88%), rgb(190 92 96 / 62%) 72%, rgb(50 40 86 / 70%));
+  pointer-events: none;
+}
+
 /* --- Bog' --- */
 .place {
   display: flex;
@@ -158,6 +216,41 @@
 .nihol-btn__water svg {
   width: 15px;
   height: 19px;
+}
+
+/* Jonli bog' (app/screens/jonli.ts) */
+.garden .stork {
+  pointer-events: auto;
+}
+
+.stork.is-away {
+  visibility: hidden;
+}
+
+.kapalak,
+.bog-daraxt {
+  pointer-events: none;
+}
+
+.kapalak span {
+  display: block;
+}
+
+.kapalak svg,
+.bog-daraxt svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.bog-daraxt,
+.place__art svg {
+  transform-origin: 50% 96%;
+}
+
+.film__uch.is-flip {
+  height: 100%; /* transform — ichidagi qanot kadrlari uchun yangi tayanch */
+  transform: scaleX(-1);
 }
 
 /* --- Nihol --- */

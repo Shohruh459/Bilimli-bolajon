@@ -1016,6 +1016,71 @@
       "say": "Rasmga qara va bo'g'inlardan so'z yasa!",
       "date": "2026-12-29"
     },
+    "orik.intro": {
+      "text": "Kel, örik teramiz!",
+      "say": "Kel! Endi o'rik teramiz!",
+      "date": "2026-12-29"
+    },
+    "orik.pishgan": {
+      "text": "Faqat pişganini ter!",
+      "say": "Faqat pishganini ter!",
+      "date": "2026-12-29"
+    },
+    "orik.son.n1": {
+      "text": "Bir!",
+      "say": "Bir!",
+      "date": "2026-12-29"
+    },
+    "orik.son.n2": {
+      "text": "Ikki!",
+      "say": "Ikki!",
+      "date": "2026-12-29"
+    },
+    "orik.son.n3": {
+      "text": "Uç!",
+      "say": "Uch!",
+      "date": "2026-12-29"
+    },
+    "orik.son.n4": {
+      "text": "Tört!",
+      "say": "To'rt!",
+      "date": "2026-12-29"
+    },
+    "orik.son.n5": {
+      "text": "Beş!",
+      "say": "Besh!",
+      "date": "2026-12-29"
+    },
+    "orik.ter.n1": {
+      "text": "Bitta örik ter!",
+      "say": "Bitta o'rik ter!",
+      "date": "2026-12-29"
+    },
+    "orik.ter.n2": {
+      "text": "Ikkita örik ter!",
+      "say": "Ikkita o'rik ter!",
+      "date": "2026-12-29"
+    },
+    "orik.ter.n3": {
+      "text": "Uçta örik ter!",
+      "say": "Uchta o'rik ter!",
+      "date": "2026-12-29"
+    },
+    "orik.ter.n4": {
+      "text": "Törtta örik ter!",
+      "say": "To'rtta o'rik ter!",
+      "date": "2026-12-29"
+    },
+    "orik.ter.n5": {
+      "text": "Beşta örik ter!",
+      "say": "Beshta o'rik ter!",
+      "date": "2026-12-29"
+    },
+    "orik.xom": {
+      "text": "Bu hali xom. Sabr qilsak, pişadi!",
+      "say": "Bu hali xom. Sabr qilsak, pishadi!",
+      "date": "2026-12-29"
+    },
     "praise.barakalla": {
       "text": "Barakalla!",
       "say": "Barakalla!",
@@ -1375,6 +1440,211 @@
       "text": "Yulduzni top!",
       "say": "Yulduzni top!",
       "date": "2026-10-24"
+    },
+    "soat.bu.n1": {
+      "text": "Soat bir böldi!",
+      "say": "Soat bir bo'ldi!",
+      "date": "2026-12-29"
+    },
+    "soat.bu.n10": {
+      "text": "Soat ön böldi!",
+      "say": "Soat o'n bo'ldi!",
+      "date": "2026-12-29"
+    },
+    "soat.bu.n11": {
+      "text": "Soat ön bir böldi!",
+      "say": "Soat o'n bir bo'ldi!",
+      "date": "2026-12-29"
+    },
+    "soat.bu.n12": {
+      "text": "Soat ön ikki böldi!",
+      "say": "Endi soat o'n ikki bo'ldi!",
+      "date": "2026-12-29"
+    },
+    "soat.bu.n2": {
+      "text": "Soat ikki böldi!",
+      "say": "Soat ikki bo'ldi!",
+      "date": "2026-12-29"
+    },
+    "soat.bu.n3": {
+      "text": "Soat uç böldi!",
+      "say": "Soat uch bo'ldi!",
+      "date": "2026-12-29"
+    },
+    "soat.bu.n4": {
+      "text": "Soat tört böldi!",
+      "say": "Soat to'rt bo'ldi!",
+      "date": "2026-12-29"
+    },
+    "soat.bu.n5": {
+      "text": "Soat beş böldi!",
+      "say": "Soat besh bo'ldi!",
+      "date": "2026-12-29"
+    },
+    "soat.bu.n6": {
+      "text": "Soat olti böldi!",
+      "say": "Soat olti bo'ldi!",
+      "date": "2026-12-29"
+    },
+    "soat.bu.n7": {
+      "text": "Soat yetti böldi!",
+      "say": "Soat yetti bo'ldi!",
+      "date": "2026-12-29"
+    },
+    "soat.bu.n8": {
+      "text": "Soat sakkiz böldi!",
+      "say": "Soat sakkiz bo'ldi!",
+      "date": "2026-12-29"
+    },
+    "soat.bu.n9": {
+      "text": "Soat toqqiz böldi!",
+      "say": "Soat toqqiz bo'ldi!",
+      "date": "2026-12-29"
+    },
+    "soat.daraja-ochildi": {
+      "text": "Yangi daraja oçildi! Endi yangi soatlar!",
+      "say": "Yangi daraja ochildi! Endi yangi soatlar!",
+      "date": "2026-12-29"
+    },
+    "soat.intro": {
+      "text": "Kel, soatni öqişni örganamiz!",
+      "say": "Kel, soatni o'qishni o'rganamiz!",
+      "date": "2026-12-29"
+    },
+    "soat.kalta": {
+      "text": "Kalta milga qara. U soatni körsatadi!",
+      "say": "Kalta milga qara. U soatni ko'rsatadi!",
+      "date": "2026-12-29"
+    },
+    "soat.necha": {
+      "text": "Qara, soat neça böldi?",
+      "say": "Qara, soat necha bo'ldi?",
+      "date": "2026-12-29"
+    },
+    "soat.pastda": {
+      "text": "Uzun mil pastga tuşdi. Bu — yarim degani!",
+      "say": "Uzun mil pastga tushdi. Bu, yarim degani!",
+      "date": "2026-12-29"
+    },
+    "soat.qaysi.n1": {
+      "text": "Qaysi soat birni körsatyapti?",
+      "say": "Qaysi soat birni ko'rsatyapti?",
+      "date": "2026-12-29"
+    },
+    "soat.qaysi.n10": {
+      "text": "Qaysi soat önni körsatyapti?",
+      "say": "Qaysi soat o'nni ko'rsatyapti?",
+      "date": "2026-12-29"
+    },
+    "soat.qaysi.n11": {
+      "text": "Qaysi soat ön birni körsatyapti?",
+      "say": "Qaysi soat o'n birni ko'rsatyapti?",
+      "date": "2026-12-29"
+    },
+    "soat.qaysi.n12": {
+      "text": "Qaysi soat ön ikkini körsatyapti?",
+      "say": "Qaysi soat o'n ikkini ko'rsatyapti?",
+      "date": "2026-12-29"
+    },
+    "soat.qaysi.n2": {
+      "text": "Qaysi soat ikkini körsatyapti?",
+      "say": "Qaysi soat ikkini ko'rsatyapti?",
+      "date": "2026-12-29"
+    },
+    "soat.qaysi.n3": {
+      "text": "Qaysi soat uçni körsatyapti?",
+      "say": "Qaysi soat uchni ko'rsatyapti?",
+      "date": "2026-12-29"
+    },
+    "soat.qaysi.n4": {
+      "text": "Qaysi soat törtni körsatyapti?",
+      "say": "Qaysi soat to'rtni ko'rsatyapti?",
+      "date": "2026-12-29"
+    },
+    "soat.qaysi.n5": {
+      "text": "Qaysi soat beşni körsatyapti?",
+      "say": "Qaysi soat beshni ko'rsatyapti?",
+      "date": "2026-12-29"
+    },
+    "soat.qaysi.n6": {
+      "text": "Qaysi soat oltini körsatyapti?",
+      "say": "Qaysi soat oltini ko'rsatyapti?",
+      "date": "2026-12-29"
+    },
+    "soat.qaysi.n7": {
+      "text": "Qaysi soat yettini körsatyapti?",
+      "say": "Qaysi soat yettini ko'rsatyapti?",
+      "date": "2026-12-29"
+    },
+    "soat.qaysi.n8": {
+      "text": "Qaysi soat sakkizni körsatyapti?",
+      "say": "Qaysi soat sakkizni ko'rsatyapti?",
+      "date": "2026-12-29"
+    },
+    "soat.qaysi.n9": {
+      "text": "Qaysi soat toqqizni körsatyapti?",
+      "say": "Endi qaysi soat, toqqizni ko'rsatyapti?",
+      "date": "2026-12-29"
+    },
+    "soat.yarim.n1": {
+      "text": "Soat bir yarim böldi!",
+      "say": "Soat bir yarim bo'ldi!",
+      "date": "2026-12-29"
+    },
+    "soat.yarim.n10": {
+      "text": "Soat ön yarim böldi!",
+      "say": "Soat o'n yarim bo'ldi!",
+      "date": "2026-12-29"
+    },
+    "soat.yarim.n11": {
+      "text": "Soat ön bir yarim böldi!",
+      "say": "Soat o'n bir yarim bo'ldi!",
+      "date": "2026-12-29"
+    },
+    "soat.yarim.n12": {
+      "text": "Soat ön ikki yarim böldi!",
+      "say": "Soat o'n ikki yarim bo'ldi!",
+      "date": "2026-12-29"
+    },
+    "soat.yarim.n2": {
+      "text": "Soat ikki yarim böldi!",
+      "say": "Soat ikki yarim bo'ldi!",
+      "date": "2026-12-29"
+    },
+    "soat.yarim.n3": {
+      "text": "Soat uç yarim böldi!",
+      "say": "Soat uch yarim bo'ldi!",
+      "date": "2026-12-29"
+    },
+    "soat.yarim.n4": {
+      "text": "Soat tört yarim böldi!",
+      "say": "Soat to'rt yarim bo'ldi!",
+      "date": "2026-12-29"
+    },
+    "soat.yarim.n5": {
+      "text": "Soat beş yarim böldi!",
+      "say": "Soat besh yarim bo'ldi!",
+      "date": "2026-12-29"
+    },
+    "soat.yarim.n6": {
+      "text": "Soat olti yarim böldi!",
+      "say": "Soat olti yarim bo'ldi!",
+      "date": "2026-12-29"
+    },
+    "soat.yarim.n7": {
+      "text": "Soat yetti yarim böldi!",
+      "say": "Soat yetti yarim bo'ldi!",
+      "date": "2026-12-29"
+    },
+    "soat.yarim.n8": {
+      "text": "Soat sakkiz yarim böldi!",
+      "say": "Soat sakkiz yarim bo'ldi!",
+      "date": "2026-12-29"
+    },
+    "soat.yarim.n9": {
+      "text": "Soat toqqiz yarim böldi!",
+      "say": "Soat toqqiz yarim bo'ldi!",
+      "date": "2026-12-29"
     },
     "start.salom": {
       "text": "Salom, bolajon! Kel, birga öynaymiz!",

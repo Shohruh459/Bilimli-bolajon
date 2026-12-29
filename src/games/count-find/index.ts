@@ -1,10 +1,12 @@
 /**
  * 3–4 yosh: "Sanash 1–5". "Qayerda ikkita?" — to'g'ri kartani bosganda ovoz sanab beradi.
+ *  "O'rik terish" (#/oyin/sanash/orik) — alohida rejim, games/pick.
  *  1) 1–3  2) + 4  3) + 5 (to'rtta karta)
  */
 import { COUNT_LEVELS, LEARN_COUNTS, type CountId } from '../../content/counting';
 import { createFindGame, type FindCategory } from '../../engine/find-game';
 import { COUNT_ART, numeral } from './art';
+import { MODE, PICK_ICON, pickGame, SEEN } from '../pick/index';
 import { GAME_ID, ITEMS } from './logic';
 
 const categories = Object.fromEntries(
@@ -25,4 +27,12 @@ export default createFindGame({
   categories,
   items: ITEMS,
   art: COUNT_ART,
+  extra: {
+    title: 'Örik teriş',
+    testId: 'extra-orik',
+    icon: PICK_ICON,
+    mode: MODE,
+    seenFlag: SEEN,
+  },
+  modes: { [MODE]: pickGame },
 });

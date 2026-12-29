@@ -15,7 +15,6 @@ import { chooseAgeScreen } from './screens/choose-age';
 import { gameScreen } from './screens/game';
 import { gardenScreen } from './screens/garden';
 import { niholScreen } from './screens/nihol';
-import { settingsScreen } from './screens/settings';
 import { startScreen } from './screens/start';
 
 let started = false;
@@ -50,17 +49,15 @@ export function createApp(root: HTMLElement): AppApi {
       document.documentElement.dataset.screen = 'start';
       // Bola hali o'ynamayapti — kutilayotgan SW yangilanishini shu yerda jim qo'llash xavfsiz.
       if (applyPendingUpdate()) return;
-      startScreen(ctx, () => {
+      startScreen(ctx, (leave) => {
         // Sinxron: gesture ichida AudioContext yaratiladi/resume qilinadi.
         const unlocked = unlockAudio();
         started = true;
         greet = true;
         // resume() ba'zi qurilmalarda osilib qolishi mumkin — ekranni kuttirmaymiz.
         const timeout = new Promise((r) => setTimeout(r, 800));
-        void Promise.race([unlocked, timeout]).then(() => {
-          sfx.tap();
-          render();
-        });
+        const ready = Promise.race([unlocked, timeout]).then(() => sfx.enter());
+        void Promise.all([ready, leave]).then(render);
       });
       return;
     }
@@ -82,7 +79,10 @@ export function createApp(root: HTMLElement): AppApi {
         void gameScreen(ctx, route.id, route.level ?? null, route.mode ?? null);
         return;
       case 'settings':
-        void settingsScreen(ctx);
+        // Ota-ona ekrani bolaga kerak emas — bosh chunk'ga kirmaydi (SW uni ham offline saqlaydi).
+        void import('./screens/settings').then((m) => {
+          if (!ctx.scope.disposed) return m.settingsScreen(ctx);
+        });
         return;
     }
   }

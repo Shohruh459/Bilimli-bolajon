@@ -3,7 +3,7 @@
 > Bu fayl avtomatik yaratiladi: `npm run ovozlar` (manba — `src/content/phrases.ts`).
 > Qo'lda tahrirlamang — matnni phrases.ts da o'zgartiring.
 
-**Holat:** 0 / 314 qoʻlda yozilgan, 314 ta vaqtinchalik sunʼiy ovoz (🤖 TTS).
+**Holat:** 0 / 368 qoʻlda yozilgan, 368 ta vaqtinchalik sunʼiy ovoz (🤖 TTS).
 
 🤖 — sunʼiy ovoz (`docs/TTS.md`). Qoʻlda yozilgan fayl qoʻyilsa, uni manifestdan
 (`src/assets/audio/uz/tts.json`) olib tashlang — keyin TTS unga hech qachon tegmaydi.
@@ -289,6 +289,62 @@
 | `qoshish.ayir.mp3`                   | Bir neçtasi ketdi. Neçta qoldi?                         | qiziqtiruvchi                          | 🤖    |
 | `qoshish.sana.mp3`                   | Kel, sanab köramiz!                                     | mayin, dalda bilan                     | 🤖    |
 | `qoshish.daraja-ochildi.mp3`         | Yangi daraja oçildi! Endi yangi misollar!               | tantanali, quvnoq                      | 🤖    |
+| **soat**                             |                                                         |                                        |       |
+| `soat.intro.mp3`                     | Kel, soatni öqişni örganamiz!                           | quvnoq                                 | 🤖    |
+| `soat.necha.mp3`                     | Qara, soat neça böldi?                                  | qiziqtiruvchi                          | 🤖    |
+| `soat.kalta.mp3`                     | Kalta milga qara. U soatni körsatadi!                   | mayin, dalda bilan                     | 🤖    |
+| `soat.pastda.mp3`                    | Uzun mil pastga tuşdi. Bu — yarim degani!               | mayin, dalda bilan                     | 🤖    |
+| `soat.daraja-ochildi.mp3`            | Yangi daraja oçildi! Endi yangi soatlar!                | tantanali, quvnoq                      | 🤖    |
+| `soat.bu.n1.mp3`                     | Soat bir böldi!                                         | xursand                                | 🤖    |
+| `soat.bu.n2.mp3`                     | Soat ikki böldi!                                        | xursand                                | 🤖    |
+| `soat.bu.n3.mp3`                     | Soat uç böldi!                                          | xursand                                | 🤖    |
+| `soat.bu.n4.mp3`                     | Soat tört böldi!                                        | xursand                                | 🤖    |
+| `soat.bu.n5.mp3`                     | Soat beş böldi!                                         | xursand                                | 🤖    |
+| `soat.bu.n6.mp3`                     | Soat olti böldi!                                        | xursand                                | 🤖    |
+| `soat.bu.n7.mp3`                     | Soat yetti böldi!                                       | xursand                                | 🤖    |
+| `soat.bu.n8.mp3`                     | Soat sakkiz böldi!                                      | xursand                                | 🤖    |
+| `soat.bu.n9.mp3`                     | Soat toqqiz böldi!                                      | xursand                                | 🤖    |
+| `soat.bu.n10.mp3`                    | Soat ön böldi!                                          | xursand                                | 🤖    |
+| `soat.bu.n11.mp3`                    | Soat ön bir böldi!                                      | xursand                                | 🤖    |
+| `soat.bu.n12.mp3`                    | Soat ön ikki böldi!                                     | xursand                                | 🤖    |
+| `soat.qaysi.n1.mp3`                  | Qaysi soat birni körsatyapti?                           | qiziqtiruvchi                          | 🤖    |
+| `soat.qaysi.n2.mp3`                  | Qaysi soat ikkini körsatyapti?                          | qiziqtiruvchi                          | 🤖    |
+| `soat.qaysi.n3.mp3`                  | Qaysi soat uçni körsatyapti?                            | qiziqtiruvchi                          | 🤖    |
+| `soat.qaysi.n4.mp3`                  | Qaysi soat törtni körsatyapti?                          | qiziqtiruvchi                          | 🤖    |
+| `soat.qaysi.n5.mp3`                  | Qaysi soat beşni körsatyapti?                           | qiziqtiruvchi                          | 🤖    |
+| `soat.qaysi.n6.mp3`                  | Qaysi soat oltini körsatyapti?                          | qiziqtiruvchi                          | 🤖    |
+| `soat.qaysi.n7.mp3`                  | Qaysi soat yettini körsatyapti?                         | qiziqtiruvchi                          | 🤖    |
+| `soat.qaysi.n8.mp3`                  | Qaysi soat sakkizni körsatyapti?                        | qiziqtiruvchi                          | 🤖    |
+| `soat.qaysi.n9.mp3`                  | Qaysi soat toqqizni körsatyapti?                        | qiziqtiruvchi                          | 🤖    |
+| `soat.qaysi.n10.mp3`                 | Qaysi soat önni körsatyapti?                            | qiziqtiruvchi                          | 🤖    |
+| `soat.qaysi.n11.mp3`                 | Qaysi soat ön birni körsatyapti?                        | qiziqtiruvchi                          | 🤖    |
+| `soat.qaysi.n12.mp3`                 | Qaysi soat ön ikkini körsatyapti?                       | qiziqtiruvchi                          | 🤖    |
+| `soat.yarim.n1.mp3`                  | Soat bir yarim böldi!                                   | xursand                                | 🤖    |
+| `soat.yarim.n2.mp3`                  | Soat ikki yarim böldi!                                  | xursand                                | 🤖    |
+| `soat.yarim.n3.mp3`                  | Soat uç yarim böldi!                                    | xursand                                | 🤖    |
+| `soat.yarim.n4.mp3`                  | Soat tört yarim böldi!                                  | xursand                                | 🤖    |
+| `soat.yarim.n5.mp3`                  | Soat beş yarim böldi!                                   | xursand                                | 🤖    |
+| `soat.yarim.n6.mp3`                  | Soat olti yarim böldi!                                  | xursand                                | 🤖    |
+| `soat.yarim.n7.mp3`                  | Soat yetti yarim böldi!                                 | xursand                                | 🤖    |
+| `soat.yarim.n8.mp3`                  | Soat sakkiz yarim böldi!                                | xursand                                | 🤖    |
+| `soat.yarim.n9.mp3`                  | Soat toqqiz yarim böldi!                                | xursand                                | 🤖    |
+| `soat.yarim.n10.mp3`                 | Soat ön yarim böldi!                                    | xursand                                | 🤖    |
+| `soat.yarim.n11.mp3`                 | Soat ön bir yarim böldi!                                | xursand                                | 🤖    |
+| `soat.yarim.n12.mp3`                 | Soat ön ikki yarim böldi!                               | xursand                                | 🤖    |
+| **orik**                             |                                                         |                                        |       |
+| `orik.intro.mp3`                     | Kel, örik teramiz!                                      | quvnoq                                 | 🤖    |
+| `orik.ter.n1.mp3`                    | Bitta örik ter!                                         | aniq                                   | 🤖    |
+| `orik.ter.n2.mp3`                    | Ikkita örik ter!                                        | aniq                                   | 🤖    |
+| `orik.ter.n3.mp3`                    | Uçta örik ter!                                          | aniq                                   | 🤖    |
+| `orik.ter.n4.mp3`                    | Törtta örik ter!                                        | aniq                                   | 🤖    |
+| `orik.ter.n5.mp3`                    | Beşta örik ter!                                         | aniq                                   | 🤖    |
+| `orik.son.n1.mp3`                    | Bir!                                                    | sekin, aniq                            | 🤖    |
+| `orik.son.n2.mp3`                    | Ikki!                                                   | sekin, aniq                            | 🤖    |
+| `orik.son.n3.mp3`                    | Uç!                                                     | sekin, aniq                            | 🤖    |
+| `orik.son.n4.mp3`                    | Tört!                                                   | sekin, aniq                            | 🤖    |
+| `orik.son.n5.mp3`                    | Beş!                                                    | sekin, aniq                            | 🤖    |
+| `orik.pishgan.mp3`                   | Faqat pişganini ter!                                    | mayin                                  | 🤖    |
+| `orik.xom.mp3`                       | Bu hali xom. Sabr qilsak, pişadi!                       | mayin, dalda bilan                     | 🤖    |
 | **husnixat**                         |                                                         |                                        |       |
 | `husnixat.intro.mp3`                 | Kel, harflarni çiroyli qilib yozamiz!                   | quvnoq                                 | 🤖    |
 | `husnixat.keyingi.mp3`               | Endi keyingi çiziqni yoz!                               | mayin                                  | 🤖    |

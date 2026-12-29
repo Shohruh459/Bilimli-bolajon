@@ -88,12 +88,42 @@ export function addStar(gameId: string): number {
   const all = read<Stars>('stars', {});
   all[gameId] = (all[gameId] ?? 0) + 1;
   write('stars', all);
+  addPlay(new Date());
   return all[gameId];
+}
+
+/** Bola yulduz olgan eng baland daraja ("<o'yin>.<n>" kalitlaridan); hali yo'q bo'lsa 0. */
+export function bestLevel(gameId: string): number {
+  return Object.entries(read<Stars>('stars', {}))
+    .filter(([k, v]) => k.startsWith(`${gameId}.`) && Number(v) > 0)
+    .reduce((best, [k]) => Math.max(best, Number(k.slice(gameId.length + 1)) || 0), 0);
+}
+
+// --- Kunlik hisob (ota-ona ekrani): qaysi kuni nechta o'yin tugatilgan ---
+const KEEP_DAYS = 31;
+const dayKey = (d: Date) =>
+  [d.getFullYear(), d.getMonth() + 1, d.getDate()].map((n) => String(n).padStart(2, '0')).join('-');
+
+export function addPlay(now: Date): void {
+  const all = read<Record<string, number>>('kunlar', {});
+  const key = dayKey(now);
+  all[key] = (Number(all[key]) || 0) + 1;
+  write('kunlar', Object.fromEntries(Object.entries(all).sort().slice(-KEEP_DAYS)));
+}
+
+/** Oxirgi 7 kun, eskisidan bugungacha. */
+export function weekPlays(now: Date): { weekday: number; count: number }[] {
+  const all = read<Record<string, number>>('kunlar', {});
+  return Array.from({ length: 7 }, (_, i) => {
+    const d = new Date(now.getFullYear(), now.getMonth(), now.getDate() - 6 + i);
+    return { weekday: d.getDay(), count: Number(all[dayKey(d)]) || 0 };
+  });
 }
 
 export function resetProgress(): void {
   write('stars', {});
   write('nihol', {});
+  write('kunlar', {});
 }
 
 // --- Nihol: har tugatilgan o'yin — 1 ta suv ---

@@ -8,9 +8,9 @@ import { h, svg } from './dom';
 export function scenePage(
   className: string,
   testId: string,
-  art: string,
+  art?: string,
 ): { page: HTMLElement; stage: HTMLElement } {
-  const stage = h('div', { class: 'stage' }, svg(art, 'stage__bg'));
+  const stage = h('div', { class: 'stage' }, art && svg(art, 'stage__bg'));
   const page = h('section', { class: `scene ${className}`, 'data-testid': testId }, stage);
   return { page, stage };
 }
