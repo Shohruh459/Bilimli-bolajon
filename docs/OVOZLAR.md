@@ -281,7 +281,7 @@
 | `oqish.soz.soyabon.mp3`              | So-ya-bon. Soyabon!                                     | böğinlab, sekin                        | 🤖    |
 | `oqish.soz.ayiqcha.mp3`              | A-yiq-ça. Ayiqça!                                       | böğinlab, sekin                        | 🤖    |
 | `oqish.soz.qurbaqa.mp3`              | Qur-ba-qa. Qurbaqa!                                     | böğinlab, sekin                        | 🤖    |
-| `oqish.soz.gildirak.mp3`             | Gil-di-rak. Gildirak!                                   | böğinlab, sekin                        | 🤖    |
+| `oqish.soz.gildirak.mp3`             | Ğil-di-rak. Ğildirak!                                   | böğinlab, sekin                        | 🤖    |
 | `oqish.soz.muzqaymoq.mp3`            | Muz-qay-moq. Muzqaymoq!                                 | böğinlab, sekin                        | 🤖    |
 | **qoshish**                          |                                                         |                                        |       |
 | `qoshish.intro.mp3`                  | Kel, qöşamiz va ayiramiz!                               | quvnoq                                 | 🤖    |

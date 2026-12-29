@@ -406,3 +406,4 @@ Pipe (`| grep`, `| tail`) ishlatilsa, exit kodi pipe'ning oxirgi buyrug'iniki bo
   - `games/syllables/`, so'zlar `content/words.ts` (26 ta, faqat tayyor rasmi borlari): o'qib rasmini topish →
     2 bo'g'indan → 3 bo'g'indan so'z yasash. Ortiqcha bo'g'in boshqa so'z yasamaydi (`extraTiles`).
   - So'z ovozi bo'g'inlab: `say` da har bo'g'in alohida qatorda ("Ol.\nMa.\nOlma!") — bitta qatorda juda tez chiqadi.
+- **0.17.1, 2026-12-29** — "ğildirak" imlosi tuzatildi (egasi topdi). Yangi so'z qo'shilganda imlo lug'atdan tekshiriladi, ayniqsa Ğ/Ö.

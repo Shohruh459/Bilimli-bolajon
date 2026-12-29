@@ -412,9 +412,9 @@ export const PHRASES = {
     say: 'Qur.\nBa.\nQa.\nQurbaqa!',
   },
   'oqish.soz.gildirak': {
-    text: 'Gil-di-rak. Gildirak!',
+    text: 'Ğil-di-rak. Ğildirak!',
     tone: 'böğinlab, sekin',
-    say: 'Gil.\nDi.\nRak.\nGildirak!',
+    say: 'Ğil.\nDi.\nRak.\nĞildirak!',
   },
   'oqish.soz.muzqaymoq': {
     text: 'Muz-qay-moq. Muzqaymoq!',

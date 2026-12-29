@@ -45,7 +45,7 @@ export const READ_WORDS: Readonly<Record<1 | 2 | 3, readonly ReadWord[]>> = {
     word('soyabon', 'so-ya-bon'),
     word('ayiqcha', 'a-yiq-ça'),
     word('qurbaqa', 'qur-ba-qa'),
-    word('gildirak', 'gil-di-rak'),
+    word('gildirak', 'ğil-di-rak'),
     word('muzqaymoq', 'muz-qay-moq'),
   ],
 };
