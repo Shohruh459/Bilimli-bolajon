@@ -26,7 +26,7 @@ const bottom = (id: string, w: number, h: number): string =>
 const scene = (bg: string, sky = '', front = ''): string => {
   const tile = image(url(bg), 0, -40, 361, 680);
   const mirror = (x: number) => `<g transform="translate(${x} 0) scale(-1 1)">${tile}</g>`;
-  return `<svg viewBox="0 0 360 640">${sky}${mirror(0.5)}${mirror(720)}<g transform="translate(-719 0)">${tile}</g>${tile}${front}</svg>`;
+  return `<svg viewBox="0 0 360 640">${sky}${mirror(0.5)}${mirror(720)}${[-719, 719].map((x) => `<g transform="translate(${x} 0)">${tile}</g>`).join('')}${tile}${front}</svg>`;
 };
 const sun = (cx: number, cy: number, size: number) =>
   image(url('quyosh'), cx - size / 2, cy - size / 2, size, size);
@@ -84,8 +84,20 @@ const FON: Readonly<Record<AgeId, string>> = { '3-4': 'fon34', '5': 'fon5', '6-7
 export const gardenScene = (age: AgeId): string =>
   scene(FON[age], sun(180, 28, 84) + cloud(262, 34, 78));
 
-export const startScene = (): string =>
-  scene('start', sun(286, 116, 116) + cloud(18, 96, 104) + cloud(196, 40, 60));
+/** Kirish sahnasi qatlamlari (app/screens/kirish.ts ularni alohida harakatlantiradi). */
+export const startLayers = () => {
+  const layer = (body: string) => `<svg viewBox="0 0 360 640">${body}</svg>`;
+  return {
+    sun: layer(sun(286, 116, 116)),
+    cloudA: layer(cloud(18, 96, 104)),
+    cloudB: layer(cloud(196, 40, 60)),
+    ground: scene('start'),
+  };
+};
+/** Uchayotgan laylakcha: qanot tepada, o'rtada, pastda. */
+export const UCHISH = [0, 1, 2].map((i) => bottom(`uchish${i}`, 100, 100));
+/** Ochiladigan gullar. */
+export const GUL = [belgi('ochgul0'), belgi('ochgul1'), belgi('ochgul2')] as const;
 
 /** Nihol ekrani; `grown` — avval o'stirilgan daraxtlar (uzoqdagi tepalikda bog' bo'lib turadi). */
 export const niholScene = (grown: number): string =>

@@ -50,17 +50,15 @@ export function createApp(root: HTMLElement): AppApi {
       document.documentElement.dataset.screen = 'start';
       // Bola hali o'ynamayapti — kutilayotgan SW yangilanishini shu yerda jim qo'llash xavfsiz.
       if (applyPendingUpdate()) return;
-      startScreen(ctx, () => {
+      startScreen(ctx, (leave) => {
         // Sinxron: gesture ichida AudioContext yaratiladi/resume qilinadi.
         const unlocked = unlockAudio();
         started = true;
         greet = true;
         // resume() ba'zi qurilmalarda osilib qolishi mumkin — ekranni kuttirmaymiz.
         const timeout = new Promise((r) => setTimeout(r, 800));
-        void Promise.race([unlocked, timeout]).then(() => {
-          sfx.tap();
-          render();
-        });
+        const ready = Promise.race([unlocked, timeout]).then(() => sfx.enter());
+        void Promise.all([ready, leave]).then(render);
       });
       return;
     }

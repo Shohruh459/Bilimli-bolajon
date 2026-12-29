@@ -69,6 +69,15 @@ export const sfx = {
       { freq: C6, at: 0.36, dur: 0.45, type: 'triangle', gain: 0.35 },
       { freq: G5, at: 0.36, dur: 0.45, type: 'sine', gain: 0.15 },
     ]),
+  /** Bog'ga kirish — qisqa, yumshoq kuy (kamera yaqinlashguncha tugaydi) */
+  enter: () =>
+    play([
+      { freq: C5, at: 0, dur: 0.3, type: 'triangle', gain: 0.16 },
+      { freq: G5, at: 0.13, dur: 0.3, type: 'triangle', gain: 0.16 },
+      { freq: A5, at: 0.26, dur: 0.3, type: 'triangle', gain: 0.16 },
+      { freq: C6, at: 0.4, dur: 0.6, type: 'sine', gain: 0.18 },
+      { freq: E5, at: 0.4, dur: 0.6, type: 'sine', gain: 0.1 },
+    ]),
   /** Element paydo bo'lishi — "pop" */
   pop: () => play([{ freq: D5, glide: A5, at: 0, dur: 0.08, type: 'sine', gain: 0.15 }]),
 };

@@ -17,6 +17,16 @@ export default defineConfig({
   use: {
     baseURL: `http://localhost:${PORT}${BASE_PATH}`,
     trace: 'retain-on-failure',
+    // Kirish filmi (~8 s) faqat o'z testida to'liq ko'rsatiladi (tests/e2e/kirish.spec.ts).
+    storageState: {
+      cookies: [],
+      origins: [
+        {
+          origin: `http://localhost:${PORT}`,
+          localStorage: [{ name: 'ilmli:v1:flags', value: '{"kirish":true}' }],
+        },
+      ],
+    },
     launchOptions: executablePath ? { executablePath } : {},
   },
   projects: [

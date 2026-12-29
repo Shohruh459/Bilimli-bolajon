@@ -163,19 +163,31 @@ def j_koprik():
     for i,x in enumerate(np.linspace(-1.1,1.1,19)): s=(F(x+.03)-F(x-.03))/.06;kub((x,0,F(x)),(.112,.86,.075),w if i%2 else C('#D9A066',.65),.018,rot(0,-math.degrees(math.atan(s)),0))
     for y in(-.40,.40):
         trubka([(x,y,F(x)-.09) for x in np.linspace(-1.14,1.14,11)],.06,d);trubka([(x,y,F(x)+.40) for x in np.linspace(-1.05,1.05,11)],.04,d);[trubka([(x,y,F(x)-.02),(x,y,F(x)+.42)],.036,d) for x in(-1.05,-.62,-.2,.2,.62,1.05)]
-def laylak():
-    W='#FFFDF6';K='#2B3247';O='#F4752B';L=Loy();L.ell((0,.16,1.02),(.36,.52,.38),W,.1,rot(-24,0,0)).egri([(0,-.10,1.18),(0,-.24,1.44),(0,-.24,1.66)],.23,.17,W,.1).ell((0,-.27,1.86),(.29,.30,.29),W,.06)
-    for x in(-1,1): L.ell((x*.33,.16,1.06),(.09,.40,.26),W,.015,rot(-26,0,0)).ell((x*.375,.40,.93),(.085,.46,.19),K,.012,rot(-32,0,0))
-    L.ell((0,.70,.80),(.14,.24,.09),K,.05,rot(-30,0,0));o=L.setka('l',mat('loy',None,.62,sheen=.3,sss=.05,bump=(38,.08,.01)),190);bpy.context.view_layer.update();y=Yuz(o);q=mat('k','#17100F',.12,coat=1);e=mat('oq','#FFFFFF',.2,emit=.9)
+def qanot(L,x,a,W,K): # yoyilgan qanot: a — yelka burchagi (yuqoriga +), uchi biroz orqada qoladi
+    p=np.array([x*.24,.30,1.24]);d=lambda q,k:np.array([x*math.cos(math.radians(q))*k,0,math.sin(math.radians(q))*k]);b=a*.55-6;t=p+d(a,.72);u=t+d(b,.62)
+    L.ell((p+t)/2+[0,.04,0],(.50,.30,.075),W,.06,rot(0,-x*a,0)).ell((t+u)/2+[0,.08,0],(.44,.25,.06),W,.05,rot(0,-x*b,0))
+    for i in range(5): f=i/4;L.ell(t*(1-f)+u*f+d(b,.12)+[0,.30-.10*f,-.01],(.10,.26-.03*i,.035),K,.015,rot(0,-x*b,-x*(14+f*52)))
+    for i in range(4): f=i/3;L.ell(p*(1-f)+t*f+[0,.32,-.01],(.12,.20,.035),K,.015,rot(0,-x*a,-x*8))
+def laylak(uch=None): # uch — uchayotgan holat: qanot burchagi
+    W='#FFFDF6';K='#2B3247';O='#F4752B';L=Loy()
+    if uch is not None:
+        L.ell((0,.42,1.10),(.34,.66,.33),W,.1,rot(-6,0,0)).egri([(0,-.10,1.18),(0,-.24,1.44),(0,-.24,1.66)],.23,.17,W,.1).ell((0,-.27,1.86),(.29,.30,.29),W,.06).ell((0,1.12,1.06),(.20,.24,.06),W,.06);[qanot(L,x,uch,W,K) for x in(-1,1)]
+    else: L.ell((0,.16,1.02),(.36,.52,.38),W,.1,rot(-24,0,0)).egri([(0,-.10,1.18),(0,-.24,1.44),(0,-.24,1.66)],.23,.17,W,.1).ell((0,-.27,1.86),(.29,.30,.29),W,.06)
+    for x in(-1,1) if uch is None else (): L.ell((x*.33,.16,1.06),(.09,.40,.26),W,.015,rot(-26,0,0)).ell((x*.375,.40,.93),(.085,.46,.19),K,.012,rot(-32,0,0))
+    if uch is None: L.ell((0,.70,.80),(.14,.24,.09),K,.05,rot(-30,0,0))
+    o=L.setka('l',mat('loy',None,.62,sheen=.3,sss=.05,bump=(38,.08,.01)),190 if uch is None else 260);bpy.context.view_layer.update();y=Yuz(o);q=mat('k','#17100F',.12,coat=1);e=mat('oq','#FFFFFF',.2,emit=.9)
     [y.koz(x,1.90,.075,q,e) for x in(-.145,.145)]
     for x in(-.21,.21): p,n=y.n(x,1.77);shar(p-n*.01,(.06,.02,.043),C('#FF9FA6',.7),rot(0,0,math.degrees(math.atan2(n[0],-n[1]))),20)
     Loy().cap((0,-.52,1.80),(0,-1.02,1.74),.075,.018,O,.02).cap((0,-.52,1.765),(0,-.92,1.715),.055,.014,'#E0601E',.02).setka('t',mat('t',None,.35,coat=.4),80);m=C(O,.45)
-    for x in(-.13,.13): trubka([(x,.14,.72),(x,.16,.40),(x,.14,.05)],(.042,.034),m);shar((x,.16,.40),.048,m,n=14);[trubka([(x,.13,.04),(x+.17*math.sin(a),.13-.19*math.cos(a),.03)],(.034,.025),m) for a in(-.55,0,.55)]
+    if uch is not None: [(trubka([(x,.80,.92),(x,1.25,.86),(x,1.72,.86)],(.042,.032),m),[trubka([(x,1.70,.86),(x+.10*k,1.90,.84)],(.030,.02),m) for k in(-1,0,1)]) for x in(-.10,.10)]
+    for x in(-.13,.13) if uch is None else (): trubka([(x,.14,.72),(x,.16,.40),(x,.14,.05)],(.042,.034),m);shar((x,.16,.40),.048,m,n=14);[trubka([(x,.13,.04),(x+.17*math.sin(a),.13-.19*math.cos(a),.03)],(.034,.025),m) for a in(-.55,0,.55)]
     # do'ppi: to'rt qirrali, bodom naqshli
     with Guruh() as g:
         d=C('#1D2B52',.75);w=C('#FFFFFF',.6);kub((0,0,.05),(.46,.46,.13),d,.05);qur('do',[(-.21,-.21,.10),(.21,-.21,.10),(.21,.21,.10),(-.21,.21,.10),(0,0,.21)],[[0,1,4],[1,2,4],[2,3,4],[3,0,4]],d)
         for a in range(4): R=rot(0,0,a*90);[shar(R@[t,-.233,.05],(.013,.012,.022),w,R,10) for t in(-.17,-.085,0,.085,.17)];p=R@[0,-.135,.150];Q=R@rot(28,0,0);shar(p,(.05,.032,.012),w,Q,16);shar(p+R@[.045,.028,.014],(.022,.022,.010),w,Q,12);trubka([R@rot(0,0,45)@[0,-.29,.115],[0,0,.215]],.010,w,6)
     g.qoy((0,-.24,2.07),1.16,8);g.e.rotation_euler=(math.radians(4),0,math.radians(45*0+8))
+def ochgul(c,c2): # ochiladigan gul (kirish sahnasi)
+    trubka([(0,0,0),(.015,0,.2),(0,0,.42)],(.022,.018),C('#4FA84A'),8);[shar((x*.10,0,.12),(.11,.03,.05),C('#5CB653'),rot(0,-x*32,0),14) for x in(-1,1)];gulcha((0,-.03,.46),.17,c,c2,(0,-1,.55))
 def suvdon():
     t=C('#2AA7BE',.35,.4);d=C('#1D7F98',.35,.4);sil((0,0,0),.40,.62,t,.05);aylan([(.37,0),(.42,.02),(.42,.05),(.37,.07)],d,(0,0,.56));trubka([(-.34,0,.18),(-.62,0,.40),(-.82,0,.72)],(.09,.055),t);aylan([(0,.0),(.06,.0),(.15,.10),(.15,.13),(0,.15)],d,(0,0,0)).matrix_world=__import__('mathutils').Matrix.Translation((-.82,0,.70))@__import__('mathutils').Matrix.Rotation(math.radians(-38),4,'Y');trubka([(.36,0,.55),(.70,0,.60),(.74,0,.26),(.38,0,.14)],.05,d);trubka([(-.30,0,.60),(-.16,0,.92),(.16,0,.92),(.30,0,.60)],.045,d)
 def quyosh():
@@ -267,10 +279,16 @@ def fon(nom,thr):
     nur('SUN',(46,0,-34),3.2 if not shom else 3.0,.25,(1,.94,.84) if not shom else (1,.80,.56));nur('SUN',(60,0,60),.7,.6,(.75,.87,1) if not shom else (1,.75,.72));kamera(tuple(UP*3.40-FW*30),tuple(UP*3.40),6.80)
 JOY=dict(ranglar=(j_ranglar,0),shakllar=(j_shakllar,-14),hayvonlar=(j_hayvonlar,0),kattakichik=(j_katta,0),sanash=(j_sanash,0),maktab=(j_maktab,0),raqamlar=(j_raqamlar,-12),juftini=(j_juft,0),ketma=(j_ketma,0),koprik=(j_koprik,8),qoshish=(j_qoshish,0),oqish=(j_oqish,0))
 KEN=dict(ranglar=(420,300),shakllar=(420,330),hayvonlar=(480,310),kattakichik=(420,310),sanash=(400,400),maktab=(520,440),raqamlar=(420,360),juftini=(440,300),ketma=(420,300),koprik=(440,300),qoshish=(440,330),oqish=(440,380))
+UCH=3.0 # uchayotgan laylakcha kadrining kengligi
 def bitta(nom,thr):
     spp=int(os.environ.get('SPP','48'));e=None;pitch=A;soya=True;keng=1.10;px=None
     if nom in JOY: px=KEN[nom];sahna(px,spp,thr,nom!='koprik');f,yaw=JOY[nom]
     elif nom=='laylak': px=(516,636);sahna(px,spp,thr);f,yaw=laylak,52;pitch=math.radians(10);keng=1.04
+    elif nom.startswith('uchish'): # kamera hamma kadrda bir xil
+        a=dict(uchish0=52,uchish1=14,uchish2=-28)[nom];sahna((600,600),spp,thr,False)
+        with Guruh() as g: laylak(a)
+        g.qoy((0,0,0),1,58);studiya();p=math.radians(10);cd=np.array([0,-math.cos(p),math.sin(p)]);c=np.array([-.47,0,1.30]);kamera(tuple(c+cd*20),tuple(c),UCH);return
+    elif nom.startswith('ochgul'): px=(160,160);sahna(px,spp,thr,False);f,yaw=(lambda:ochgul(*(('#FF9EC1','#FFD23F'),('#FFFFFF','#FFC930'),('#FFB52E','#FF7A3C'))[int(nom[-1])])),0;keng=1.06
     elif nom=='suvdon': px=(300,240);sahna(px,spp,thr,False);f,yaw=suvdon,14;pitch=math.radians(16);keng=1.03
     elif nom=='quyosh': px=(240,240);sahna(px,spp,thr,False);f,yaw=quyosh,0;pitch=0;keng=1.02
     elif nom=='bulut': px=(300,170);sahna(px,spp,thr,False);f,yaw=bulut,0;pitch=0;keng=1.03
@@ -282,8 +300,8 @@ def bitta(nom,thr):
     dg=bpy.context.evaluated_depsgraph_get();P=[]
     for o in bpy.data.objects:
         if o.type in('MESH','FONT') and o.name!='yer' and o not in e0: q=o.evaluated_get(dg);m=q.to_mesh();a=np.empty(len(m.vertices)*3);m.vertices.foreach_get('co',a);M=np.array(o.matrix_world);P.append(a.reshape(-1,3)@M[:3,:3].T+M[:3,3])
-    P=np.concatenate(P);u=P[:,0];v=P@up;as_=px[0]/px[1];W=max(np.ptp(u),np.ptp(v)*as_)*keng;H=W/as_;b=v.min()-(keng-1)*.32*H;c=np.array([(u.max()+u.min())/2,0,0])+up*(b+H/2);kamera(tuple(c+cd*20),tuple(c),max(W,H))
-FON=['fon34','fon5','fon67','start','nihol','maydon'];BOR=list(JOY)+['laylak','suvdon','quyosh','bulut']+[f'nihol{i}' for i in range(6)]
+    P=np.concatenate(P);u=P[:,0];v=P@up;as_=px[0]/px[1];W=max(np.ptp(u),np.ptp(v)*as_)*keng;H=W/as_;os.environ.get('OLCHAM') and print('OLCHAM',nom,W,H);b=v.min()-(keng-1)*.32*H;c=np.array([(u.max()+u.min())/2,0,0])+up*(b+H/2);kamera(tuple(c+cd*20),tuple(c),max(W,H))
+FON=['fon34','fon5','fon67','start','nihol','maydon'];BOR=list(JOY)+['laylak','uchish0','uchish1','uchish2','ochgul0','ochgul1','ochgul2','suvdon','quyosh','bulut']+[f'nihol{i}' for i in range(6)]
 if __name__=='__main__':
     out=sys.argv[1];thr=int(os.environ.get('THR','4'));os.makedirs(out,exist_ok=True)
     for n in sys.argv[2:] or FON+BOR:
