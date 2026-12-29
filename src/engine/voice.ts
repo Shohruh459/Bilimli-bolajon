@@ -25,6 +25,9 @@ const buffers = new Map<string, Promise<AudioBuffer | null>>();
 let token = 0;
 let current: { stop(): void } | null = null;
 
+/** Hamma ovoz fayllari: [ibora kaliti, manzil] (engine/offline.ts) */
+export const voiceUrls = (): [string, string][] => [...urlByKey];
+
 export function hasRecording(key: PhraseKey): boolean {
   return urlByKey.has(key);
 }

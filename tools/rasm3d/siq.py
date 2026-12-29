@@ -9,7 +9,7 @@ src,out=sys.argv[1:3];os.makedirs(out,exist_ok=True);jami=0
 for p in sorted(glob.glob(src+'/*.png')):
     n=os.path.basename(p)[:-4];a=np.asarray(Image.open(p).convert('RGBA')).astype(float);n=n.replace('shar_','shar');fon=n.startswith('fon') or n in('start','nihol','maydon')
     if not fon:
-        h,w=a.shape[:2];al=a[...,3]/255;soya=(a[...,:3].max(-1)<14)&(al<.93);x=np.minimum(np.arange(w),np.arange(w)[::-1])/(w*.16);y=np.minimum(np.arange(h)/(h*.10),1);f=np.clip(x,0,1)[None]*y[:,None];f=f*f*(3-2*f);b=np.clip((al-.05)/.95,0,1)*.62*f*(n not in SOYASIZ or 'narsa' in out);al=np.where(soya,b,al);a[...,3]=al*255
+        h,w=a.shape[:2];al=a[...,3]/255;soya=(a[...,:3].max(-1)<14)&(al<.93);x=np.minimum(np.arange(w),np.arange(w)[::-1])/(w*.16);y=np.minimum(np.arange(h)/(h*.10),1);f=np.clip(x,0,1)[None]*y[:,None];f=f*f*(3-2*f);b=np.clip((al-.05)/.95,0,1)*.62*f*(not(n in SOYASIZ or n.startswith('lola_')) or 'narsa' in out);al=np.where(soya,b,al);a[...,3]=al*255
         a[...,:3]=np.where(soya[...,None],(24,44,40),a[...,:3])
     if n in OQ: # oq predmet oq kartada ko'rinsin: yumshoq ko'kish hoshiya
         from scipy.ndimage import distance_transform_edt as edt

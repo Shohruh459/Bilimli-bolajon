@@ -18,12 +18,12 @@ const HOOK = 'M-6 -80 C0 -100 10 -102 10 -85';
 /** Oxiridagi kichik "dum" (keyingi harfga ulanish) */
 const tail = (x: number) => `C${x} 0 ${x + 12} 2 ${x + 24} -8`;
 /** Pastki ilmoq (g, j, y) — x dan boshlab */
-const lowLoop = (x: number) =>
+export const lowLoop = (x: number) =>
   `L${x} 100 C${x - 2} 160 ${x - 44} 160 ${x - 48} 135 C${x - 50} 110 ${x - 14} 70 ${x + 20} 12`;
 /** Pastki o'ng ilmoq (q, f) */
 const rightLoop = (x: number) =>
   `L${x} 100 C${x} 150 ${x + 44} 150 ${x + 42} 116 C${x + 40} 84 ${x + 14} 60 ${x + 32} 4`;
-const dot = (x: number, y = -152) => `M${x} ${y} L${x + 1} ${y + 7}`;
+export const dot = (x: number, y = -152) => `M${x} ${y} L${x + 1} ${y + 7}`;
 
 export const GLYPHS: Record<string, readonly string[]> = {
   o: [

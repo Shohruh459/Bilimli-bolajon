@@ -146,6 +146,30 @@
   font-weight: 1000;
 }
 
+/* Ikki qo'shimcha karta — yonma-yon, belgi ustida nom */
+.lp-extras {
+  display: flex;
+  gap: var(--gap);
+}
+
+.lp-extras .lp-extra:not(:only-child) {
+  flex: 1 1 0;
+  min-width: 0;
+  flex-direction: column;
+  justify-content: center;
+  gap: 2px;
+  padding: 6px 4px;
+}
+
+.lp-extras .lp-extra:not(:only-child) .lp-extra__icon svg {
+  width: 56px;
+  height: 56px;
+}
+
+.lp-extras .lp-extra:not(:only-child) .lp-extra__title {
+  font-size: 1.1rem;
+}
+
 /* 4+ daraja (Harflar): ixchamroq kartalar — 360×640 ekranga sig'adi, tugma baribir ≥ 90px */
 .lp--many .lp-level {
   min-height: 100px;
@@ -171,12 +195,14 @@
 }
 
 .lp-extra--top .lp-extra__icon svg {
-  width: 48px;
-  height: 48px;
+  display: block;
+  width: 42px;
+  height: 42px;
 }
 
 .lp-extra--top .lp-extra__title {
   font-size: 0.85rem;
+  line-height: 1;
 }
 
 /* 5+ daraja (Husnixat): ikki ustun, karta ichida tik joylashuv — 360×640 ga sig'adi */
@@ -236,6 +262,10 @@
     justify-content: center;
     gap: 6px;
     padding: 8px 6px;
+  }
+
+  .lp-extras {
+    display: contents;
   }
 
   .lp-levels .lp-extra {

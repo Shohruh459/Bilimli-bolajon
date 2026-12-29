@@ -12,11 +12,18 @@ Ilova ushbu g'oya asosida quriladi: **MUHABBAT → SHUKR → TAFAKKUR → ILM �
 - **Yosh guruhlari:** 3–4, 5, 6–7 va Diniy bo'lim (ota-ona bilan birga).
 - **Reklama, xarid, kuzatuv (tracking) yo'q.** Hech qanday ma'lumot yig'ilmaydi, tashqi so'rov yo'q.
 - **To'liq offline:** bir marta ochilgach internetsiz ishlaydi. Telefonga "Bosh ekranga qo'shish" mumkin.
-- **Arzon Android telefonlar uchun:** yengil (bosh sahifa ~11 KB JS), silliq animatsiyalar.
+- **Arzon Android telefonlar uchun:** yengil, silliq animatsiyalar.
 - **Bolaga mehribon:** katta tugmalar, xatoda urishmaydi ("Yana urinib koʻr"), ovoz + rasm + harakat.
 - **Diniy matnlar** faqat tekshirilib, tasdiqlangandan keyin qo'shiladi.
 
-Hozir tayyor o'yin: **3–4 yosh — "Ranglarni topish"**. Keyingilari: [docs/ROADMAP.md](docs/ROADMAP.md).
+Tayyor o'yinlar:
+
+- **3–4 yosh:** Ranglar (+ Gul ekish), Shakllar (+ Quramiz), Hayvonlar (+ Tanishuv, Bekinmachoq), Sanash
+  (+ O'rik terish), Katta — kichik
+- **5 yosh:** Harflar (+ Alifbo), Raqamlar, Juftini top, Ketma-ketlik, Chiziqlar
+- **6–7 yosh:** Bo'g'inlab o'qish, Qo'shish — ayirish, Husnixat (+ Bosh harflar), Soat, Topishmoqlar
+
+Ota-ona uchun: haftalik natijalar, dam olish eslatmasi. Reja: [docs/ROADMAP.md](docs/ROADMAP.md).
 
 ## Ishga tushirish
 

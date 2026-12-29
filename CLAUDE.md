@@ -210,16 +210,13 @@ docs/                   # ROADMAP, DINIY-MATNLAR, OVOZLAR, TTS, ATTRIBUTIONS, MU
   Yangi rasm: tabiiy ranglar, yumshoq "loy" uslubi, bir xil yorug'lik (`studiya()`).
 - **Yangi dizayn bosqichlari** — ROADMAP, "Ilm boği" bo'limi.
 
-## Ovozlarni keshlash rejasi (keyinroq)
+## Ovozlarni keshlash
 
-Hozir: barcha `mp3` precache. Ovozlar ko'paygach (> ~3 MB):
-
-1. Fayllarni yosh bo'yicha papkalarga bo'lish: `audio/uz/common/`, `audio/uz/3-4/`, `audio/uz/5/`, ...
-2. Precache'ga faqat `common/` + app shell kiradi.
-3. Yosh guruhi birinchi ochilganda uning papkasi `caches.open('audio-3-4')` ga yuklanadi
-   (Workbox `CacheFirst` runtime route + progress ko'rsatkich "Yuklanmoqda…").
-4. Sozlamalarda "Hammasini offline saqlash" tugmasi (ota-ona uchun).
-5. Format: mp3 mono 64 kbps; kelajakda opus/webm + mp3 fallback ko'rib chiqiladi.
+- Precache'da ovoz **yo'q** (ilova qobig'i ~1,85 MB). `engine/offline.ts` bog' ochilganda bola yoshidagi
+  ovozlarni orqa fonda `ovoz` keshiga oladi; SW `.mp3` ni o'sha keshdan beradi (`CacheFirst`).
+- Qaysi guruh qaysi yoshda — `engine/offline-logic.ts` → `GROUPS`. **Yangi o'yin iborasi qo'shilsa shu
+  ro'yxatga ham qo'shiladi**; unutilsa umumiy hisoblanadi (ortiqcha yuklanadi, lekin jim qolmaydi).
+- Ota-ona sahifasida "Hamma yoşni internetsiz saqlaş" — barcha ovozlar. Eski versiya fayllari o'zi o'chadi.
 
 ## Multfilm: "Kichkina musulmonlar"
 
@@ -419,3 +416,14 @@ Pipe (`| grep`, `| tail`) ishlatilsa, exit kodi pipe'ning oxirgi buyrug'iniki bo
   - "O'rik terish" (3–4, `games/pick`): "Sanash" ichidagi rejim (`#/oyin/sanash/orik`), yulduzi `sanash.orik`.
   - Natijalar (`app/screens/natijalar.ts`, darvoza ortida): oxirgi 7 kun, yulduzlar, tavsiya. Kunlik hisob
     `ilmli:v1:kunlar` (31 kun) — faqat qurilmada; "tozalash" uni ham o'chiradi.
+- **0.24.0 — tez ochilish, dam olish, bog'dagi o'yinlar, Topishmoqlar, bosh harflar, 2026-12-29**
+  - Ovozlar yosh bo'yicha saqlanadi (yuqoridagi "Ovozlarni keshlash").
+  - Dam olish eslatmasi: `engine/rest.ts` (sof), `app/screens/dam.ts`; ota-ona yoqadi (default o'chirilgan).
+    `app.ts` faqat ekran almashganda tekshiradi — o'yin o'rtasida uzilmaydi. Holat `ilmli:v1:dam`.
+  - Kichik o'yinlar mavjud o'yin ichida (`extras` + `modes`): "Gul ekish" (`games/plant`, `ranglar.gul`),
+    "Bekinmachoq" (`games/hide`, `hayvonlar.bekin`), "Quramiz" (`games/build`, `shakllar.qur`).
+    Umumiy qobiq — `engine/round-shell.ts`; rasmlari `assets/rasm/oyin`.
+  - "Topishmoqlar" (6–7, `games/riddles`): ortiqchasi → bo'sh katak → og'zaki topishmoq.
+  - Bosh harflar: `husnixat-bosh` (registry'da `parent` — bog'da ko'rinmaydi), yulduzi `husnixat.bosh.N`.
+    **Harf shakllari o'zimizniki (erkin maktab shriftlari ko'rib chiqilgan), rasmiy daftar bilan solishtirilmagan.**
+  - Nihol, dam va ota-ona ekranlari lazy.

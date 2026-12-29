@@ -497,6 +497,93 @@ export const PHRASES = {
   'orik.pishgan': { text: 'Faqat pişganini ter!', tone: 'mayin' },
   'orik.xom': { text: 'Bu hali xom. Sabr qilsak, pişadi!', tone: 'mayin, dalda bilan' },
 
+  // --- Dam olish eslatmasi (ota-ona belgilagan vaqt) ---
+  'dam.vaqti': { text: 'Bugun zör öynading! Endi közlaring dam olsin.', tone: 'mayin, sokin' },
+  'dam.yana': { text: 'Yaxşi dam oldik! Kel, yana öynaymiz!', tone: 'quvnoq' },
+
+  // --- Öyin: Gul ekiş (3–4 yoş, "Ranglar" içida) ---
+  'gul.intro': { text: 'Kel, gul ekamiz!', tone: 'quvnoq' },
+  'gul.ek.qizil': { text: 'Qizil gul ekamiz!', tone: 'aniq, rangga urğu' },
+  'gul.ek.sariq': { text: 'Sariq gul ekamiz!', tone: 'aniq, rangga urğu' },
+  'gul.ek.kok': { text: 'Kök gul ekamiz!', tone: 'aniq, rangga urğu' },
+  'gul.ek.toq-sariq': { text: 'Töq sariq gul ekamiz!', tone: 'aniq, rangga urğu' },
+  'gul.ek.binafsha': { text: 'Binafşa gul ekamiz!', tone: 'aniq, rangga urğu' },
+  'gul.ek.pushti': { text: 'Puşti gul ekamiz!', tone: 'aniq, rangga urğu' },
+  'gul.ek.oq': { text: 'Oq gul ekamiz!', tone: 'aniq, rangga urğu' },
+  'gul.tayyor': { text: 'Qara, hamma gullar oçildi!', tone: 'xursand' },
+
+  // --- Öyin: Bekinmaçoq (3–4 yoş, "Hayvonlar" içida). Topşiriq: hayvon.*.top ---
+  'bekin.intro': { text: 'Hayvonlar bekindi. Kel, topamiz!', tone: 'sirli, quvnoq' },
+
+  // --- Öyin: Quramiz (3–4 yoş, "Şakllar" içida). Topşiriq: shakllar.top.* ---
+  'qur.intro': { text: 'Kel, şakllardan quramiz!', tone: 'quvnoq' },
+  'qur.uycha': { text: 'Uyça tayyor böldi!', tone: 'xursand' },
+  'qur.mashina': { text: 'Maşina tayyor böldi!', tone: 'xursand' },
+  'qur.raketa': { text: 'Raketa tayyor böldi!', tone: 'xursand' },
+
+  // --- Öyin: Topişmoqlar (6–7 yoş) ---
+  'mantiq.intro': { text: 'Kel, topişmoqlarni yeçamiz!', tone: 'quvnoq' },
+  'mantiq.ortiqcha': { text: 'Qara, qaysi biri ortiqça?', tone: 'qiziqtiruvchi' },
+  'mantiq.katak': { text: 'Böş joyga qaysi biri mos?', tone: 'qiziqtiruvchi' },
+  'mantiq.uchtasi': {
+    text: 'Yaxşilab qara: uçtasi bir-biriga öxşaydi!',
+    tone: 'mayin, dalda bilan',
+  },
+  'mantiq.yonidagi': { text: 'Yonidagiga ham, tepasidagiga ham qara!', tone: 'mayin, dalda bilan' },
+  'mantiq.daraja-ochildi': {
+    text: 'Yangi daraja oçildi! Endi qiyinroq topişmoqlar!',
+    tone: 'tantanali, quvnoq',
+  },
+  'mantiq.savol.olma': {
+    text: 'Daraxtda ösadi. Qizil, dumaloq, şirin. Bu nima?',
+    tone: 'sirli, sekin',
+  },
+  'mantiq.javob.olma': { text: 'Töğri, bu — olma!', tone: 'xursand' },
+  'mantiq.savol.banan': {
+    text: 'Sariq va uzun. Pöstini arçib yeymiz. Bu nima?',
+    tone: 'sirli, sekin',
+  },
+  'mantiq.javob.banan': { text: 'Töğri, bu — banan!', tone: 'xursand' },
+  'mantiq.savol.sabzi': {
+    text: 'Yer tagida ösadi. Quyon uni yaxşi köradi. Bu nima?',
+    tone: 'sirli, sekin',
+  },
+  'mantiq.javob.sabzi': { text: 'Töğri, bu — sabzi!', tone: 'xursand' },
+  'mantiq.savol.baliq': { text: 'Suvda suzadi. Oyoği yöq. Bu nima?', tone: 'sirli, sekin' },
+  'mantiq.javob.baliq': { text: 'Töğri, bu — baliq!', tone: 'xursand' },
+  'mantiq.savol.asalari': {
+    text: 'Guldan gulga uçadi. Bizga asal beradi. Bu nima?',
+    tone: 'sirli, sekin',
+  },
+  'mantiq.savol.sigir': { text: 'Öt yeydi. Bizga sut beradi. Bu nima?', tone: 'sirli, sekin' },
+  'mantiq.savol.xoroz': {
+    text: 'Tongda erta turadi. Hammani uyğotadi. Bu nima?',
+    tone: 'sirli, sekin',
+  },
+  'mantiq.savol.soyabon': {
+    text: 'Yomğir yoğsa, oçamiz. Yomğir tinsa, yopamiz. Bu nima?',
+    tone: 'sirli, sekin',
+  },
+  'mantiq.javob.soyabon': { text: 'Töğri, bu — soyabon!', tone: 'xursand' },
+  'mantiq.savol.soat': {
+    text: 'Oyoği yöq, lekin yuradi. Vaqtni körsatadi. Bu nima?',
+    tone: 'sirli, sekin',
+  },
+  'mantiq.javob.soat': { text: 'Töğri, bu — soat!', tone: 'xursand' },
+  'mantiq.savol.kitob': {
+    text: 'Tili yöq, lekin köp narsa örgatadi. Bu nima?',
+    tone: 'sirli, sekin',
+  },
+  'mantiq.javob.kitob': { text: 'Töğri, bu — kitob!', tone: 'xursand' },
+  'mantiq.savol.kamalak': {
+    text: 'Yomğirdan keyin osmonda çiqadi. Yetti xil rangi bor. Bu nima?',
+    tone: 'sirli, sekin',
+  },
+  'mantiq.javob.kamalak': { text: 'Töğri, bu — kamalak!', tone: 'xursand' },
+
+  // --- Husnixat: boş harflar ---
+  'husnixat.bosh': { text: 'Endi boş harflarni yozamiz!', tone: 'quvnoq' },
+
   // --- Öyin: Husnixat (6–7 yoş) ---
   'husnixat.intro': { text: 'Kel, harflarni çiroyli qilib yozamiz!', tone: 'quvnoq' },
   'husnixat.keyingi': { text: 'Endi keyingi çiziqni yoz!', tone: 'mayin' },

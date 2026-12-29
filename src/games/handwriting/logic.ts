@@ -40,9 +40,10 @@ export interface LaidOut {
 
 const slant = ([x, y]: Pt): Pt => [x - y * SLANT, y];
 
+export const layout = (id: string): LaidOut => layoutOf(GLYPHS[id], id);
+
 /** Harfni maydon o'rtasiga joylaydi: qiyalik + masshtab; nuqtalar teng oraliqda. */
-export function layout(id: string): LaidOut {
-  const src = GLYPHS[id];
+export function layoutOf(src: readonly string[] | undefined, id: string): LaidOut {
   if (!src) throw new Error(`Husnixat: "${id}" harfi yo'q`);
   const raw = src.map((d) => pathPoints(d).map(slant));
   const all = [...raw.flat(), [0, -100] as Pt, [0, 0] as Pt];

@@ -3,6 +3,7 @@
  * localStorage mavjud bo'lmasa (private mode) — xotirada ishlaydi.
  */
 import { isAgeId, type AgeId } from '../content/ages';
+import { FRESH, type RestState } from './rest';
 import { pour, type NiholState } from './nihol';
 
 const PREFIX = 'ilmli:v1:';
@@ -43,6 +44,8 @@ export interface Settings {
   sound: boolean;
   /** Bola yoshi — ota-ona bir marta tanlaydi */
   age?: AgeId;
+  /** Dam olish eslatmasi, daqiqa (0 yoki yo'q — o'chirilgan) */
+  rest?: number;
 }
 
 const DEFAULT_SETTINGS: Settings = { sound: true };
@@ -124,6 +127,15 @@ export function resetProgress(): void {
   write('stars', {});
   write('nihol', {});
   write('kunlar', {});
+}
+
+// --- Dam olish eslatmasi (engine/rest.ts) ---
+export function getRest(): RestState {
+  return { ...FRESH, ...read<Partial<RestState>>('dam', {}) };
+}
+
+export function setRest(s: RestState): void {
+  write('dam', s);
 }
 
 // --- Nihol: har tugatilgan o'yin — 1 ta suv ---

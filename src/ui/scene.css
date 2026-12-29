@@ -227,8 +227,7 @@
   visibility: hidden;
 }
 
-.kapalak,
-.bog-daraxt {
+.kapalak {
   pointer-events: none;
 }
 
@@ -236,14 +235,12 @@
   display: block;
 }
 
-.kapalak svg,
-.bog-daraxt svg {
+.kapalak svg {
   display: block;
   width: 100%;
   height: auto;
 }
 
-.bog-daraxt,
 .place__art svg {
   transform-origin: 50% 96%;
 }

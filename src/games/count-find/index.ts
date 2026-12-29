@@ -27,12 +27,14 @@ export default createFindGame({
   categories,
   items: ITEMS,
   art: COUNT_ART,
-  extra: {
-    title: 'Örik teriş',
-    testId: 'extra-orik',
-    icon: PICK_ICON,
-    mode: MODE,
-    seenFlag: SEEN,
-  },
+  extras: [
+    {
+      title: 'Örik teriş',
+      testId: 'extra-orik',
+      icon: PICK_ICON,
+      mode: MODE,
+      seenFlag: SEEN,
+    },
+  ],
   modes: { [MODE]: pickGame },
 });

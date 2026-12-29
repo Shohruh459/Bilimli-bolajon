@@ -50,6 +50,7 @@ export const PLACE_ART: Readonly<Record<string, string>> = {
   oqish: bottom('oqish', 440, 380),
   'qoshish-ayirish': bottom('qoshish', 440, 330),
   soat: bottom('soat', 400, 460),
+  mantiq: bottom('mantiq', 400, 400),
   husnixat: bottom('maktab', 520, 440),
 };
 

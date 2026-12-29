@@ -80,7 +80,7 @@ export interface FindConfig<C extends string, A extends string> {
   readonly canTarget?: (c: C) => boolean;
   /** Daraja o'ynalishi uchun kamida nechta maqsad toifa kerak (standart MIN_TARGETS = 3) */
   readonly minTargets?: number;
-  readonly extra?: FindExtra;
+  readonly extras?: readonly FindExtra[];
   /** Darajasiz rejimlar (masalan Tanishuv): #/oyin/<id>/<mode> */
   readonly modes?: Record<string, (api: GameApi) => void | Promise<void>>;
 }
@@ -105,23 +105,18 @@ export function createFindGame<C extends string, A extends string>(
 
   function showLevels({ root, scope, exit, play: start, open }: GameApi): void {
     const s = stars();
-    const x = cfg.extra;
     showLevelPicker(root, scope, {
       title: cfg.title,
       testId: cfg.testIds.levels,
       onBack: exit,
       onPlay: start,
-      ...(x
-        ? {
-            extra: {
-              title: x.title,
-              testId: x.testId,
-              icon: x.icon,
-              highlight: !getFlag(x.seenFlag),
-              onOpen: () => open(x.mode),
-            },
-          }
-        : {}),
+      extras: (cfg.extras ?? []).map((x) => ({
+        title: x.title,
+        testId: x.testId,
+        icon: x.icon,
+        highlight: !getFlag(x.seenFlag),
+        onOpen: () => open(x.mode),
+      })),
       levels: cfg.levels.map((l) => {
         const isOpen = isUnlocked(l.level, s, maxLevel);
         return {

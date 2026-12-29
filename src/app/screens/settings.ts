@@ -2,8 +2,17 @@ import { AGES } from '../../content/ages';
 import { PHRASES, type PhraseKey } from '../../content/phrases';
 import { APP_VERSION } from '../../content/ui';
 import { getAudioState } from '../../engine/audio';
+import { ALL_FLAG, canSave, saveVoices } from '../../engine/offline';
+import { FRESH, REST_OPTIONS } from '../../engine/rest';
 import { sfx } from '../../engine/sfx';
-import { getAge, getSettings, resetProgress, updateSettings } from '../../engine/storage';
+import {
+  getAge,
+  getSettings,
+  resetProgress,
+  setFlag,
+  setRest,
+  updateSettings,
+} from '../../engine/storage';
 import { hasRecording, voiceSourceFor } from '../../engine/voice';
 import { iconButton } from '../../ui/button';
 import { h, svg } from '../../ui/dom';
@@ -79,6 +88,52 @@ export async function settingsScreen({ root, scope, app }: ScreenCtx): Promise<v
   };
   renderAge();
 
+  // Dam olish eslatmasi
+  const restRow = h('div', {
+    class: 'setting-ages',
+    role: 'group',
+    'aria-label': 'Dam oliş eslatmasi',
+  });
+  const restBtns = REST_OPTIONS.map((min) => {
+    const b = h(
+      'button',
+      { type: 'button', class: 'btn setting-age', 'data-testid': `rest-${min}` },
+      min ? `${min} daqiqa` : 'Yöq',
+    );
+    scope.on(b, 'click', () => {
+      updateSettings({ rest: min });
+      setRest({ ...FRESH, at: Date.now() });
+      renderRest();
+      sfx.tap();
+    });
+    restRow.append(b);
+    return [min, b] as const;
+  });
+  const renderRest = () => {
+    const now = getSettings().rest ?? 0;
+    for (const [min, b] of restBtns) b.setAttribute('aria-pressed', String(min === now));
+  };
+  renderRest();
+
+  // Hamma yosh ovozlarini oldindan saqlash (safarga, aka-uka-opa-singil uchun)
+  const saveText = h('span', null, 'Hamma yoşni internetsiz saqlaş');
+  const saveBtn = h(
+    'button',
+    { type: 'button', class: 'btn setting', 'data-testid': 'save-all' },
+    svg(ICONS.soundOn),
+    saveText,
+  );
+  scope.on(saveBtn, 'click', () => {
+    sfx.tap();
+    setFlag(ALL_FLAG);
+    void saveVoices(
+      AGES.map((a) => a.id),
+      (done, total) => (saveText.textContent = `Saqlanmoqda: ${done} / ${total}`),
+    ).then((ok) => {
+      saveText.textContent = ok ? 'Hammasi saqlandi ✓' : 'Internet uzildi. Yana bosing';
+    });
+  });
+
   // Progressni tozalash — ikki bosqichli tasdiq
   const resetBtn = h(
     'button',
@@ -119,7 +174,15 @@ export async function settingsScreen({ root, scope, app }: ScreenCtx): Promise<v
         { class: 'settings__list', 'data-scroll': '' },
         results,
         ageRow,
+        h('h2', { class: 'settings__h' }, 'Dam oliş eslatmasi'),
+        restRow,
+        h(
+          'p',
+          { class: 'settings__hint' },
+          'Vaqt tugasa, laylakça dam olişni aytadi. Öyin yarmida uzilmaydi; siz 3 soniya bosib davom ettira olasiz.',
+        ),
         soundBtn,
+        canSave() ? saveBtn : null,
         resetBtn,
         h(
           'dl',

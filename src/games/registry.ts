@@ -81,15 +81,28 @@ export const GAMES: readonly GameMeta[] = [
     load: () => import('./clock/index'),
   },
   {
+    id: 'mantiq',
+    age: '6-7',
+    title: 'Topişmoqlar',
+    load: () => import('./riddles/index'),
+  },
+  {
     id: 'husnixat',
     age: '6-7',
     title: 'Husnixat',
     load: () => import('./handwriting/index'),
   },
+  {
+    id: 'husnixat-bosh',
+    age: '6-7',
+    title: 'Boş harflar',
+    parent: 'husnixat',
+    load: () => import('./handwriting/capitals'),
+  },
 ];
 
 export function gamesFor(age: AgeId): GameMeta[] {
-  return GAMES.filter((g) => g.age === age);
+  return GAMES.filter((g) => g.age === age && !g.parent);
 }
 
 export function findGame(id: string): GameMeta | undefined {
