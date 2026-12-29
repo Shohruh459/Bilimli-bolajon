@@ -36,6 +36,11 @@
       "say": "Endi uyda: oyijon va dadajonga rahmat ayt!",
       "date": "2026-12-26"
     },
+    "bekin.intro": {
+      "text": "Hayvonlar bekindi. Kel, topamiz!",
+      "say": "Hayvonlar bekindi. Kel, topamiz!",
+      "date": "2026-12-29"
+    },
     "chiziq.arra": {
       "text": "Arra tişlarini çiz!",
       "say": "Arra tishlarini chiz!",
@@ -116,6 +121,16 @@
       "say": "Yotiq chiziq chiz, chapdan o'ngga!",
       "date": "2026-12-26"
     },
+    "dam.vaqti": {
+      "text": "Bugun zör öynading! Endi közlaring dam olsin.",
+      "say": "Bugun zo'r o'ynading! Endi ko'zlaring dam olsin.",
+      "date": "2026-12-29"
+    },
+    "dam.yana": {
+      "text": "Yaxşi dam oldik! Kel, yana öynaymiz!",
+      "say": "Yaxshi dam oldik! Kel, yana o'ynaymiz!",
+      "date": "2026-12-29"
+    },
     "daraja.tanla": {
       "text": "Qaysi darajani öynaymiz?",
       "say": "Qaysi darajani o'ynaymiz?",
@@ -160,6 +175,51 @@
       "text": "Mana senga yulduzça!",
       "say": "Mana senga yulduzcha!",
       "date": "2026-10-24"
+    },
+    "gul.ek.binafsha": {
+      "text": "Binafşa gul ekamiz!",
+      "say": "Binafsha gul ekamiz!",
+      "date": "2026-12-29"
+    },
+    "gul.ek.kok": {
+      "text": "Kök gul ekamiz!",
+      "say": "Ko'k gul ekamiz!",
+      "date": "2026-12-29"
+    },
+    "gul.ek.oq": {
+      "text": "Oq gul ekamiz!",
+      "say": "Oq gul ekamiz!",
+      "date": "2026-12-29"
+    },
+    "gul.ek.pushti": {
+      "text": "Puşti gul ekamiz!",
+      "say": "Pushti gul ekamiz!",
+      "date": "2026-12-29"
+    },
+    "gul.ek.qizil": {
+      "text": "Qizil gul ekamiz!",
+      "say": "Qizil gul ekamiz!",
+      "date": "2026-12-29"
+    },
+    "gul.ek.sariq": {
+      "text": "Sariq gul ekamiz!",
+      "say": "Sariq gul ekamiz!",
+      "date": "2026-12-29"
+    },
+    "gul.ek.toq-sariq": {
+      "text": "Töq sariq gul ekamiz!",
+      "say": "To'q sariq gul ekamiz!",
+      "date": "2026-12-29"
+    },
+    "gul.intro": {
+      "text": "Kel, gul ekamiz!",
+      "say": "Kel, gul ekamiz!",
+      "date": "2026-12-29"
+    },
+    "gul.tayyor": {
+      "text": "Qara, hamma gullar oçildi!",
+      "say": "Qara, hamma gullar ochildi!",
+      "date": "2026-12-29"
     },
     "harflar.daraja-ochildi": {
       "text": "Yangi daraja oçildi! Yangi harflar seni kutmoqda!",
@@ -651,6 +711,11 @@
       "say": "Qara, u mana shu yerda!",
       "date": "2026-10-24"
     },
+    "husnixat.bosh": {
+      "text": "Endi boş harflarni yozamiz!",
+      "say": "Endi bosh harflarni yozamiz!",
+      "date": "2026-12-29"
+    },
     "husnixat.daraja-ochildi": {
       "text": "Yangi daraja oçildi! Endi yangi harflar!",
       "say": "Yangi daraja ochildi! Endi yangi harflar!",
@@ -840,6 +905,131 @@
       "text": "Eng kiçigini top!",
       "say": "Eng kichigini top!",
       "date": "2026-10-25"
+    },
+    "mantiq.daraja-ochildi": {
+      "text": "Yangi daraja oçildi! Endi qiyinroq topişmoqlar!",
+      "say": "Yangi daraja ochildi! Endi qiyinroq topishmoqlar!",
+      "date": "2026-12-29"
+    },
+    "mantiq.intro": {
+      "text": "Kel, topişmoqlarni yeçamiz!",
+      "say": "Kel, topishmoqlarni yechamiz!",
+      "date": "2026-12-29"
+    },
+    "mantiq.javob.baliq": {
+      "text": "Töğri, bu — baliq!",
+      "say": "To'g'ri, bu, baliq!",
+      "date": "2026-12-29"
+    },
+    "mantiq.javob.banan": {
+      "text": "Töğri, bu — banan!",
+      "say": "To'g'ri, bu, banan!",
+      "date": "2026-12-29"
+    },
+    "mantiq.javob.kamalak": {
+      "text": "Töğri, bu — kamalak!",
+      "say": "To'g'ri, bu, kamalak!",
+      "date": "2026-12-29"
+    },
+    "mantiq.javob.kitob": {
+      "text": "Töğri, bu — kitob!",
+      "say": "To'g'ri, bu, kitob!",
+      "date": "2026-12-29"
+    },
+    "mantiq.javob.olma": {
+      "text": "Töğri, bu — olma!",
+      "say": "To'g'ri, bu, olma!",
+      "date": "2026-12-29"
+    },
+    "mantiq.javob.sabzi": {
+      "text": "Töğri, bu — sabzi!",
+      "say": "To'g'ri, bu, sabzi!",
+      "date": "2026-12-29"
+    },
+    "mantiq.javob.soat": {
+      "text": "Töğri, bu — soat!",
+      "say": "To'g'ri, bu, soat!",
+      "date": "2026-12-29"
+    },
+    "mantiq.javob.soyabon": {
+      "text": "Töğri, bu — soyabon!",
+      "say": "To'g'ri, bu, soyabon!",
+      "date": "2026-12-29"
+    },
+    "mantiq.katak": {
+      "text": "Böş joyga qaysi biri mos?",
+      "say": "Bo'sh joyga qaysi biri mos?",
+      "date": "2026-12-29"
+    },
+    "mantiq.ortiqcha": {
+      "text": "Qara, qaysi biri ortiqça?",
+      "say": "Qara, qaysi biri ortiqcha?",
+      "date": "2026-12-29"
+    },
+    "mantiq.savol.asalari": {
+      "text": "Guldan gulga uçadi. Bizga asal beradi. Bu nima?",
+      "say": "Guldan gulga uchadi. Bizga asal beradi. Bu nima?",
+      "date": "2026-12-29"
+    },
+    "mantiq.savol.baliq": {
+      "text": "Suvda suzadi. Oyoği yöq. Bu nima?",
+      "say": "Suvda suzadi. Oyog'i yo'q. Bu nima?",
+      "date": "2026-12-29"
+    },
+    "mantiq.savol.banan": {
+      "text": "Uzun va sariq meva. Maymun uni yaxşi köradi. Bu nima?",
+      "say": "Uzun va sariq meva. Maymun uni yaxshi ko'radi. Bu nima?",
+      "date": "2026-12-29"
+    },
+    "mantiq.savol.kamalak": {
+      "text": "Yomğirdan keyin osmonda çiqadi. Yetti xil rangi bor. Bu nima?",
+      "say": "Yomg'irdan keyin osmonda chiqadi. Yetti xil rangi bor. Bu nima?",
+      "date": "2026-12-29"
+    },
+    "mantiq.savol.kitob": {
+      "text": "Tili yöq, lekin köp narsa örgatadi. Bu nima?",
+      "say": "Tili yo'q, lekin ko'p narsa o'rgatadi. Bu nima?",
+      "date": "2026-12-29"
+    },
+    "mantiq.savol.olma": {
+      "text": "U daraxtda pişadi. Qizil, dumaloq, şirin. Bu nima?",
+      "say": "U daraxtda pishadi. Qizil, dumaloq, shirin. Bu nima?",
+      "date": "2026-12-29"
+    },
+    "mantiq.savol.sabzi": {
+      "text": "Yer tagida ösadi. Quyon uni yaxşi köradi. Bu nima?",
+      "say": "Yer tagida o'sadi. Quyon uni yaxshi ko'radi. Bu nima?",
+      "date": "2026-12-29"
+    },
+    "mantiq.savol.sigir": {
+      "text": "Dalada yuradi. Bizga sut beradi. Bu nima?",
+      "say": "Dalada yuradi. Bizga sut beradi. Bu nima?",
+      "date": "2026-12-29"
+    },
+    "mantiq.savol.soat": {
+      "text": "Oyoği yöq, lekin yuradi. Vaqtni körsatadi. Bu nima?",
+      "say": "Oyog'i yo'q, lekin yuradi. Vaqtni ko'rsatadi. Bu nima?",
+      "date": "2026-12-29"
+    },
+    "mantiq.savol.soyabon": {
+      "text": "Yomğir yoğsa, uni boşimizga tutamiz. Bu nima?",
+      "say": "Yomg'ir yog'sa, uni boshimizga tutamiz. Bu nima?",
+      "date": "2026-12-29"
+    },
+    "mantiq.savol.xoroz": {
+      "text": "Tongda erta turadi. Hammani uyğotadi. Bu nima?",
+      "say": "Tongda erta turadi. Hammani uyg'otadi. Bu nima?",
+      "date": "2026-12-29"
+    },
+    "mantiq.uchtasi": {
+      "text": "Yaxşilab qara: uçtasi bir-biriga öxşaydi!",
+      "say": "Yaxshilab qara: uchtasi bir-biriga o'xshaydi!",
+      "date": "2026-12-29"
+    },
+    "mantiq.yonidagi": {
+      "text": "Yonidagiga ham, tepasidagiga ham qara!",
+      "say": "Yonidagiga ham, tepasidagiga ham qara!",
+      "date": "2026-12-29"
     },
     "menu.tanla": {
       "text": "Qaysi öyinni öynaymiz?",
@@ -1155,6 +1345,26 @@
       "text": "Kel, sanab köramiz!",
       "say": "Kel, sanab ko'ramiz!",
       "date": "2026-12-27"
+    },
+    "qur.intro": {
+      "text": "Kel, şakllardan quramiz!",
+      "say": "Kel, shakllardan quramiz!",
+      "date": "2026-12-29"
+    },
+    "qur.mashina": {
+      "text": "Maşina tayyor böldi!",
+      "say": "Mashina tayyor bo'ldi!",
+      "date": "2026-12-29"
+    },
+    "qur.raketa": {
+      "text": "Raketa tayyor böldi!",
+      "say": "Raketa tayyor bo'ldi!",
+      "date": "2026-12-29"
+    },
+    "qur.uycha": {
+      "text": "Uyça tayyor böldi!",
+      "say": "Uycha tayyor bo'ldi!",
+      "date": "2026-12-29"
     },
     "ranglar.daraja-ochildi": {
       "text": "Yangi daraja oçildi! Yangi ranglar seni kutmoqda!",

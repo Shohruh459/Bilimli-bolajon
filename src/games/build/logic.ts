@@ -31,7 +31,7 @@ export const FIGURES: readonly Figure[] = [
       p('uchburchak', '#E5533D', 58, 36, 184, 98),
       p('togri-tortburchak', '#1F6FB5', 130, 188, 42, 82),
       p('doira', '#7CC9E8', 132, 80, 36, 36),
-      p('oval', '#FFFFFF', 206, 14, 84, 44),
+      p('oval', '#8CC4EE', 206, 14, 84, 44),
     ],
   },
   {
@@ -49,7 +49,7 @@ export const FIGURES: readonly Figure[] = [
     id: 'raketa',
     done: 'qur.raketa',
     pieces: [
-      p('togri-tortburchak', '#DCE7F5', 106, 92, 88, 124),
+      p('togri-tortburchak', '#8FB3DC', 106, 92, 88, 124),
       p('uchburchak', '#E5533D', 106, 18, 88, 78),
       p('doira', '#1F6FB5', 128, 118, 44, 44),
       p('romb', '#FF9A2E', 124, 212, 52, 72),

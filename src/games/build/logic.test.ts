@@ -13,6 +13,15 @@ describe('Quramiz', () => {
       }
     }
   });
+  it('shakllar oq kartada koʻrinadi (och rang ishlatilmaydi)', () => {
+    const lum = (hex: string) =>
+      [0.2126, 0.7152, 0.0722].reduce((sum, k, i) => {
+        const c = parseInt(hex.slice(1 + i * 2, 3 + i * 2), 16) / 255;
+        return sum + k * (c <= 0.04045 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4);
+      }, 0);
+    for (const { color } of FIGURES.flatMap((f) => f.pieces))
+      expect(1.05 / (lum(color) + 0.05), color).toBeGreaterThan(1.3);
+  });
   it('variantlar: 3 xil shakl; kvadrat toʻgʻri toʻrtburchak yoki romb bilan chiqmaydi', () => {
     for (const s of SHAPE_IDS)
       for (let n = 0; n < 40; n++) {

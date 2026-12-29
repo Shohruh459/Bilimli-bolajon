@@ -535,12 +535,12 @@ export const PHRASES = {
     tone: 'tantanali, quvnoq',
   },
   'mantiq.savol.olma': {
-    text: 'Daraxtda ösadi. Qizil, dumaloq, şirin. Bu nima?',
+    text: 'U daraxtda pişadi. Qizil, dumaloq, şirin. Bu nima?',
     tone: 'sirli, sekin',
   },
   'mantiq.javob.olma': { text: 'Töğri, bu — olma!', tone: 'xursand' },
   'mantiq.savol.banan': {
-    text: 'Sariq va uzun. Pöstini arçib yeymiz. Bu nima?',
+    text: 'Uzun va sariq meva. Maymun uni yaxşi köradi. Bu nima?',
     tone: 'sirli, sekin',
   },
   'mantiq.javob.banan': { text: 'Töğri, bu — banan!', tone: 'xursand' },
@@ -555,13 +555,13 @@ export const PHRASES = {
     text: 'Guldan gulga uçadi. Bizga asal beradi. Bu nima?',
     tone: 'sirli, sekin',
   },
-  'mantiq.savol.sigir': { text: 'Öt yeydi. Bizga sut beradi. Bu nima?', tone: 'sirli, sekin' },
+  'mantiq.savol.sigir': { text: 'Dalada yuradi. Bizga sut beradi. Bu nima?', tone: 'sirli, sekin' },
   'mantiq.savol.xoroz': {
     text: 'Tongda erta turadi. Hammani uyğotadi. Bu nima?',
     tone: 'sirli, sekin',
   },
   'mantiq.savol.soyabon': {
-    text: 'Yomğir yoğsa, oçamiz. Yomğir tinsa, yopamiz. Bu nima?',
+    text: 'Yomğir yoğsa, uni boşimizga tutamiz. Bu nima?',
     tone: 'sirli, sekin',
   },
   'mantiq.javob.soyabon': { text: 'Töğri, bu — soyabon!', tone: 'xursand' },

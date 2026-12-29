@@ -3,7 +3,7 @@
 > Bu fayl avtomatik yaratiladi: `npm run ovozlar` (manba — `src/content/phrases.ts`).
 > Qo'lda tahrirlamang — matnni phrases.ts da o'zgartiring.
 
-**Holat:** 0 / 410 qoʻlda yozilgan, 368 ta vaqtinchalik sunʼiy ovoz (🤖 TTS).
+**Holat:** 0 / 410 qoʻlda yozilgan, 410 ta vaqtinchalik sunʼiy ovoz (🤖 TTS).
 
 🤖 — sunʼiy ovoz (`docs/TTS.md`). Qoʻlda yozilgan fayl qoʻyilsa, uni manifestdan
 (`src/assets/audio/uz/tts.json`) olib tashlang — keyin TTS unga hech qachon tegmaydi.
@@ -346,53 +346,53 @@
 | `orik.pishgan.mp3`                   | Faqat pişganini ter!                                          | mayin                                  | 🤖    |
 | `orik.xom.mp3`                       | Bu hali xom. Sabr qilsak, pişadi!                             | mayin, dalda bilan                     | 🤖    |
 | **dam**                              |                                                               |                                        |       |
-| `dam.vaqti.mp3`                      | Bugun zör öynading! Endi közlaring dam olsin.                 | mayin, sokin                           | ⬜    |
-| `dam.yana.mp3`                       | Yaxşi dam oldik! Kel, yana öynaymiz!                          | quvnoq                                 | ⬜    |
+| `dam.vaqti.mp3`                      | Bugun zör öynading! Endi közlaring dam olsin.                 | mayin, sokin                           | 🤖    |
+| `dam.yana.mp3`                       | Yaxşi dam oldik! Kel, yana öynaymiz!                          | quvnoq                                 | 🤖    |
 | **gul**                              |                                                               |                                        |       |
-| `gul.intro.mp3`                      | Kel, gul ekamiz!                                              | quvnoq                                 | ⬜    |
-| `gul.ek.qizil.mp3`                   | Qizil gul ekamiz!                                             | aniq, rangga urğu                      | ⬜    |
-| `gul.ek.sariq.mp3`                   | Sariq gul ekamiz!                                             | aniq, rangga urğu                      | ⬜    |
-| `gul.ek.kok.mp3`                     | Kök gul ekamiz!                                               | aniq, rangga urğu                      | ⬜    |
-| `gul.ek.toq-sariq.mp3`               | Töq sariq gul ekamiz!                                         | aniq, rangga urğu                      | ⬜    |
-| `gul.ek.binafsha.mp3`                | Binafşa gul ekamiz!                                           | aniq, rangga urğu                      | ⬜    |
-| `gul.ek.pushti.mp3`                  | Puşti gul ekamiz!                                             | aniq, rangga urğu                      | ⬜    |
-| `gul.ek.oq.mp3`                      | Oq gul ekamiz!                                                | aniq, rangga urğu                      | ⬜    |
-| `gul.tayyor.mp3`                     | Qara, hamma gullar oçildi!                                    | xursand                                | ⬜    |
+| `gul.intro.mp3`                      | Kel, gul ekamiz!                                              | quvnoq                                 | 🤖    |
+| `gul.ek.qizil.mp3`                   | Qizil gul ekamiz!                                             | aniq, rangga urğu                      | 🤖    |
+| `gul.ek.sariq.mp3`                   | Sariq gul ekamiz!                                             | aniq, rangga urğu                      | 🤖    |
+| `gul.ek.kok.mp3`                     | Kök gul ekamiz!                                               | aniq, rangga urğu                      | 🤖    |
+| `gul.ek.toq-sariq.mp3`               | Töq sariq gul ekamiz!                                         | aniq, rangga urğu                      | 🤖    |
+| `gul.ek.binafsha.mp3`                | Binafşa gul ekamiz!                                           | aniq, rangga urğu                      | 🤖    |
+| `gul.ek.pushti.mp3`                  | Puşti gul ekamiz!                                             | aniq, rangga urğu                      | 🤖    |
+| `gul.ek.oq.mp3`                      | Oq gul ekamiz!                                                | aniq, rangga urğu                      | 🤖    |
+| `gul.tayyor.mp3`                     | Qara, hamma gullar oçildi!                                    | xursand                                | 🤖    |
 | **bekin**                            |                                                               |                                        |       |
-| `bekin.intro.mp3`                    | Hayvonlar bekindi. Kel, topamiz!                              | sirli, quvnoq                          | ⬜    |
+| `bekin.intro.mp3`                    | Hayvonlar bekindi. Kel, topamiz!                              | sirli, quvnoq                          | 🤖    |
 | **qur**                              |                                                               |                                        |       |
-| `qur.intro.mp3`                      | Kel, şakllardan quramiz!                                      | quvnoq                                 | ⬜    |
-| `qur.uycha.mp3`                      | Uyça tayyor böldi!                                            | xursand                                | ⬜    |
-| `qur.mashina.mp3`                    | Maşina tayyor böldi!                                          | xursand                                | ⬜    |
-| `qur.raketa.mp3`                     | Raketa tayyor böldi!                                          | xursand                                | ⬜    |
+| `qur.intro.mp3`                      | Kel, şakllardan quramiz!                                      | quvnoq                                 | 🤖    |
+| `qur.uycha.mp3`                      | Uyça tayyor böldi!                                            | xursand                                | 🤖    |
+| `qur.mashina.mp3`                    | Maşina tayyor böldi!                                          | xursand                                | 🤖    |
+| `qur.raketa.mp3`                     | Raketa tayyor böldi!                                          | xursand                                | 🤖    |
 | **mantiq**                           |                                                               |                                        |       |
-| `mantiq.intro.mp3`                   | Kel, topişmoqlarni yeçamiz!                                   | quvnoq                                 | ⬜    |
-| `mantiq.ortiqcha.mp3`                | Qara, qaysi biri ortiqça?                                     | qiziqtiruvchi                          | ⬜    |
-| `mantiq.katak.mp3`                   | Böş joyga qaysi biri mos?                                     | qiziqtiruvchi                          | ⬜    |
-| `mantiq.uchtasi.mp3`                 | Yaxşilab qara: uçtasi bir-biriga öxşaydi!                     | mayin, dalda bilan                     | ⬜    |
-| `mantiq.yonidagi.mp3`                | Yonidagiga ham, tepasidagiga ham qara!                        | mayin, dalda bilan                     | ⬜    |
-| `mantiq.daraja-ochildi.mp3`          | Yangi daraja oçildi! Endi qiyinroq topişmoqlar!               | tantanali, quvnoq                      | ⬜    |
-| `mantiq.savol.olma.mp3`              | Daraxtda ösadi. Qizil, dumaloq, şirin. Bu nima?               | sirli, sekin                           | ⬜    |
-| `mantiq.javob.olma.mp3`              | Töğri, bu — olma!                                             | xursand                                | ⬜    |
-| `mantiq.savol.banan.mp3`             | Sariq va uzun. Pöstini arçib yeymiz. Bu nima?                 | sirli, sekin                           | ⬜    |
-| `mantiq.javob.banan.mp3`             | Töğri, bu — banan!                                            | xursand                                | ⬜    |
-| `mantiq.savol.sabzi.mp3`             | Yer tagida ösadi. Quyon uni yaxşi köradi. Bu nima?            | sirli, sekin                           | ⬜    |
-| `mantiq.javob.sabzi.mp3`             | Töğri, bu — sabzi!                                            | xursand                                | ⬜    |
-| `mantiq.savol.baliq.mp3`             | Suvda suzadi. Oyoği yöq. Bu nima?                             | sirli, sekin                           | ⬜    |
-| `mantiq.javob.baliq.mp3`             | Töğri, bu — baliq!                                            | xursand                                | ⬜    |
-| `mantiq.savol.asalari.mp3`           | Guldan gulga uçadi. Bizga asal beradi. Bu nima?               | sirli, sekin                           | ⬜    |
-| `mantiq.savol.sigir.mp3`             | Öt yeydi. Bizga sut beradi. Bu nima?                          | sirli, sekin                           | ⬜    |
-| `mantiq.savol.xoroz.mp3`             | Tongda erta turadi. Hammani uyğotadi. Bu nima?                | sirli, sekin                           | ⬜    |
-| `mantiq.savol.soyabon.mp3`           | Yomğir yoğsa, oçamiz. Yomğir tinsa, yopamiz. Bu nima?         | sirli, sekin                           | ⬜    |
-| `mantiq.javob.soyabon.mp3`           | Töğri, bu — soyabon!                                          | xursand                                | ⬜    |
-| `mantiq.savol.soat.mp3`              | Oyoği yöq, lekin yuradi. Vaqtni körsatadi. Bu nima?           | sirli, sekin                           | ⬜    |
-| `mantiq.javob.soat.mp3`              | Töğri, bu — soat!                                             | xursand                                | ⬜    |
-| `mantiq.savol.kitob.mp3`             | Tili yöq, lekin köp narsa örgatadi. Bu nima?                  | sirli, sekin                           | ⬜    |
-| `mantiq.javob.kitob.mp3`             | Töğri, bu — kitob!                                            | xursand                                | ⬜    |
-| `mantiq.savol.kamalak.mp3`           | Yomğirdan keyin osmonda çiqadi. Yetti xil rangi bor. Bu nima? | sirli, sekin                           | ⬜    |
-| `mantiq.javob.kamalak.mp3`           | Töğri, bu — kamalak!                                          | xursand                                | ⬜    |
+| `mantiq.intro.mp3`                   | Kel, topişmoqlarni yeçamiz!                                   | quvnoq                                 | 🤖    |
+| `mantiq.ortiqcha.mp3`                | Qara, qaysi biri ortiqça?                                     | qiziqtiruvchi                          | 🤖    |
+| `mantiq.katak.mp3`                   | Böş joyga qaysi biri mos?                                     | qiziqtiruvchi                          | 🤖    |
+| `mantiq.uchtasi.mp3`                 | Yaxşilab qara: uçtasi bir-biriga öxşaydi!                     | mayin, dalda bilan                     | 🤖    |
+| `mantiq.yonidagi.mp3`                | Yonidagiga ham, tepasidagiga ham qara!                        | mayin, dalda bilan                     | 🤖    |
+| `mantiq.daraja-ochildi.mp3`          | Yangi daraja oçildi! Endi qiyinroq topişmoqlar!               | tantanali, quvnoq                      | 🤖    |
+| `mantiq.savol.olma.mp3`              | U daraxtda pişadi. Qizil, dumaloq, şirin. Bu nima?            | sirli, sekin                           | 🤖    |
+| `mantiq.javob.olma.mp3`              | Töğri, bu — olma!                                             | xursand                                | 🤖    |
+| `mantiq.savol.banan.mp3`             | Uzun va sariq meva. Maymun uni yaxşi köradi. Bu nima?         | sirli, sekin                           | 🤖    |
+| `mantiq.javob.banan.mp3`             | Töğri, bu — banan!                                            | xursand                                | 🤖    |
+| `mantiq.savol.sabzi.mp3`             | Yer tagida ösadi. Quyon uni yaxşi köradi. Bu nima?            | sirli, sekin                           | 🤖    |
+| `mantiq.javob.sabzi.mp3`             | Töğri, bu — sabzi!                                            | xursand                                | 🤖    |
+| `mantiq.savol.baliq.mp3`             | Suvda suzadi. Oyoği yöq. Bu nima?                             | sirli, sekin                           | 🤖    |
+| `mantiq.javob.baliq.mp3`             | Töğri, bu — baliq!                                            | xursand                                | 🤖    |
+| `mantiq.savol.asalari.mp3`           | Guldan gulga uçadi. Bizga asal beradi. Bu nima?               | sirli, sekin                           | 🤖    |
+| `mantiq.savol.sigir.mp3`             | Dalada yuradi. Bizga sut beradi. Bu nima?                     | sirli, sekin                           | 🤖    |
+| `mantiq.savol.xoroz.mp3`             | Tongda erta turadi. Hammani uyğotadi. Bu nima?                | sirli, sekin                           | 🤖    |
+| `mantiq.savol.soyabon.mp3`           | Yomğir yoğsa, uni boşimizga tutamiz. Bu nima?                 | sirli, sekin                           | 🤖    |
+| `mantiq.javob.soyabon.mp3`           | Töğri, bu — soyabon!                                          | xursand                                | 🤖    |
+| `mantiq.savol.soat.mp3`              | Oyoği yöq, lekin yuradi. Vaqtni körsatadi. Bu nima?           | sirli, sekin                           | 🤖    |
+| `mantiq.javob.soat.mp3`              | Töğri, bu — soat!                                             | xursand                                | 🤖    |
+| `mantiq.savol.kitob.mp3`             | Tili yöq, lekin köp narsa örgatadi. Bu nima?                  | sirli, sekin                           | 🤖    |
+| `mantiq.javob.kitob.mp3`             | Töğri, bu — kitob!                                            | xursand                                | 🤖    |
+| `mantiq.savol.kamalak.mp3`           | Yomğirdan keyin osmonda çiqadi. Yetti xil rangi bor. Bu nima? | sirli, sekin                           | 🤖    |
+| `mantiq.javob.kamalak.mp3`           | Töğri, bu — kamalak!                                          | xursand                                | 🤖    |
 | **husnixat**                         |                                                               |                                        |       |
-| `husnixat.bosh.mp3`                  | Endi boş harflarni yozamiz!                                   | quvnoq                                 | ⬜    |
+| `husnixat.bosh.mp3`                  | Endi boş harflarni yozamiz!                                   | quvnoq                                 | 🤖    |
 | `husnixat.intro.mp3`                 | Kel, harflarni çiroyli qilib yozamiz!                         | quvnoq                                 | 🤖    |
 | `husnixat.keyingi.mp3`               | Endi keyingi çiziqni yoz!                                     | mayin                                  | 🤖    |
 | `husnixat.yoz.a.mp3`                 | A harfini yoz!                                                | aniq, harf nomini urğu bilan           | 🤖    |
