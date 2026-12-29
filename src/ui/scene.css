@@ -218,6 +218,41 @@
   height: 19px;
 }
 
+/* Jonli bog' (app/screens/jonli.ts) */
+.garden .stork {
+  pointer-events: auto;
+}
+
+.stork.is-away {
+  visibility: hidden;
+}
+
+.kapalak,
+.bog-daraxt {
+  pointer-events: none;
+}
+
+.kapalak span {
+  display: block;
+}
+
+.kapalak svg,
+.bog-daraxt svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.bog-daraxt,
+.place__art svg {
+  transform-origin: 50% 96%;
+}
+
+.film__uch.is-flip {
+  height: 100%; /* transform — ichidagi qanot kadrlari uchun yangi tayanch */
+  transform: scaleX(-1);
+}
+
 /* --- Nihol --- */
 .nihol__text {
   position: absolute;

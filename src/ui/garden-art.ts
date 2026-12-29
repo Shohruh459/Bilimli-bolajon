@@ -49,6 +49,7 @@ export const PLACE_ART: Readonly<Record<string, string>> = {
   chiziqlar: bottom('koprik', 440, 300),
   oqish: bottom('oqish', 440, 380),
   'qoshish-ayirish': bottom('qoshish', 440, 330),
+  soat: bottom('soat', 400, 460),
   husnixat: bottom('maktab', 520, 440),
 };
 
@@ -96,6 +97,7 @@ export const startLayers = () => {
 };
 /** Uchayotgan laylakcha: qanot tepada, o'rtada, pastda. */
 export const UCHISH = [0, 1, 2].map((i) => bottom(`uchish${i}`, 100, 100));
+export const KAPALAK = bottom('kapalak', 180, 160);
 /** Ochiladigan gullar. */
 export const GUL = [belgi('ochgul0'), belgi('ochgul1'), belgi('ochgul2')] as const;
 

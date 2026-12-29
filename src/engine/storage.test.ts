@@ -1,11 +1,14 @@
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 import {
   addStar,
+  addPlay,
+  bestLevel,
   getSettings,
   getStars,
   getStarsTotal,
   onSettingsChange,
   resetProgress,
+  weekPlays,
   updateSettings,
 } from './storage';
 
@@ -52,5 +55,32 @@ describe('getStarsTotal', () => {
     expect(getStarsTotal('ranglar')).toBe(3);
     expect(getStarsTotal('shakllar')).toBe(1);
     expect(getStarsTotal('yoq')).toBe(0);
+  });
+});
+
+describe('natijalar', () => {
+  it('haftalik hisob: 7 kun, eskisidan bugungacha, oy chegarasidan oʻtadi', () => {
+    localStorage.clear();
+    addPlay(new Date(2026, 11, 26, 9));
+    addPlay(new Date(2027, 0, 1, 8));
+    addPlay(new Date(2027, 0, 1, 20));
+    const w = weekPlays(new Date(2027, 0, 1, 21));
+    expect(w.map((d) => d.count)).toEqual([1, 0, 0, 0, 0, 0, 2]);
+    expect(w.at(-1)!.weekday).toBe(5);
+  });
+
+  it('eng baland daraja faqat daraja kalitlaridan olinadi', () => {
+    localStorage.clear();
+    addStar('sanash.1');
+    addStar('sanash.2');
+    addStar('sanash.orik');
+    expect(bestLevel('sanash')).toBe(2);
+    expect(bestLevel('soat')).toBe(0);
+  });
+
+  it('tozalash kunlik hisobni ham oʻchiradi', () => {
+    addStar('ranglar.1');
+    resetProgress();
+    expect(weekPlays(new Date()).every((d) => d.count === 0)).toBe(true);
   });
 });

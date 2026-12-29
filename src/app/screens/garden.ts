@@ -11,12 +11,20 @@ import { DROP, gardenScene, PLACE_ART, plantIcon, STAR, STORK } from '../../ui/g
 import { gate, parentGateButton } from '../../ui/parent-gate';
 import { put, scenePage } from '../../ui/scene';
 import type { ScreenCtx } from '../screen';
+import { butterflies, flyOnTap, sway, SWAYS } from './jonli';
 
 /** Bosh ekran — "Ilm boği": har joy bitta mashg'ulot. Laylakcha eng kam o'ynalganini ko'rsatadi. */
 export function gardenScreen({ root, scope, app }: ScreenCtx, age: AgeId, greet = false): void {
   const places = GARDEN[age];
   const { page, stage } = scenePage('garden', 'garden', gardenScene(age));
   page.dataset.age = age;
+
+  if (age === '6-7') {
+    // Tebranadigan o'rik daraxti (fonda uning o'rni bo'sh)
+    const tree = put(h('div', { class: 'bog-daraxt moves' }, svg(PLACE_ART.sanash!)), 4, 200, 112);
+    stage.append(tree);
+    sway(tree);
+  }
 
   let next = { place: places[0], stars: Infinity, art: null as Element | null };
   for (const p of places) {
@@ -51,6 +59,7 @@ export function gardenScreen({ root, scope, app }: ScreenCtx, age: AgeId, greet 
       app.go({ name: 'game', id: p.game });
     });
     stage.append(btn);
+    if (p.game === SWAYS[age]) sway(art.firstElementChild!);
     if (stars < next.stars) next = { place: p, stars, art };
   }
 
@@ -62,8 +71,15 @@ export function gardenScreen({ root, scope, app }: ScreenCtx, age: AgeId, greet 
     stork.dataset.to = next.place.game;
     stage.append(put(stork, x, y, 66));
     anim.float(stork, 6);
-    if (next.art) anim.hint(next.art);
+    const { art } = next;
+    if (art) anim.hint(art);
+    flyOnTap(scope, stage, stork, next.place.guide, flip, () => {
+      if (art) anim.hint(art);
+      void sayAll(['menu.tanla']);
+    });
   }
+
+  butterflies(stage);
 
   const { water, used } = getNihol();
   const nihol = h(

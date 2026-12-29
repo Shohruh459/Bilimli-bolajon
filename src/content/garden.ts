@@ -57,6 +57,7 @@ export const GARDEN: Readonly<Record<AgeId, readonly Place[]>> = {
   '6-7': [
     place('husnixat', [204, 114, 148, 136], [140, 146]),
     place('oqish', [194, 268, 142, 148], [128, 320]),
-    place('qoshish-ayirish', [18, 350, 156, 128], [178, 410]),
+    place('qoshish-ayirish', [18, 350, 156, 128], [178, 424]),
+    place('soat', [216, 474, 136, 148], [146, 530]),
   ],
 };

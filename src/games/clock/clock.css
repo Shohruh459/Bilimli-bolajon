@@ -1,0 +1,120 @@
+/* "Soat" — o'yin chunk'i bilan yuklanadi */
+.ck-ask {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  place-items: center;
+}
+
+.ck-card {
+  height: 100%;
+  max-width: 100%;
+  max-height: 330px;
+  aspect-ratio: 1;
+}
+
+.ck-card svg,
+.ck-option .art,
+.ck-option .art svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.ck[data-ask='digits'] .ck-ask {
+  flex: 0 1 110px;
+}
+
+.ck[data-ask='digits'] .ck-card {
+  height: 110px;
+  aspect-ratio: 12 / 7;
+  background: var(--c-white);
+  border-radius: var(--radius-lg);
+  box-shadow: 0 var(--edge) 0 var(--c-line);
+}
+
+.ck-options {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(var(--tap-min), 150px));
+  justify-content: center;
+  gap: var(--gap);
+  padding-bottom: 8px;
+}
+
+.ck-option {
+  width: 100%;
+  height: 100px;
+  padding: 4px;
+}
+
+.ck[data-ask='digits'] .ck-options {
+  flex: 1;
+  min-height: 0;
+  grid-template-columns: repeat(2, minmax(var(--tap-min), 240px));
+  grid-template-rows: repeat(2, minmax(var(--tap-min), 240px));
+  align-content: center;
+}
+
+.ck[data-ask='digits'] .ck-option {
+  height: 100%;
+  min-height: 0;
+}
+
+.ck-option.is-correct {
+  --btn-bg: #e9f8eb;
+  --btn-edge: var(--c-grass);
+  outline: 5px solid var(--c-grass);
+  outline-offset: -5px;
+}
+
+.ck-option.is-dim {
+  opacity: 0.35;
+  transition: opacity 250ms ease;
+}
+
+.ck-dots {
+  display: flex;
+  gap: 5px;
+}
+
+.ck-dots .dot {
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  background: var(--c-line);
+}
+
+.ck-dots .dot.is-done {
+  background: var(--c-sun);
+}
+
+.ck-dots .dot.is-now {
+  background: var(--c-coral);
+}
+
+/* Yotiq past ekran: savol chapda, javoblar o'ngda */
+@media (orientation: landscape) and (max-height: 520px) {
+  .ck {
+    display: grid;
+    grid-template: auto 1fr / 1fr 1.2fr;
+    column-gap: var(--gap);
+  }
+
+  .ck > .topbar {
+    grid-column: 1 / -1;
+  }
+
+  .ck-ask,
+  .ck-options {
+    align-self: center;
+  }
+
+  .ck-ask {
+    height: 100%;
+  }
+
+  .ck[data-ask='digits'] .ck-options {
+    grid-template-columns: repeat(2, 110px);
+    grid-template-rows: repeat(2, 100px);
+  }
+}
