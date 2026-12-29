@@ -339,6 +339,89 @@ export const PHRASES = {
     tone: 'bayramona',
   },
 
+  // --- Öyin: Böğinlab öqiş (6–7 yoş) ---
+  'oqish.intro': { text: 'Kel, böğinlab öqiymiz!', tone: 'quvnoq' },
+  'oqish.top': { text: 'Sözni öqi va rasmini top!', tone: 'aniq' },
+  'oqish.yasa': { text: 'Rasmga qara va böğinlardan söz yasa!', tone: 'aniq' },
+  'oqish.daraja-ochildi': {
+    text: 'Yangi daraja oçildi! Endi sözlarni özing yasaysan!',
+    tone: 'tantanali, quvnoq',
+  },
+  'oqish.soz.olma': { text: 'Ol-ma. Olma!', tone: 'böğinlab, sekin', say: 'Ol.\nMa.\nOlma!' },
+  'oqish.soz.banan': { text: 'Ba-nan. Banan!', tone: 'böğinlab, sekin', say: 'Ba.\nNan.\nBanan!' },
+  'oqish.soz.baliq': { text: 'Ba-liq. Baliq!', tone: 'böğinlab, sekin', say: 'Ba.\nLiq.\nBaliq!' },
+  'oqish.soz.uzum': { text: 'U-zum. Uzum!', tone: 'böğinlab, sekin', say: 'U.\nZum.\nUzum!' },
+  'oqish.soz.sabzi': { text: 'Sab-zi. Sabzi!', tone: 'böğinlab, sekin', say: 'Sab.\nZi.\nSabzi!' },
+  'oqish.soz.eshik': { text: 'E-şik. Eşik!', tone: 'böğinlab, sekin', say: 'E.\nŞik.\nEşik!' },
+  'oqish.soz.qovun': { text: 'Qo-vun. Qovun!', tone: 'böğinlab, sekin', say: 'Qo.\nVun.\nQovun!' },
+  'oqish.soz.sigir': { text: 'Si-gir. Sigir!', tone: 'böğinlab, sekin', say: 'Si.\nGir.\nSigir!' },
+  'oqish.soz.tuxum': { text: 'Tu-xum. Tuxum!', tone: 'böğinlab, sekin', say: 'Tu.\nXum.\nTuxum!' },
+  'oqish.soz.kitob': { text: 'Ki-tob. Kitob!', tone: 'böğinlab, sekin', say: 'Ki.\nTob.\nKitob!' },
+  'oqish.soz.ordak': { text: 'Ör-dak. Ördak!', tone: 'böğinlab, sekin', say: 'Ör.\nDak.\nÖrdak!' },
+  'oqish.soz.tarvuz': {
+    text: 'Tar-vuz. Tarvuz!',
+    tone: 'böğinlab, sekin',
+    say: 'Tar.\nVuz.\nTarvuz!',
+  },
+  'oqish.soz.tovuq': { text: 'To-vuq. Tovuq!', tone: 'böğinlab, sekin', say: 'To.\nVuq.\nTovuq!' },
+  'oqish.soz.bulut': { text: 'Bu-lut. Bulut!', tone: 'böğinlab, sekin', say: 'Bu.\nLut.\nBulut!' },
+  'oqish.soz.yulduz': {
+    text: 'Yul-duz. Yulduz!',
+    tone: 'böğinlab, sekin',
+    say: 'Yul.\nDuz.\nYulduz!',
+  },
+  'oqish.soz.koptok': {
+    text: 'Kop-tok. Koptok!',
+    tone: 'böğinlab, sekin',
+    say: 'Kop.\nTok.\nKoptok!',
+  },
+  'oqish.soz.qarga': { text: 'Qar-ğa. Qarğa!', tone: 'böğinlab, sekin', say: 'Qar.\nĞa.\nQarğa!' },
+  'oqish.soz.apelsin': {
+    text: 'A-pel-sin. Apelsin!',
+    tone: 'böğinlab, sekin',
+    say: 'A.\nPel.\nSin.\nApelsin!',
+  },
+  'oqish.soz.qulupnay': {
+    text: 'Qu-lup-nay. Qulupnay!',
+    tone: 'böğinlab, sekin',
+    say: 'Qu.\nLup.\nNay.\nQulupnay!',
+  },
+  'oqish.soz.deraza': {
+    text: 'De-ra-za. Deraza!',
+    tone: 'böğinlab, sekin',
+    say: 'De.\nRa.\nZa.\nDeraza!',
+  },
+  'oqish.soz.baqlajon': {
+    text: 'Baq-la-jon. Baqlajon!',
+    tone: 'böğinlab, sekin',
+    say: 'Baq.\nLa.\nJon.\nBaqlajon!',
+  },
+  'oqish.soz.soyabon': {
+    text: 'So-ya-bon. Soyabon!',
+    tone: 'böğinlab, sekin',
+    say: 'So.\nYa.\nBon.\nSoyabon!',
+  },
+  'oqish.soz.ayiqcha': {
+    text: 'A-yiq-ça. Ayiqça!',
+    tone: 'böğinlab, sekin',
+    say: 'A.\nYiq.\nÇa.\nAyiqça!',
+  },
+  'oqish.soz.qurbaqa': {
+    text: 'Qur-ba-qa. Qurbaqa!',
+    tone: 'böğinlab, sekin',
+    say: 'Qur.\nBa.\nQa.\nQurbaqa!',
+  },
+  'oqish.soz.gildirak': {
+    text: 'Gil-di-rak. Gildirak!',
+    tone: 'böğinlab, sekin',
+    say: 'Gil.\nDi.\nRak.\nGildirak!',
+  },
+  'oqish.soz.muzqaymoq': {
+    text: 'Muz-qay-moq. Muzqaymoq!',
+    tone: 'böğinlab, sekin',
+    say: 'Muz.\nQay.\nMoq.\nMuzqaymoq!',
+  },
+
   // --- Öyin: Qöşiş — ayiriş (6–7 yoş). Natija: raqamlar.bu.* ---
   'qoshish.intro': { text: 'Kel, qöşamiz va ayiramiz!', tone: 'quvnoq' },
   'qoshish.qosh': { text: 'Yana qöşildi. Hammasi neçta böldi?', tone: 'qiziqtiruvchi' },

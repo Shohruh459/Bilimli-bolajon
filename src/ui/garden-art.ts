@@ -47,6 +47,7 @@ export const PLACE_ART: Readonly<Record<string, string>> = {
   'juftini-top': bottom('juftini', 440, 300),
   'ketma-ketlik': bottom('ketma', 420, 300),
   chiziqlar: bottom('koprik', 440, 300),
+  oqish: bottom('oqish', 440, 380),
   'qoshish-ayirish': bottom('qoshish', 440, 330),
   husnixat: bottom('maktab', 520, 440),
 };

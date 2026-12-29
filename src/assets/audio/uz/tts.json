@@ -866,6 +866,156 @@
       "say": "Niholingga suv quy!",
       "date": "2026-12-26"
     },
+    "oqish.daraja-ochildi": {
+      "text": "Yangi daraja oçildi! Endi sözlarni özing yasaysan!",
+      "say": "Yangi daraja ochildi! Endi so'zlarni o'zing yasaysan!",
+      "date": "2026-12-29"
+    },
+    "oqish.intro": {
+      "text": "Kel, böğinlab öqiymiz!",
+      "say": "Kel, bo'g'inlab o'qiymiz!",
+      "date": "2026-12-29"
+    },
+    "oqish.soz.apelsin": {
+      "text": "A-pel-sin. Apelsin!",
+      "say": "A.\nPel.\nSin.\nApelsin!",
+      "date": "2026-12-29"
+    },
+    "oqish.soz.ayiqcha": {
+      "text": "A-yiq-ça. Ayiqça!",
+      "say": "A.\nYiq.\nCha.\nAyiqcha!",
+      "date": "2026-12-29"
+    },
+    "oqish.soz.baliq": {
+      "text": "Ba-liq. Baliq!",
+      "say": "Ba.\nLiq.\nBaliq!",
+      "date": "2026-12-29"
+    },
+    "oqish.soz.banan": {
+      "text": "Ba-nan. Banan!",
+      "say": "Ba.\nNan.\nBanan!",
+      "date": "2026-12-29"
+    },
+    "oqish.soz.baqlajon": {
+      "text": "Baq-la-jon. Baqlajon!",
+      "say": "Baq.\nLa.\nJon.\nBaqlajon!",
+      "date": "2026-12-29"
+    },
+    "oqish.soz.bulut": {
+      "text": "Bu-lut. Bulut!",
+      "say": "Bu.\nLut.\nBulut!",
+      "date": "2026-12-29"
+    },
+    "oqish.soz.deraza": {
+      "text": "De-ra-za. Deraza!",
+      "say": "De.\nRa.\nZa.\nDeraza!",
+      "date": "2026-12-29"
+    },
+    "oqish.soz.eshik": {
+      "text": "E-şik. Eşik!",
+      "say": "E.\nShik.\nEshik!",
+      "date": "2026-12-29"
+    },
+    "oqish.soz.gildirak": {
+      "text": "Gil-di-rak. Gildirak!",
+      "say": "Gil.\nDi.\nRak.\nGildirak!",
+      "date": "2026-12-29"
+    },
+    "oqish.soz.kitob": {
+      "text": "Ki-tob. Kitob!",
+      "say": "Ki.\nTob.\nKitob!",
+      "date": "2026-12-29"
+    },
+    "oqish.soz.koptok": {
+      "text": "Kop-tok. Koptok!",
+      "say": "Kop.\nTok.\nKoptok!",
+      "date": "2026-12-29"
+    },
+    "oqish.soz.muzqaymoq": {
+      "text": "Muz-qay-moq. Muzqaymoq!",
+      "say": "Muz.\nQay.\nMoq.\nMuzqaymoq!",
+      "date": "2026-12-29"
+    },
+    "oqish.soz.olma": {
+      "text": "Ol-ma. Olma!",
+      "say": "Ol.\nMa.\nOlma!",
+      "date": "2026-12-29"
+    },
+    "oqish.soz.ordak": {
+      "text": "Ör-dak. Ördak!",
+      "say": "O'r.\nDak.\nO'rdak!",
+      "date": "2026-12-29"
+    },
+    "oqish.soz.qarga": {
+      "text": "Qar-ğa. Qarğa!",
+      "say": "Qar.\nG'a.\nQarg'a!",
+      "date": "2026-12-29"
+    },
+    "oqish.soz.qovun": {
+      "text": "Qo-vun. Qovun!",
+      "say": "Qo.\nVun.\nQovun!",
+      "date": "2026-12-29"
+    },
+    "oqish.soz.qulupnay": {
+      "text": "Qu-lup-nay. Qulupnay!",
+      "say": "Qu.\nLup.\nNay.\nQulupnay!",
+      "date": "2026-12-29"
+    },
+    "oqish.soz.qurbaqa": {
+      "text": "Qur-ba-qa. Qurbaqa!",
+      "say": "Qur.\nBa.\nQa.\nQurbaqa!",
+      "date": "2026-12-29"
+    },
+    "oqish.soz.sabzi": {
+      "text": "Sab-zi. Sabzi!",
+      "say": "Sab.\nZi.\nSabzi!",
+      "date": "2026-12-29"
+    },
+    "oqish.soz.sigir": {
+      "text": "Si-gir. Sigir!",
+      "say": "Si.\nGir.\nSigir!",
+      "date": "2026-12-29"
+    },
+    "oqish.soz.soyabon": {
+      "text": "So-ya-bon. Soyabon!",
+      "say": "So.\nYa.\nBon.\nSoyabon!",
+      "date": "2026-12-29"
+    },
+    "oqish.soz.tarvuz": {
+      "text": "Tar-vuz. Tarvuz!",
+      "say": "Tar.\nVuz.\nTarvuz!",
+      "date": "2026-12-29"
+    },
+    "oqish.soz.tovuq": {
+      "text": "To-vuq. Tovuq!",
+      "say": "To.\nVuq.\nTovuq!",
+      "date": "2026-12-29"
+    },
+    "oqish.soz.tuxum": {
+      "text": "Tu-xum. Tuxum!",
+      "say": "Tu.\nXum.\nTuxum!",
+      "date": "2026-12-29"
+    },
+    "oqish.soz.uzum": {
+      "text": "U-zum. Uzum!",
+      "say": "U.\nZum.\nUzum!",
+      "date": "2026-12-29"
+    },
+    "oqish.soz.yulduz": {
+      "text": "Yul-duz. Yulduz!",
+      "say": "Yul.\nDuz.\nYulduz!",
+      "date": "2026-12-29"
+    },
+    "oqish.top": {
+      "text": "Sözni öqi va rasmini top!",
+      "say": "So'zni o'qi va rasmini top!",
+      "date": "2026-12-29"
+    },
+    "oqish.yasa": {
+      "text": "Rasmga qara va böğinlardan söz yasa!",
+      "say": "Rasmga qara va bo'g'inlardan so'z yasa!",
+      "date": "2026-12-29"
+    },
     "praise.barakalla": {
       "text": "Barakalla!",
       "say": "Barakalla!",

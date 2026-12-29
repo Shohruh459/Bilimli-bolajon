@@ -20,11 +20,25 @@ async function writeLetter(page: Page): Promise<void> {
 }
 
 test.describe('6–7 yoş', () => {
-  test('menyu: Husnixat, Qöşiş — ayiriş', async ({ page }, info) => {
+  test('menyu: Husnixat, Qöşiş — ayiriş, Böğinlab öqiş', async ({ page }, info) => {
+    await seedStars(page, {
+      'oqish.1': 3,
+      'oqish.2': 3,
+      'oqish.3': 6,
+      'qoshish-ayirish.1': 6,
+      'qoshish-ayirish.2': 6,
+    });
     await start(page);
     await page.getByTestId('age-6-7').click();
     await expect(page.getByTestId('game-husnixat')).toBeVisible();
     await expect(page.getByTestId('game-qoshish-ayirish')).toBeVisible();
+    await expect(page.getByTestId('game-oqish')).toBeVisible();
+    // Joy nomlari (yulduz soni bilan ham) ekran çetidan çiqmaydi
+    for (const b of await page.locator('.place__name').all()) {
+      const r = (await b.boundingBox())!;
+      expect(r.x).toBeGreaterThanOrEqual(0);
+      expect(r.x + r.width).toBeLessThanOrEqual(page.viewportSize()!.width);
+    }
     await expectBigButtons(page);
     await expectNoOverflow(page);
     await shot(page, info, '60-age-6-7');
@@ -155,5 +169,64 @@ test.describe('Qöşiş — ayiriş', () => {
     await expect(page.locator(`.as-item[data-n="${a! - b!}"]`)).toHaveCount(1, { timeout: 10_000 });
     await expect(page.locator('.as-item.is-part[data-n]')).toHaveCount(0);
     await answer(page);
+  });
+});
+
+test.describe('Böğinlab öqiş', () => {
+  test('1-daraja: sözni öqib rasmini topadi, 6 raund, yulduz', async ({ page }, info) => {
+    test.setTimeout(120_000);
+    await start(page, '#/oyin/oqish');
+    await expect(page.getByTestId('read-levels')).toBeVisible();
+    await expect(page.locator('.lp-level')).toHaveCount(3);
+    await expectBigButtons(page);
+    await expectNoOverflow(page);
+    await expectTopbarFits(page);
+    await shot(page, info, '68-read-levels');
+    await page.getByTestId('level-1').click();
+    const game = page.getByTestId('read-game');
+    for (let i = 0; i < 6; i++) {
+      await expect(game).toHaveAttribute('data-target', /.+/, { timeout: 15_000 });
+      const id = (await game.getAttribute('data-target'))!;
+      await expect(page.getByTestId('read-word')).toHaveAttribute(
+        'aria-label',
+        (await game.getAttribute('data-parts'))!.replaceAll('-', ''),
+      );
+      await expect(page.locator('.rd-picture')).toHaveCount(3);
+      if (i === 0) {
+        await expectBigButtons(page);
+        await expectNoOverflow(page);
+        await expectTopbarFits(page);
+        await shot(page, info, '69-read-1');
+      }
+      await page.locator(`.rd-picture[data-word="${id}"]`).click();
+      if (i < 5) await expect(game).not.toHaveAttribute('data-target', id, { timeout: 20_000 });
+    }
+    await expect(page.getByTestId('finish')).toBeVisible({ timeout: 20_000 });
+  });
+
+  test('3-daraja: uç böğindan söz yasaydi; notöğri böğin kataqqa tuşmaydi', async ({
+    page,
+  }, info) => {
+    test.setTimeout(60_000);
+    await seedStars(page, { 'oqish.1': 3, 'oqish.2': 3 });
+    await start(page, '#/oyin/oqish/3');
+    const game = page.getByTestId('read-game');
+    await expect(game).toHaveAttribute('data-parts', /-.+-/, { timeout: 15_000 });
+    const id = (await game.getAttribute('data-target'))!;
+    const parts = (await game.getAttribute('data-parts'))!.split('-');
+    await expect(page.locator('.rd-tile')).toHaveCount(4);
+    await expectBigButtons(page);
+    await expectNoOverflow(page);
+    await expectTopbarFits(page);
+    await shot(page, info, '70-read-3');
+
+    const last = page.locator(`.rd-tile[data-part="${parts[2]}"]`);
+    await last.click();
+    await expect(last).not.toHaveClass(/is-busy/, { timeout: 10_000 });
+    await expect(page.locator('.rd-slot.is-full')).toHaveCount(0);
+
+    for (const p of parts) await page.locator(`.rd-tile[data-part="${p}"]`).click();
+    await expect(page.locator('.rd-slot.is-full')).toHaveText(parts);
+    await expect(game).not.toHaveAttribute('data-target', id, { timeout: 20_000 });
   });
 });

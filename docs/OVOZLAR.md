@@ -3,7 +3,7 @@
 > Bu fayl avtomatik yaratiladi: `npm run ovozlar` (manba — `src/content/phrases.ts`).
 > Qo'lda tahrirlamang — matnni phrases.ts da o'zgartiring.
 
-**Holat:** 0 / 284 qoʻlda yozilgan, 284 ta vaqtinchalik sunʼiy ovoz (🤖 TTS).
+**Holat:** 0 / 314 qoʻlda yozilgan, 314 ta vaqtinchalik sunʼiy ovoz (🤖 TTS).
 
 🤖 — sunʼiy ovoz (`docs/TTS.md`). Qoʻlda yozilgan fayl qoʻyilsa, uni manifestdan
 (`src/assets/audio/uz/tts.json`) olib tashlang — keyin TTS unga hech qachon tegmaydi.
@@ -252,6 +252,37 @@
 | `chiziq.ilmoq.mp3`                   | Ilmoqlar çiz!                                           | quvnoq                                 | 🤖    |
 | `chiziq.spiral.mp3`                  | Şilliqqurtning uyini çiz!                               | öyinqaroq                              | 🤖    |
 | `chiziq.daraja-ochildi.mp3`          | Yangi daraja oçildi! Endi çiziqlar qiyinroq!            | bayramona                              | 🤖    |
+| **oqish**                            |                                                         |                                        |       |
+| `oqish.intro.mp3`                    | Kel, böğinlab öqiymiz!                                  | quvnoq                                 | 🤖    |
+| `oqish.top.mp3`                      | Sözni öqi va rasmini top!                               | aniq                                   | 🤖    |
+| `oqish.yasa.mp3`                     | Rasmga qara va böğinlardan söz yasa!                    | aniq                                   | 🤖    |
+| `oqish.daraja-ochildi.mp3`           | Yangi daraja oçildi! Endi sözlarni özing yasaysan!      | tantanali, quvnoq                      | 🤖    |
+| `oqish.soz.olma.mp3`                 | Ol-ma. Olma!                                            | böğinlab, sekin                        | 🤖    |
+| `oqish.soz.banan.mp3`                | Ba-nan. Banan!                                          | böğinlab, sekin                        | 🤖    |
+| `oqish.soz.baliq.mp3`                | Ba-liq. Baliq!                                          | böğinlab, sekin                        | 🤖    |
+| `oqish.soz.uzum.mp3`                 | U-zum. Uzum!                                            | böğinlab, sekin                        | 🤖    |
+| `oqish.soz.sabzi.mp3`                | Sab-zi. Sabzi!                                          | böğinlab, sekin                        | 🤖    |
+| `oqish.soz.eshik.mp3`                | E-şik. Eşik!                                            | böğinlab, sekin                        | 🤖    |
+| `oqish.soz.qovun.mp3`                | Qo-vun. Qovun!                                          | böğinlab, sekin                        | 🤖    |
+| `oqish.soz.sigir.mp3`                | Si-gir. Sigir!                                          | böğinlab, sekin                        | 🤖    |
+| `oqish.soz.tuxum.mp3`                | Tu-xum. Tuxum!                                          | böğinlab, sekin                        | 🤖    |
+| `oqish.soz.kitob.mp3`                | Ki-tob. Kitob!                                          | böğinlab, sekin                        | 🤖    |
+| `oqish.soz.ordak.mp3`                | Ör-dak. Ördak!                                          | böğinlab, sekin                        | 🤖    |
+| `oqish.soz.tarvuz.mp3`               | Tar-vuz. Tarvuz!                                        | böğinlab, sekin                        | 🤖    |
+| `oqish.soz.tovuq.mp3`                | To-vuq. Tovuq!                                          | böğinlab, sekin                        | 🤖    |
+| `oqish.soz.bulut.mp3`                | Bu-lut. Bulut!                                          | böğinlab, sekin                        | 🤖    |
+| `oqish.soz.yulduz.mp3`               | Yul-duz. Yulduz!                                        | böğinlab, sekin                        | 🤖    |
+| `oqish.soz.koptok.mp3`               | Kop-tok. Koptok!                                        | böğinlab, sekin                        | 🤖    |
+| `oqish.soz.qarga.mp3`                | Qar-ğa. Qarğa!                                          | böğinlab, sekin                        | 🤖    |
+| `oqish.soz.apelsin.mp3`              | A-pel-sin. Apelsin!                                     | böğinlab, sekin                        | 🤖    |
+| `oqish.soz.qulupnay.mp3`             | Qu-lup-nay. Qulupnay!                                   | böğinlab, sekin                        | 🤖    |
+| `oqish.soz.deraza.mp3`               | De-ra-za. Deraza!                                       | böğinlab, sekin                        | 🤖    |
+| `oqish.soz.baqlajon.mp3`             | Baq-la-jon. Baqlajon!                                   | böğinlab, sekin                        | 🤖    |
+| `oqish.soz.soyabon.mp3`              | So-ya-bon. Soyabon!                                     | böğinlab, sekin                        | 🤖    |
+| `oqish.soz.ayiqcha.mp3`              | A-yiq-ça. Ayiqça!                                       | böğinlab, sekin                        | 🤖    |
+| `oqish.soz.qurbaqa.mp3`              | Qur-ba-qa. Qurbaqa!                                     | böğinlab, sekin                        | 🤖    |
+| `oqish.soz.gildirak.mp3`             | Gil-di-rak. Gildirak!                                   | böğinlab, sekin                        | 🤖    |
+| `oqish.soz.muzqaymoq.mp3`            | Muz-qay-moq. Muzqaymoq!                                 | böğinlab, sekin                        | 🤖    |
 | **qoshish**                          |                                                         |                                        |       |
 | `qoshish.intro.mp3`                  | Kel, qöşamiz va ayiramiz!                               | quvnoq                                 | 🤖    |
 | `qoshish.qosh.mp3`                   | Yana qöşildi. Hammasi neçta böldi?                      | qiziqtiruvchi                          | 🤖    |

@@ -56,4 +56,16 @@ test.describe('Joylashuv', () => {
     await expectNoOverflow(page);
     await expectBigButtons(page);
   });
+
+  test('yotiq telefonda böğinlar va rasm ustma-ust tuşmaydi', async ({ page }) => {
+    await page.setViewportSize({ width: 800, height: 360 });
+    await seedStars(page, { 'oqish.1': 3, 'oqish.2': 3 });
+    await start(page, '#/oyin/oqish/3');
+    await expect(page.locator('.rd-tile')).toHaveCount(4, { timeout: 15_000 });
+    await expectApart(page, '.rd-card', '.rd-tile');
+    await expectApart(page, '.rd-card', '.rd-slots');
+    await expectApart(page, '.rd-card', '.topbar');
+    await expectNoOverflow(page);
+    await expectBigButtons(page);
+  });
 });
