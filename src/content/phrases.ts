@@ -452,7 +452,7 @@ export const PHRASES = {
   'soat.bu.n9': { text: 'Soat toqqiz böldi!', tone: 'xursand' },
   'soat.bu.n10': { text: 'Soat ön böldi!', tone: 'xursand' },
   'soat.bu.n11': { text: 'Soat ön bir böldi!', tone: 'xursand' },
-  'soat.bu.n12': { text: 'Soat ön ikki böldi!', tone: 'xursand' },
+  'soat.bu.n12': { text: 'Soat ön ikki böldi!', say: 'Endi soat ön ikki böldi!', tone: 'xursand' },
   'soat.qaysi.n1': { text: 'Qaysi soat birni körsatyapti?', tone: 'qiziqtiruvchi' },
   'soat.qaysi.n2': { text: 'Qaysi soat ikkini körsatyapti?', tone: 'qiziqtiruvchi' },
   'soat.qaysi.n3': { text: 'Qaysi soat uçni körsatyapti?', tone: 'qiziqtiruvchi' },
@@ -461,7 +461,11 @@ export const PHRASES = {
   'soat.qaysi.n6': { text: 'Qaysi soat oltini körsatyapti?', tone: 'qiziqtiruvchi' },
   'soat.qaysi.n7': { text: 'Qaysi soat yettini körsatyapti?', tone: 'qiziqtiruvchi' },
   'soat.qaysi.n8': { text: 'Qaysi soat sakkizni körsatyapti?', tone: 'qiziqtiruvchi' },
-  'soat.qaysi.n9': { text: 'Qaysi soat toqqizni körsatyapti?', tone: 'qiziqtiruvchi' },
+  'soat.qaysi.n9': {
+    text: 'Qaysi soat toqqizni körsatyapti?',
+    say: 'Endi qaysi soat, toqqizni körsatyapti?',
+    tone: 'qiziqtiruvchi',
+  },
   'soat.qaysi.n10': { text: 'Qaysi soat önni körsatyapti?', tone: 'qiziqtiruvchi' },
   'soat.qaysi.n11': { text: 'Qaysi soat ön birni körsatyapti?', tone: 'qiziqtiruvchi' },
   'soat.qaysi.n12': { text: 'Qaysi soat ön ikkini körsatyapti?', tone: 'qiziqtiruvchi' },
@@ -479,7 +483,7 @@ export const PHRASES = {
   'soat.yarim.n12': { text: 'Soat ön ikki yarim böldi!', tone: 'xursand' },
 
   // --- Öyin: Örik teriş (3–4 yoş, "Sanaş" içida) ---
-  'orik.intro': { text: 'Kel, örik teramiz!', tone: 'quvnoq' },
+  'orik.intro': { text: 'Kel, örik teramiz!', say: 'Kel! Endi örik teramiz!', tone: 'quvnoq' },
   'orik.ter.n1': { text: 'Bitta örik ter!', tone: 'aniq' },
   'orik.ter.n2': { text: 'Ikkita örik ter!', tone: 'aniq' },
   'orik.ter.n3': { text: 'Uçta örik ter!', tone: 'aniq' },

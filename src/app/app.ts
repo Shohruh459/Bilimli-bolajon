@@ -15,7 +15,6 @@ import { chooseAgeScreen } from './screens/choose-age';
 import { gameScreen } from './screens/game';
 import { gardenScreen } from './screens/garden';
 import { niholScreen } from './screens/nihol';
-import { settingsScreen } from './screens/settings';
 import { startScreen } from './screens/start';
 
 let started = false;
@@ -80,7 +79,10 @@ export function createApp(root: HTMLElement): AppApi {
         void gameScreen(ctx, route.id, route.level ?? null, route.mode ?? null);
         return;
       case 'settings':
-        void settingsScreen(ctx);
+        // Ota-ona ekrani bolaga kerak emas — bosh chunk'ga kirmaydi (SW uni ham offline saqlaydi).
+        void import('./screens/settings').then((m) => {
+          if (!ctx.scope.disposed) return m.settingsScreen(ctx);
+        });
         return;
     }
   }
