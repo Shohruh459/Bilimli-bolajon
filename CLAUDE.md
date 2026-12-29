@@ -425,5 +425,5 @@ Pipe (`| grep`, `| tail`) ishlatilsa, exit kodi pipe'ning oxirgi buyrug'iniki bo
     Umumiy qobiq — `engine/round-shell.ts`; rasmlari `assets/rasm/oyin`.
   - "Topishmoqlar" (6–7, `games/riddles`): ortiqchasi → bo'sh katak → og'zaki topishmoq.
   - Bosh harflar: `husnixat-bosh` (registry'da `parent` — bog'da ko'rinmaydi), yulduzi `husnixat.bosh.N`.
-    **Harf shakllari o'zimizniki (erkin maktab shriftlari ko'rib chiqilgan), rasmiy daftar bilan solishtirilmagan.**
+    Shakl namunasi — "Yozuv daftari II qism" (Azizova, Uvarova, 2024), 58-bet; yo'llarni o'zimiz chizganmiz.
   - Nihol, dam va ota-ona ekranlari lazy.

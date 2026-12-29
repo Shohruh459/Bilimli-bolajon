@@ -42,7 +42,7 @@
 ## 3-bosqich — 6–7 yosh
 
 - [x] Husnixat: 26 ta kichik yozma harf (yozilish tartibi bilan, Ö Ğ ham), 5 daraja
-- [x] Husnixat: bosh (katta) yozma harflar (daftar bilan solishtirish kerak)
+- [x] Husnixat: bosh (katta) yozma harflar (2024 daftar bo'yicha)
 - [ ] Husnixat: Ş Ç — rasmiy yozma shakli chiqqach (2027/28 darsliklari)
 - [ ] Husnixat: harf shakllarini egasi daftar bilan solishtirib tasdiqlaydi
 - [x] Bo'g'inlab o'qish: 26 soʻz, 3 daraja (oʻqib rasmini topish → 2 boʻgʻindan → 3 boʻgʻindan soʻz yasash)
