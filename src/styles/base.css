@@ -148,3 +148,15 @@ button {
     transition: none !important;
   }
 }
+
+html[data-look='koinot'] body {
+  background:
+    url('../assets/rasm/koinot/maydon.webp') 0 100% / auto clamp(190px, 38vh, 420px) repeat-x,
+    linear-gradient(#bdb6fb, #f1eeff 70%);
+}
+
+html[data-look='ormon'] body {
+  background:
+    url('../assets/rasm/ormon/maydon.webp') 0 100% / auto clamp(190px, 38vh, 420px) repeat-x,
+    linear-gradient(#cfe8b8, #f6f8e2 70%);
+}

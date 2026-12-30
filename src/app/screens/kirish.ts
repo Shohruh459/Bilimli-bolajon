@@ -9,7 +9,7 @@
 import { prefersReducedMotion } from '../../engine/animate';
 import type { Scope } from '../../engine/scope';
 import { h, svg } from '../../ui/dom';
-import { GUL, startLayers, STORK, UCHISH } from '../../ui/garden-art';
+import { blooms, flyFrames, guide, startLayers } from '../../ui/garden-art';
 import { put } from '../../ui/scene';
 
 /** Vaqt chizig'i, ms */
@@ -36,6 +36,19 @@ const FLOWERS = [
   [34, 500, 34, 0],
 ] as const;
 
+/** Uchmaydigan qahramon (olmaxon) so'qmoqdan sakrab-sakrab keladi */
+const HOPS: Keyframe[] = [
+  { transform: 'translate(26%, -30%) scale(0.16)', offset: 0 },
+  { transform: 'translate(30%, -40%) scale(0.24)', offset: 0.13 },
+  { transform: 'translate(34%, -22%) scale(0.32)', offset: 0.26 },
+  { transform: 'translate(30%, -34%) scale(0.42)', offset: 0.39 },
+  { transform: 'translate(24%, -14%) scale(0.54)', offset: 0.52 },
+  { transform: 'translate(16%, -28%) scale(0.66)', offset: 0.65 },
+  { transform: 'translate(9%, -6%) scale(0.8)', offset: 0.78 },
+  { transform: 'translate(4%, -18%) scale(0.9)', offset: 0.89 },
+  { transform: 'none', offset: 1 },
+];
+
 export interface Film {
   readonly layers: readonly HTMLElement[];
   /** Filmni boshlaydi. `short` — takroriy ochilish. */
@@ -48,6 +61,7 @@ export interface Film {
 
 export function kirishFilm(
   scope: Scope,
+  flies: boolean,
   title: HTMLElement,
   button: HTMLElement,
   onEnd: () => void,
@@ -58,11 +72,12 @@ export function kirishFilm(
   const sun = full(art.sun);
   const clouds = [full(art.cloudA), full(art.cloudB)];
   const ground = full(art.ground);
+  const gul = blooms();
   const flowers = FLOWERS.map(([x, y, s, k]) =>
-    put(h('div', { class: 'film__gul' }, svg(GUL[k])), x - s / 2, y - s, s, s),
+    put(h('div', { class: 'film__gul' }, svg(gul[k]!)), x - s / 2, y - s, s, s),
   );
-  const stand = put(h('div', { class: 'stork moves' }, svg(STORK)), 132, 306, 172);
-  const wings = UCHISH.map((w) => svg(w));
+  const stand = put(h('div', { class: 'stork moves' }, svg(guide())), 132, 306, 172);
+  const wings = flyFrames().map((w) => svg(w));
   const flyer = put(h('div', { class: 'film__uch moves' }, ...wings), 44, 265, 266, 266);
   const camera = h('div', { class: 'film' }, sun, ...clouds, ground, ...flowers, stand, flyer);
   const dawn = h('div', { class: 'film__tong' });
@@ -116,13 +131,15 @@ export function kirishFilm(
     // Laylakcha: uzoqdan, chapdan kelib, aylanib qo'nadi
     add(
       flyer,
-      [
-        { transform: 'translate(-78%, -46%) scale(0.12)', offset: 0 },
-        { transform: 'translate(-30%, -74%) scale(0.24)', offset: 0.35 },
-        { transform: 'translate(14%, -58%) scale(0.46)', offset: 0.65 },
-        { transform: 'translate(4%, -20%) scale(0.82)', offset: 0.87 },
-        { transform: 'none', offset: 1 },
-      ],
+      !flies
+        ? HOPS
+        : [
+            { transform: 'translate(-78%, -46%) scale(0.12)', offset: 0 },
+            { transform: 'translate(-30%, -74%) scale(0.24)', offset: 0.35 },
+            { transform: 'translate(14%, -58%) scale(0.46)', offset: 0.65 },
+            { transform: 'translate(4%, -20%) scale(0.82)', offset: 0.87 },
+            { transform: 'none', offset: 1 },
+          ],
       T.fly,
       T.land,
       'linear',

@@ -16,6 +16,7 @@ test.describe('5 yosh menyusi', () => {
   }, info) => {
     await start(page);
     await page.getByTestId('age-5').click();
+    await page.getByTestId('look-bog').click();
     for (const id of ['harflar', 'raqamlar', 'juftini-top', 'ketma-ketlik', 'chiziqlar']) {
       await expect(page.getByTestId(`game-${id}`)).toBeVisible();
     }

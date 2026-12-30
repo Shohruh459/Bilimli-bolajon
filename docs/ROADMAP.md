@@ -73,6 +73,10 @@
 - [ ] 4. 5 yosh o'yinlari va yetishmayotgan ovozlar (`nihol.*`, `amal.*`, chiziqlar, husnixat)
 - [x] 5. 6–7 yosh: bo'g'inlab o'qish, qo'shish-ayirish
 - [ ] 6. Diniy bo'lim — faqat egasi tasdiqlagan matnlar bilan
+- [x] 7. Ko'rinishlar: Koinot va O'rmon (bola o'zi tanlaydi), Bog' ham qoladi
+- [x] 8. Ota-ona ekrani: videolar bo'limi (hozircha bo'sh) va ixtiyoriy yordam (karta qo'yilguncha yashirin)
+- [x] 9. Notijoriy TTS ovozlar o'rniga Gapiring (CC BY 4.0, ayol, iliq)
+- [x] 10. Har bolaga alohida ism, yosh, ko'rinish va yulduzchalar (4 tagacha)
 
 ### 3D ko'rinish (`tools/rasm3d/`) — o'yinlar mantig'i o'zgarmaydi, faqat rasmlar almashadi
 

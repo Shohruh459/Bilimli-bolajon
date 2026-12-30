@@ -52,8 +52,14 @@ export async function expectNoOverflow(page: Page): Promise<void> {
 export async function seedAge(page: Page, age: string): Promise<void> {
   await page.addInitScript((a) => {
     if (!localStorage.getItem('ilmli:v1:settings'))
-      localStorage.setItem('ilmli:v1:settings', JSON.stringify({ age: a }));
+      localStorage.setItem('ilmli:v1:settings', JSON.stringify({ age: a, look: 'bog' }));
   }, age);
+}
+
+/** Bosh ekrandan ota-ona sozlamalariga (tugma bosib turiladi). */
+export async function openSettings(page: Page): Promise<void> {
+  await page.getByTestId('parent-gate').dispatchEvent('pointerdown');
+  await expect(page.getByTestId('settings')).toBeVisible({ timeout: 6000 });
 }
 
 /** Yulduzlarni oldindan yozib qo'yish (darajalarni ochish uchun). Har navigatsiyada qayta yoziladi. */

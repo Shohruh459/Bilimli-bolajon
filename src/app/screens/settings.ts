@@ -11,11 +11,10 @@ import { ICONS } from '../../ui/icons';
 import { gate } from '../../ui/parent-gate';
 import { topBar } from '../../ui/topbar';
 import type { ScreenCtx } from '../screen';
+import { YORDAM_KARTA } from '../../content/yordam';
+import { bolalar } from './bolalar';
 import { natijalar } from './natijalar';
-
-/** OmniVoice audio tokenizer (Higgs Audio 2 / Meta Llama 3) litsenziyasi, 1.b.i — matn o'zgartirilmaydi. */
-const TOKENIZER_NOTICE =
-  'Built with Higgs Materials licensed from Boson AI USA, Inc., Copyright Boson AI USA, Inc., All Rights Reserved and Meta Llama 3 licensed under the Meta Llama 3 Community License, Copyright Meta Platforms, Inc., All Right Reserved';
+import { videolar, yordam } from './ota-ona';
 
 /** Ota-ona sozlamalari (faqat darvoza orqali). */
 export async function settingsScreen({ root, scope, app }: ScreenCtx): Promise<void> {
@@ -103,7 +102,7 @@ export async function settingsScreen({ root, scope, app }: ScreenCtx): Promise<v
   });
 
   const keys = Object.keys(PHRASES) as PhraseKey[];
-  // Manifestdagi fayllar — vaqtinchalik sun'iy ovoz; qolgan fayllar qo'lda yozilgan.
+  // Manifestdagi fayllar — sun'iy ovoz; qolgan fayllar qo'lda yozilgan.
   const synthetic = keys.filter((k) => hasRecording(k) && k in ttsFiles).length;
   const recorded = keys.filter(hasRecording).length - synthetic;
   const tts = keys.some((k) => voiceSourceFor(k) === 'tts');
@@ -117,21 +116,20 @@ export async function settingsScreen({ root, scope, app }: ScreenCtx): Promise<v
         'div',
         // Ota-ona ekrani uzun bo'lishi mumkin — bola himoyasi faqat shu yerda scroll'ga ruxsat beradi.
         { class: 'settings__list', 'data-scroll': '' },
+        bolalar(scope, () => app.rerender()),
         results,
+        videolar(scope),
         ageRow,
         soundBtn,
         resetBtn,
+        YORDAM_KARTA && yordam(scope, YORDAM_KARTA),
         h(
           'dl',
           { class: 'settings__info' },
           h('dt', null, 'Ovoz yozuvlari'),
           h('dd', null, `${recorded} / ${keys.length}`),
           h('dt', null, 'Sunʼiy ovoz'),
-          h(
-            'dd',
-            { 'data-testid': 'synthetic-count' },
-            synthetic ? `${synthetic} ta (vaqtinchalik)` : 'yöq',
-          ),
+          h('dd', { 'data-testid': 'synthetic-count' }, synthetic ? `${synthetic} ta` : 'yöq'),
           h('dt', null, 'Qurilma ovozi (uz)'),
           h('dd', null, tts ? 'bor' : 'yöq (yozuv bölmasa — jim)'),
           h('dt', null, 'Audio'),
@@ -141,16 +139,12 @@ export async function settingsScreen({ root, scope, app }: ScreenCtx): Promise<v
           h('dt', null, 'Versiya'),
           h('dd', null, APP_VERSION),
         ),
-        // Sun'iy ovoz oshkor qilinadi (bola/ota-ona haqiqiy odam deb o'ylamasin) + model muallifi (CC BY-NC).
+        // Sun'iy ovoz oshkor qilinadi (bola/ota-ona haqiqiy odam deb o'ylamasin) + model muallifi (CC BY 4.0 talabi).
         synthetic
           ? h(
               'p',
               { class: 'settings__credit', 'data-testid': 'synthetic-credit' },
-              'Ovozlar sunʼiy (kompyuter ovozi), vaqtinçalik. Model: OmniVoice ' +
-                '(Han Zhu va hammualliflar, k2-fsa), CC BY-NC.',
-              h('br'),
-              // Audio tokenizer litsenziyasi talab qilgan yozuv — aynan shunday (asl imlosi bilan).
-              h('small', { 'data-testid': 'tokenizer-notice' }, TOKENIZER_NOTICE),
+              'Ovozlar sunʼiy (kompyuter ovozi). Ovoz: Gapiring (Gapi), Kyutai Pocket TTS asosida, CC BY 4.0. Uzunligi va balandligi moslangan.',
             )
           : null,
         h(

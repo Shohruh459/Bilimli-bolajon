@@ -20,6 +20,7 @@ test('taşqi sörov va CSP buzilişi yöq', async ({ page, baseURL }) => {
 
   await start(page);
   await page.getByTestId('age-3-4').click();
+  await page.getByTestId('look-bog').click();
   await page.getByTestId('game-ranglar').click();
   await page.getByTestId('level-1').click();
   await expect(page.getByTestId('colors-game')).toHaveAttribute('data-target', /.+/);
@@ -80,6 +81,7 @@ test('offline: SW örnatilgaç internet yöq holda işlaydi', async ({ page, con
   await page.reload();
   await page.getByTestId('start').click();
   await page.getByTestId('age-3-4').click();
+  await page.getByTestId('look-bog').click();
   await page.getByTestId('game-ranglar').click(); // lazy chunk ham keshdan
   await page.getByTestId('level-1').click();
   await expect(page.getByTestId('colors-game')).toHaveAttribute('data-target', /.+/);
@@ -100,6 +102,7 @@ test('production build: dev yozuvi ("🔇 kalit — matn") heç qaçon çiqmaydi
 
   await start(page); // salomlashish + "Yoşingni tanla" aytiladi
   await page.getByTestId('age-3-4').click();
+  await page.getByTestId('look-bog').click();
   await page.getByTestId('game-ranglar').click();
   await page.getByTestId('level-1').click();
   const game = page.getByTestId('colors-game');

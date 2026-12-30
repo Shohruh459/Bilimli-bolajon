@@ -29,6 +29,7 @@ test.describe('Start va audio unlock', () => {
   test('yoş bir marta tanlanadi: keyin töğri boğ oçiladi', async ({ page }) => {
     await start(page);
     await page.getByTestId('age-5').click();
+    await page.getByTestId('look-bog').click();
     await expect(page.getByTestId('garden')).toHaveAttribute('data-age', '5');
     await page.reload();
     await page.getByTestId('start').click();
@@ -64,6 +65,7 @@ test.describe('Yoş guruhlari', () => {
   test('3–4 yoş menyusi', async ({ page }, info) => {
     await start(page);
     await page.getByTestId('age-3-4').click();
+    await page.getByTestId('look-bog').click();
     await expect(page.getByTestId('game-ranglar')).toBeVisible();
     await expectBigButtons(page);
     await shot(page, info, '03-age-3-4');
@@ -211,15 +213,15 @@ test.describe('Ota-ona darvozasi', () => {
     await expect(page.getByTestId('settings')).toBeVisible({ timeout: 5000 });
     await expectBigButtons(page);
     await shot(page, info, '07-settings');
+    await expect(page.getByTestId('videolar')).toContainText('ustoz');
+    await expect(page.getByTestId('yordam')).toHaveCount(0); // karta hali qöyilmagan
     await expectTopbarFits(page);
     // Sunʼiy ovoz fayllari boʻlsa — ota-onaga oshkor qilinadi (soni + model muallifi).
     const synthetic = (await page.getByTestId('synthetic-count').textContent())!;
     if (synthetic === 'yöq') await expect(page.getByTestId('synthetic-credit')).toHaveCount(0);
     else {
       await expect(page.getByTestId('synthetic-credit')).toContainText('sunʼiy');
-      await expect(page.getByTestId('tokenizer-notice')).toContainText(
-        'Built with Higgs Materials',
-      );
+      await expect(page.getByTestId('synthetic-credit')).toContainText('Gapiring (Gapi)');
     }
 
     const toggle = page.getByTestId('sound-toggle');

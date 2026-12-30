@@ -1,13 +1,14 @@
+import { DEFAULT_LOOK, findLook } from '../../content/looks';
 import { AMAL, PHRASES, type PhraseKey } from '../../content/phrases';
 import { anim, finished, prefersReducedMotion, run } from '../../engine/animate';
 import { confetti } from '../../engine/confetti';
 import { niholView } from '../../engine/nihol';
 import { sfx } from '../../engine/sfx';
-import { getNihol, waterNihol } from '../../engine/storage';
+import { getLook, getNihol, waterNihol } from '../../engine/storage';
 import { say, sayAll } from '../../engine/voice';
 import { iconButton } from '../../ui/button';
 import { h, svg } from '../../ui/dom';
-import { CAN, DROP, niholScene, plantArt, PLANT_STAGES, STORK } from '../../ui/garden-art';
+import { CAN, DROP, niholScene, plantArt, PLANT_STAGES, guide } from '../../ui/garden-art';
 import { ICONS } from '../../ui/icons';
 import { put, scenePage } from '../../ui/scene';
 import type { ScreenCtx } from '../screen';
@@ -15,6 +16,7 @@ import type { ScreenCtx } from '../screen';
 /** "Mening niholim": yig'ilgan suvni quyadi → nihol o'sadi → uyda bajariladigan kichik amal. */
 export function niholScreen({ root, scope, app }: ScreenCtx): void {
   const start = getNihol();
+  const { back: home } = findLook(getLook() ?? DEFAULT_LOOK);
   const { page, stage } = scenePage(
     'nihol scene--dusk',
     'nihol',
@@ -24,7 +26,7 @@ export function niholScreen({ root, scope, app }: ScreenCtx): void {
     sfx.tap();
     app.go({ name: 'home' });
   };
-  const back = iconButton('back', 'Boğga qaytiş');
+  const back = iconButton('back', `${home} qaytiş`);
   scope.on(back, 'click', goHome);
 
   const text = h('p', { class: 'nihol__text', 'aria-live': 'polite' });
@@ -32,7 +34,7 @@ export function niholScreen({ root, scope, app }: ScreenCtx): void {
   const drops = [150, 180, 210].map((x) =>
     put(h('div', { class: 'nihol__drop' }, svg(DROP)), x - 9, 300, 18),
   );
-  const stork = put(h('div', { class: 'stork moves' }, svg(STORK)), 4, 446, 120);
+  const stork = put(h('div', { class: 'stork moves' }, svg(guide())), 4, 446, 120);
   const action = h('div', { class: 'nihol__action' });
   stage.append(plant, ...drops, stork, action);
   page.append(h('header', { class: 'scene__bar' }, back), text);
@@ -55,7 +57,7 @@ export function niholScreen({ root, scope, app }: ScreenCtx): void {
       h(
         'button',
         { type: 'button', class: 'btn btn--sun nihol__go', 'data-testid': 'nihol-home' },
-        'Boğga',
+        home,
         svg(ICONS.play),
       ),
       140,

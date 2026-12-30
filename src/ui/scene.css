@@ -328,3 +328,26 @@
   width: 34px;
   height: 34px;
 }
+
+/* --- Koinot va O'rmon: osmon rasmning o'zida, yozuv — och --- */
+html[data-look='koinot'] .scene {
+  background: #1b1450;
+}
+
+html[data-look='ormon'] .scene {
+  background: #8fae86;
+}
+
+html:not([data-look='bog']) :is(.start__title, .nihol__text) {
+  color: var(--c-white);
+  text-shadow: 0 3px 0 rgb(16 22 50 / 55%);
+}
+
+.look-btn {
+  background: var(--c-paper);
+}
+
+.look-btn svg {
+  width: 62px;
+  height: 76px;
+}

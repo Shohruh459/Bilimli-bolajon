@@ -1,7 +1,7 @@
 /**
  * Vaqtinchalik sun'iy ovoz (TTS) uchun sof mantiq — tarmoq va fayl tizimisiz, unit test qilinadi.
  * Qaysi ibora uchun MP3 yaratilishini hal qiladi. Ishlatuvchilar: scripts/tts-reja.ts (reja),
- * scripts/gen-tts.py (generatsiya), src/content/tts.test.ts (manifest tekshiruvi).
+ * scripts/gen_gapiring.py (generatsiya), src/content/tts.test.ts (manifest tekshiruvi).
  *
  * Manifest `src/assets/audio/uz/tts.json` — qaysi fayl TTS ekanini faqat shu biladi.
  * Manifestda YO'Q, lekin papkada BOR fayl = qo'lda yozilgan → unga hech qachon tegilmaydi.
@@ -20,14 +20,10 @@ export interface TtsManifest {
   readonly engine: string;
   readonly model: string;
   readonly license: string;
+  /** ovoz / rol / ohang — tools/tts/ovoz.json bilan bir xil */
   readonly profile: string;
-  readonly seed: number;
-  readonly speed: number;
   readonly files: Record<string, TtsEntry>;
 }
-
-/** Ovoz bir xil chiqishi uchun qotirilgan (tools/tts/voice.json). */
-export const TTS_SEED = 42;
 
 /** Gapdagi so'zlar chegarasi (TTS uzun gapda adashadi). */
 export const MAX_WORDS = 20;

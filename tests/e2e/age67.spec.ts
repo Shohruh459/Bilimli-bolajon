@@ -30,6 +30,7 @@ test.describe('6–7 yoş', () => {
     });
     await start(page);
     await page.getByTestId('age-6-7').click();
+    await page.getByTestId('look-bog').click();
     await expect(page.getByTestId('game-husnixat')).toBeVisible();
     await expect(page.getByTestId('game-qoshish-ayirish')).toBeVisible();
     await expect(page.getByTestId('game-oqish')).toBeVisible();

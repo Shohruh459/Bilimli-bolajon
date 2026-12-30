@@ -28,3 +28,13 @@ python siq.py png/bog ../../src/assets/rasm/bog
 
 `SPP` — sifat (yakuniy 40), `THR` — oqimlar soni, `YARIM=1` — yarim o'lchamli tez sinov.
 Sahna koordinatasi ilovadagi bilan bir xil (360×640). Yo'l va ariq chiziqlari `bogcha.py` dagi `LONG`, `ARIQ`.
+
+## Koinot va O'rmon ko'rinishlari (`dunyolar.py`)
+
+```bash
+python dunyolar.py koinot CHIQISH.png 100 14   # nomlar ro'yxati fayl boshida
+```
+
+Sahna 720×1760 px = ilovadagi 360×880 birlik (tepadagi 240 birlik — baland telefonlar uchun osmon). `JOY` — joylar oyog'i,
+`content/garden.ts` o'zgarsa shu ham o'zgaradi. PNG'lar `koinot/` yoki `ormon/` papkasiga `fon`, `nihol`, `start`, `maydon`,
+`qahramon` nomi bilan yig'iladi, so'ng `siq.py`. O'rmon sahnasi ~2 GB xotira oladi: bir vaqtda ko'pi bilan 2 tasini chizing.

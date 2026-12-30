@@ -6,7 +6,7 @@ import { addStar, addWater } from '../../engine/storage';
 import { sayAll } from '../../engine/voice';
 import { findGame } from '../../games/registry';
 import { h, svg } from '../../ui/dom';
-import { CAN, STAR, STORK } from '../../ui/garden-art';
+import { CAN, STAR, guide } from '../../ui/garden-art';
 import { ICONS } from '../../ui/icons';
 import type { ScreenCtx } from '../screen';
 
@@ -24,7 +24,7 @@ export async function gameScreen(
       ? app.go({ name: 'age', age: meta.age })
       : app.go({ name: 'game', id });
 
-  const loading = h('div', { class: 'loading', role: 'status' }, svg(STORK));
+  const loading = h('div', { class: 'loading', role: 'status' }, svg(guide()));
   root.append(loading);
   anim.float(loading.firstElementChild as Element, 12, 900);
 
@@ -109,7 +109,7 @@ function showFinish(
     h(
       'section',
       { class: 'screen finish', 'data-testid': 'finish' },
-      h('div', { class: 'finish__hero' }, h('div', { class: 'stork' }, svg(STORK)), star),
+      h('div', { class: 'finish__hero' }, h('div', { class: 'stork' }, svg(guide())), star),
       h('p', { class: 'finish__text' }, 'Barakalla!'),
       h('p', { class: 'finish__count' }, svg(STAR), `× ${stars}`),
       note ? h('p', { class: 'finish__note', 'data-testid': 'finish-note' }, note.text) : null,

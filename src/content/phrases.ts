@@ -38,8 +38,7 @@ export const PHRASES = {
 
   // --- Maqtov (toʻgʻri javob) ---
   'praise.barakalla': { text: 'Barakalla!', tone: 'xursand' },
-  // TTS "ofarn" deb yutib yuborardi — choʻziq "i" bilan toʻgʻri chiqadi (egasi eshitib tanladi).
-  'praise.ofarin': { text: 'Ofarin!', tone: 'xursand', say: 'Ofariin!' },
+  'praise.ofarin': { text: 'Ofarin!', tone: 'xursand' },
   'praise.zor': { text: 'Zör!', tone: 'hayajonli' },
   'praise.juda-yaxshi': { text: 'Juda yaxşi!', tone: 'iliq' },
   'praise.qoyil': { text: 'Qoyil!', tone: 'hayratli' },

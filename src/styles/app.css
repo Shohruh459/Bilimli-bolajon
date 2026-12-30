@@ -485,3 +485,111 @@
     grid-area: 3 / 2 / 6 / 3;
   }
 }
+
+/* --- Ko'rinish tanlash --- */
+.look-list {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  grid-auto-rows: minmax(0, 200px);
+  align-content: center;
+  gap: var(--gap);
+}
+
+.look-card {
+  position: relative;
+  overflow: hidden;
+  padding: 0;
+  border-radius: var(--radius-lg);
+}
+
+.look-card[aria-pressed='true'] {
+  outline: 6px solid var(--c-sun);
+}
+
+.look-card__art,
+.look-card__art svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.look-card__title {
+  position: absolute;
+  right: 14px;
+  bottom: 14px;
+  padding: 0 18px;
+  border-radius: 16px;
+  background: var(--c-paper);
+  font-family: var(--font-display);
+  font-size: 2.1rem;
+  font-weight: 800;
+}
+
+@media (orientation: landscape) and (max-height: 480px) {
+  .look-list {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* --- Ota-ona: videolar va yordam (app/screens/ota-ona.ts) --- */
+.oo {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.oo-video video {
+  width: 100%;
+  max-height: 70vh;
+  border-radius: 12px;
+  background: #000;
+}
+
+.oo-nom {
+  flex: 1;
+}
+
+.oo-holat {
+  font-size: var(--fs-sm);
+  color: var(--c-navy-soft);
+}
+
+.nt .oo-karta {
+  font-size: 1.6rem;
+  font-weight: 900;
+  -webkit-user-select: text;
+  user-select: text;
+}
+
+/* --- Bolalar: ota-ona ekrani va "Kim o'ynaydi?" --- */
+.bolalar {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+.bolalar .btn {
+  justify-content: center;
+  text-align: center;
+}
+
+.bola-ism {
+  width: 100%;
+  min-height: 56px;
+  padding: 8px 16px;
+  border: 2px solid var(--c-navy-soft);
+  border-radius: 14px;
+  background: #fff;
+  color: inherit;
+  font: inherit;
+  font-size: var(--fs-md);
+  -webkit-user-select: text;
+  user-select: text;
+}
+
+.kim-card .look-card__title {
+  font-size: 1.7rem;
+  white-space: nowrap;
+}

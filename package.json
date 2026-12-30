@@ -16,7 +16,7 @@
     "icons": "node scripts/gen-icons.mjs",
     "ovozlar": "node scripts/gen-ovozlar.ts && prettier --write docs/OVOZLAR.md",
     "tts:reja": "node scripts/tts-reja.ts",
-    "tts": "node scripts/tts-reja.ts && python3 scripts/gen-tts.py && npm run ovozlar"
+    "tts": "node scripts/tts-reja.ts && python3 scripts/gen_gapiring.py --out .tts-work/yangi"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",

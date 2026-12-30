@@ -30,6 +30,7 @@ describe('router', () => {
       { name: 'game', id: 'ranglar', level: 3 },
       { name: 'game', id: 'hayvonlar', mode: 'tanishuv' },
       { name: 'nihol' },
+      { name: 'look' },
       { name: 'settings' },
     ];
     for (const r of routes) expect(parseHash(routeHash(r))).toEqual(r);

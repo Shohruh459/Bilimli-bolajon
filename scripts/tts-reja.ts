@@ -1,7 +1,7 @@
 // TTS rejasi: phrases.ts → qaysi iboralar uchun MP3 yaratiladi (.tts-work/reja.json).
 // Ishga tushirish: npm run tts:reja [-- --force] [-- --only kalit1,kalit2] [-- --tozala]
 // --tozala: phrases.ts dan o'chirilgan iboralarning TTS fayllarini (faqat manifestdagilarni) o'chiradi.
-// Generatsiya: python3 scripts/gen-tts.py (reja.json ni o'qiydi). Tafsilot: docs/TTS.md
+// Generatsiya: python3 scripts/gen_gapiring.py (reja.json ni o'qiydi). Tafsilot: docs/TTS.md
 import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { PHRASES } from '../src/content/phrases.ts';
 import { planPhrase, ttsProblems, ttsText, type TtsManifest } from './tts-plan.ts';
@@ -74,4 +74,4 @@ for (const [reason, keys] of Object.entries(skipped)) {
   console.log(`Oʻtkazildi (${reason}): ${keys.length}`);
   if (reason === 'qoʻlda-yozilgan') for (const k of keys) console.log(`  ✋ ${k}`);
 }
-console.log('Reja: .tts-work/reja.json → python3 scripts/gen-tts.py');
+console.log('Reja: .tts-work/reja.json → python3 scripts/gen_gapiring.py (docs/TTS.md)');

@@ -44,7 +44,7 @@ npm run dev        # http://localhost:5173/Bilimli-bolajon/
 - [CLAUDE.md](CLAUDE.md) — qoidalar, arxitektura, qarorlar
 - [docs/ROADMAP.md](docs/ROADMAP.md) — reja
 - [docs/OVOZLAR.md](docs/OVOZLAR.md) — yozib olinadigan ovozlar ro'yxati
-- [docs/TTS.md](docs/TTS.md) — vaqtinchalik sun'iy ovoz (OmniVoice, CC BY-NC)
+- [docs/TTS.md](docs/TTS.md) — sun'iy ovoz (Gapiring, CC BY 4.0)
 - [docs/DINIY-MATNLAR.md](docs/DINIY-MATNLAR.md) — diniy matnlarni tasdiqlash jadvali
 
 ## Litsenziya
