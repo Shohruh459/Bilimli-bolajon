@@ -213,6 +213,8 @@ test.describe('Ota-ona darvozasi', () => {
     await expect(page.getByTestId('settings')).toBeVisible({ timeout: 5000 });
     await expectBigButtons(page);
     await shot(page, info, '07-settings');
+    await expect(page.getByTestId('videolar')).toContainText('ustoz');
+    await expect(page.getByTestId('yordam')).toHaveCount(0); // karta hali qöyilmagan
     await expectTopbarFits(page);
     // Sunʼiy ovoz fayllari boʻlsa — ota-onaga oshkor qilinadi (soni + model muallifi).
     const synthetic = (await page.getByTestId('synthetic-count').textContent())!;

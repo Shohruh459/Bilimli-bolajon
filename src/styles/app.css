@@ -532,3 +532,33 @@
     grid-template-columns: repeat(3, 1fr);
   }
 }
+
+/* --- Ota-ona: videolar va yordam (app/screens/ota-ona.ts) --- */
+.oo {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.oo-video video {
+  width: 100%;
+  max-height: 70vh;
+  border-radius: 12px;
+  background: #000;
+}
+
+.oo-nom {
+  flex: 1;
+}
+
+.oo-holat {
+  font-size: var(--fs-sm);
+  color: var(--c-navy-soft);
+}
+
+.nt .oo-karta {
+  font-size: 1.6rem;
+  font-weight: 900;
+  -webkit-user-select: text;
+  user-select: text;
+}

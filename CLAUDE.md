@@ -212,6 +212,10 @@ docs/                   # ROADMAP, DINIY-MATNLAR, OVOZLAR, TTS, ATTRIBUTIONS, MU
   O'yinlar, joylar (`garden.ts`) va joy rasmlari bir xil; faqat fon va qahramon almashadi (`ui/garden-art.ts`,
   `<html data-look>`). Tanlov `settings.look`: yoshdan keyin bir marta so'raladi, keyin bosh ekrandagi o'rta tugma (`#/korinish`)
   — bolaning o'zi almashtiradi. Fonlar: `tools/rasm3d/dunyolar.py`. Rasm byudjeti shu sabab 2100 KB (hammasi offline).
+- **Ota-ona ekrani (egasi rozi, 2026-12-30)** — `app/screens/ota-ona.ts`: "Ota-ona bilan köramiz" (`content/videolar.ts`;
+  diniy video faqat `tekshirdi` + `sana` bilan ko'rinadi; fayl `public/videolar/`, precache'ga kirmaydi, birinchi ochilishda
+  Cache API'ga tushadi) va ixtiyoriy yordam kartasi (`content/yordam.ts`, `null` = ko'rinmaydi). Yordam hech narsa ochmaydi:
+  pullik qism, obuna va avtomatik to'lov yo'q. Karta qo'yishdan oldin CC BY-NC ovozlar almashtiriladi (`yordam.test.ts`).
 - **Yangi dizayn bosqichlari** — ROADMAP, "Ilm boği" bo'limi.
 
 ## Ovozlarni keshlash rejasi (keyinroq)

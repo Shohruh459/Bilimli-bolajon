@@ -11,7 +11,9 @@ import { ICONS } from '../../ui/icons';
 import { gate } from '../../ui/parent-gate';
 import { topBar } from '../../ui/topbar';
 import type { ScreenCtx } from '../screen';
+import { YORDAM_KARTA } from '../../content/yordam';
 import { natijalar } from './natijalar';
+import { videolar, yordam } from './ota-ona';
 
 /** OmniVoice audio tokenizer (Higgs Audio 2 / Meta Llama 3) litsenziyasi, 1.b.i — matn o'zgartirilmaydi. */
 const TOKENIZER_NOTICE =
@@ -118,9 +120,11 @@ export async function settingsScreen({ root, scope, app }: ScreenCtx): Promise<v
         // Ota-ona ekrani uzun bo'lishi mumkin — bola himoyasi faqat shu yerda scroll'ga ruxsat beradi.
         { class: 'settings__list', 'data-scroll': '' },
         results,
+        videolar(scope),
         ageRow,
         soundBtn,
         resetBtn,
+        YORDAM_KARTA && yordam(scope, YORDAM_KARTA),
         h(
           'dl',
           { class: 'settings__info' },
