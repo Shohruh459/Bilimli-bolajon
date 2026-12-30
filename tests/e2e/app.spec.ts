@@ -38,6 +38,7 @@ test.describe('Start va audio unlock', () => {
   });
 
   test('çuqur havola avval start ekraniga, keyin söralgan joyga olib boradi', async ({ page }) => {
+    await seedAge(page, '3-4');
     await start(page, '#/yosh/3-4');
     await expect(page.getByTestId('game-ranglar')).toBeVisible();
   });
@@ -57,6 +58,7 @@ test.describe('Yoş guruhlari', () => {
   });
 
   test('laylakça eng kam öynalgan joyni körsatadi', async ({ page }) => {
+    await seedAge(page, '3-4');
     await seedStars(page, { 'ranglar.1': 2, shakllar: 1 });
     await start(page, '#/yosh/3-4');
     await expect(page.getByTestId('guide')).toHaveAttribute('data-to', 'hayvonlar');
@@ -91,6 +93,7 @@ test.describe('Ranglarni topiş', () => {
   });
 
   test('1-daraja: xato javob urişmaydi, 5 raund → yulduz → yana öynaş', async ({ page }, info) => {
+    await seedAge(page, '3-4');
     await start(page, '#/oyin/ranglar');
     await page.getByTestId('level-1').click();
     const game = page.getByTestId('colors-game');
