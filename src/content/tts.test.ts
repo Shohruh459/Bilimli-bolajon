@@ -1,22 +1,16 @@
 import { existsSync, readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import {
-  isForbidden,
-  TTS_SEED,
-  ttsProblems,
-  ttsText,
-  type TtsManifest,
-} from '../../scripts/tts-plan';
+import { isForbidden, ttsProblems, ttsText, type TtsManifest } from '../../scripts/tts-plan';
 import { PHRASES, type PhraseKey } from './phrases';
 
 const AUDIO = 'src/assets/audio/uz';
 const manifest = JSON.parse(readFileSync(`${AUDIO}/tts.json`, 'utf8')) as TtsManifest;
-const voice = JSON.parse(readFileSync('tools/tts/voice.json', 'utf8')) as { seed: number };
+const ovoz = JSON.parse(readFileSync('tools/tts/ovoz.json', 'utf8')) as Record<string, string>;
 
 describe('Sunʼiy ovoz (TTS) manifesti — src/assets/audio/uz/tts.json', () => {
-  it('seed qotirilgan (42) — ovoz har safar bir xil', () => {
-    expect(manifest.seed).toBe(TTS_SEED);
-    expect(voice.seed).toBe(TTS_SEED);
+  it('ovoz bitta va litsenziyasi tijoriy ishlatishga ham ruxsat beradi', () => {
+    expect(manifest.profile).toBe(`${ovoz.voice} / ${ovoz.role} / ${ovoz.manner}`);
+    expect(manifest.license).toBe('CC BY 4.0');
   });
 
   it('har yozuv: ibora mavjud, fayl bor, matn eskirmagan, diniy emas', () => {

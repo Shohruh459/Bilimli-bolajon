@@ -1,1850 +1,1848 @@
 {
-  "engine": "VoiceStudio (debpalash/voicestudio) — lokal vosita, ilovaga kirmaydi",
-  "model": "k2-fsa/OmniVoice",
-  "license": "CC-BY-NC (model og'irliklari) — faqat notijoriy",
-  "profile": "ASOSIY-ayol-past (sun'iy namuna, haqiqiy shaxs emas)",
-  "seed": 42,
-  "speed": 1,
+  "engine": "Gapiring v2 by Gapi (Kyutai Pocket TTS asosida)",
+  "model": "islomov/gapi-uz-gapiring-v2",
+  "license": "CC BY 4.0",
+  "profile": "f1 / assistant / warm",
   "files": {
     "amal.dasturxon": {
       "text": "Endi uyda: dasturxon yozişga yordam ber!",
       "say": "Endi uyda: dasturxon yozishga yordam ber!",
-      "date": "2026-12-26"
+      "date": "2026-12-30"
     },
     "amal.dumaloq": {
       "text": "Endi uyda: uçta dumaloq narsa top!",
       "say": "Endi uyda: uchta dumaloq narsa top!",
-      "date": "2026-12-26"
+      "date": "2026-12-30"
     },
     "amal.gul": {
       "text": "Endi uyda: oyijon bilan gulga suv quy!",
       "say": "Endi uyda: oyijon bilan gulga suv quy!",
-      "date": "2026-12-26"
+      "date": "2026-12-30"
     },
     "amal.oyinchoq": {
       "text": "Endi uyda: öyinçoqlaringni joyiga yiğ!",
       "say": "Endi uyda: o'yinchoqlaringni joyiga yig'!",
-      "date": "2026-12-26"
+      "date": "2026-12-30"
     },
     "amal.qol": {
       "text": "Endi uyda: ovqatdan oldin qölingni yuv!",
       "say": "Endi uyda: ovqatdan oldin qo'lingni yuv!",
-      "date": "2026-12-26"
+      "date": "2026-12-30"
     },
     "amal.rahmat": {
       "text": "Endi uyda: oyijon va dadajonga rahmat ayt!",
       "say": "Endi uyda: oyijon va dadajonga rahmat ayt!",
-      "date": "2026-12-26"
+      "date": "2026-12-30"
     },
     "chiziq.arra": {
       "text": "Arra tişlarini çiz!",
       "say": "Arra tishlarini chiz!",
-      "date": "2026-12-26"
+      "date": "2026-12-30"
     },
     "chiziq.boshla": {
       "text": "Yaşil nuqtadan boşla!",
       "say": "Yashil nuqtadan boshla!",
-      "date": "2026-12-26"
+      "date": "2026-12-30"
     },
     "chiziq.daraja-ochildi": {
       "text": "Yangi daraja oçildi! Endi çiziqlar qiyinroq!",
       "say": "Yangi daraja ochildi! Endi chiziqlar qiyinroq!",
-      "date": "2026-12-26"
+      "date": "2026-12-30"
     },
     "chiziq.doira": {
       "text": "Doira çiz — tepadan boşla!",
       "say": "Doira chiz, tepadan boshla!",
-      "date": "2026-12-26"
+      "date": "2026-12-30"
     },
     "chiziq.ilgak": {
       "text": "Ilgak çiz — pastga, keyin qayril!",
       "say": "Ilgak chiz, pastga, keyin qayril!",
-      "date": "2026-12-26"
+      "date": "2026-12-30"
     },
     "chiziq.ilmoq": {
       "text": "Ilmoqlar çiz!",
       "say": "Ilmoqlar chiz!",
-      "date": "2026-12-26"
+      "date": "2026-12-30"
     },
     "chiziq.intro": {
       "text": "Barmoğing bilan nuqtalar ustidan yur!",
       "say": "Barmog'ing bilan nuqtalar ustidan yur!",
-      "date": "2026-12-26"
+      "date": "2026-12-30"
     },
     "chiziq.koprik": {
       "text": "Köprik çiz!",
       "say": "Ko'prik chiz!",
-      "date": "2026-12-26"
+      "date": "2026-12-30"
     },
     "chiziq.kosa": {
       "text": "Kosa çiz!",
       "say": "Kosa chiz!",
-      "date": "2026-12-26"
+      "date": "2026-12-30"
     },
     "chiziq.oval": {
       "text": "Oval çiz — xuddi tuxumdek!",
       "say": "Oval chiz, xuddi tuxumdek!",
-      "date": "2026-12-26"
+      "date": "2026-12-30"
     },
     "chiziq.qiya": {
       "text": "Qiya çiziq çiz!",
       "say": "Qiya chiziq chiz!",
-      "date": "2026-12-26"
+      "date": "2026-12-30"
     },
     "chiziq.spiral": {
       "text": "Şilliqqurtning uyini çiz!",
       "say": "Shilliqqurtning uyini chiz!",
-      "date": "2026-12-26"
+      "date": "2026-12-30"
     },
     "chiziq.tepalik": {
       "text": "Tepalik çiz — yuqoriga, keyin pastga!",
       "say": "Tepalik chiz, yuqoriga, keyin pastga!",
-      "date": "2026-12-26"
+      "date": "2026-12-30"
     },
     "chiziq.tik": {
       "text": "Tik çiziq çiz — yuqoridan pastga!",
       "say": "Tik chiziq chiz, yuqoridan pastga!",
-      "date": "2026-12-26"
+      "date": "2026-12-30"
     },
     "chiziq.tolqin": {
       "text": "Dengiz tölqinini çiz!",
       "say": "Dengiz to'lqinini chiz!",
-      "date": "2026-12-26"
+      "date": "2026-12-30"
     },
     "chiziq.yotiq": {
       "text": "Yotiq çiziq çiz — çapdan öngga!",
       "say": "Yotiq chiziq chiz, chapdan o'ngga!",
-      "date": "2026-12-26"
+      "date": "2026-12-30"
     },
     "daraja.tanla": {
       "text": "Qaysi darajani öynaymiz?",
       "say": "Qaysi darajani o'ynaymiz?",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "daraja.tayyorlanmoqda": {
       "text": "Bu daraja hali tayyorlanmoqda. Tez orada!",
       "say": "Bu daraja hali tayyorlanmoqda. Tez orada!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "daraja.yopiq": {
       "text": "Bu daraja hali yopiq. Yana yulduzça yiğ, keyin oçiladi!",
       "say": "Bu daraja hali yopiq. Yana yulduzcha yig', keyin ochiladi!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "encourage.diqqat": {
       "text": "Diqqat bilan qara!",
       "say": "Diqqat bilan qara!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "encourage.hechqisi": {
       "text": "Heçqisi yöq, yana bir bor!",
       "say": "Hechqisi yo'q, yana bir bor!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "encourage.uddalaysan": {
       "text": "Sen albatta uddalaysan!",
       "say": "Sen albatta uddalaysan!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "encourage.yana": {
       "text": "Yana urinib kör!",
       "say": "Yana urinib ko'r!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "finish.hammasi": {
       "text": "Hammasini topding! Sen haqiqiy aqlli bolajonsan!",
       "say": "Hammasini topding! Sen haqiqiy aqlli bolajonsan!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "finish.yulduz": {
       "text": "Mana senga yulduzça!",
       "say": "Mana senga yulduzcha!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "harflar.daraja-ochildi": {
       "text": "Yangi daraja oçildi! Yangi harflar seni kutmoqda!",
       "say": "Yangi daraja ochildi! Yangi harflar seni kutmoqda!",
-      "date": "2026-10-28"
+      "date": "2026-12-30"
     },
     "harflar.intro": {
       "text": "Kel, harflarni topamiz!",
       "say": "Kel, harflarni topamiz!",
-      "date": "2026-10-28"
+      "date": "2026-12-30"
     },
     "harflar.soz.a": {
       "text": "A — anor!",
       "say": "A, anor!",
-      "date": "2026-10-28"
+      "date": "2026-12-30"
     },
     "harflar.soz.b": {
       "text": "Be — baliq!",
       "say": "Be, baliq!",
-      "date": "2026-10-28"
+      "date": "2026-12-30"
     },
     "harflar.soz.ch": {
       "text": "Çe — çumoli!",
       "say": "Che, chumoli!",
-      "date": "2026-10-28"
+      "date": "2026-12-30"
     },
     "harflar.soz.d": {
       "text": "De — daraxt!",
       "say": "De, daraxt!",
-      "date": "2026-10-28"
+      "date": "2026-12-30"
     },
     "harflar.soz.e": {
       "text": "E — eşik!",
       "say": "E, eshik!",
-      "date": "2026-10-28"
+      "date": "2026-12-30"
     },
     "harflar.soz.f": {
       "text": "Fe — fil!",
       "say": "Fe, fil!",
-      "date": "2026-10-28"
+      "date": "2026-12-30"
     },
     "harflar.soz.g": {
       "text": "Ge — gul!",
       "say": "Ge, gul!",
-      "date": "2026-10-28"
+      "date": "2026-12-30"
     },
     "harflar.soz.gg": {
       "text": "Ğe — ğildirak!",
       "say": "G'e, g'ildirak!",
-      "date": "2026-10-28"
+      "date": "2026-12-30"
     },
     "harflar.soz.h": {
       "text": "He — hovli!",
       "say": "He, hovli!",
-      "date": "2026-10-28"
+      "date": "2026-12-30"
     },
     "harflar.soz.i": {
       "text": "I — it!",
       "say": "I, it!",
-      "date": "2026-10-28"
+      "date": "2026-12-30"
     },
     "harflar.soz.j": {
       "text": "Je — jöja!",
       "say": "Je, jo'ja!",
-      "date": "2026-10-28"
+      "date": "2026-12-30"
     },
     "harflar.soz.k": {
       "text": "Ke — kitob!",
       "say": "Ke, kitob!",
-      "date": "2026-10-28"
+      "date": "2026-12-30"
     },
     "harflar.soz.l": {
       "text": "Le — lola!",
       "say": "Le, lola!",
-      "date": "2026-10-28"
+      "date": "2026-12-30"
     },
     "harflar.soz.m": {
       "text": "Me — muşuk!",
       "say": "Me, mushuk!",
-      "date": "2026-10-28"
+      "date": "2026-12-30"
     },
     "harflar.soz.n": {
       "text": "Ne — non!",
       "say": "Ne, non!",
-      "date": "2026-10-28"
+      "date": "2026-12-30"
     },
     "harflar.soz.o": {
       "text": "O — olma!",
       "say": "O, olma!",
-      "date": "2026-10-28"
+      "date": "2026-12-30"
     },
     "harflar.soz.oo": {
       "text": "Ö — ördak!",
       "say": "O', o'rdak!",
-      "date": "2026-10-28"
+      "date": "2026-12-30"
     },
     "harflar.soz.p": {
       "text": "Pe — paxta!",
       "say": "Pe, paxta!",
-      "date": "2026-10-28"
+      "date": "2026-12-30"
     },
     "harflar.soz.q": {
       "text": "Qe — quyoş!",
       "say": "Qe, quyosh!",
-      "date": "2026-10-28"
+      "date": "2026-12-30"
     },
     "harflar.soz.r": {
       "text": "Re — rasm!",
       "say": "Re, rasm!",
-      "date": "2026-10-28"
+      "date": "2026-12-30"
     },
     "harflar.soz.s": {
       "text": "Se — sigir!",
       "say": "Se, sigir!",
-      "date": "2026-10-28"
+      "date": "2026-12-30"
     },
     "harflar.soz.sh": {
       "text": "Şe — şar!",
       "say": "She, shar!",
-      "date": "2026-10-28"
+      "date": "2026-12-30"
     },
     "harflar.soz.t": {
       "text": "Te — tovuq!",
       "say": "Te, tovuq!",
-      "date": "2026-10-28"
+      "date": "2026-12-30"
     },
     "harflar.soz.u": {
       "text": "U — uy!",
       "say": "U, uy!",
-      "date": "2026-10-28"
+      "date": "2026-12-30"
     },
     "harflar.soz.v": {
       "text": "Ve — varrak!",
       "say": "Ve, varrak!",
-      "date": "2026-10-28"
+      "date": "2026-12-30"
     },
     "harflar.soz.x": {
       "text": "Xe — xöroz!",
       "say": "Xe, xo'roz!",
-      "date": "2026-10-28"
+      "date": "2026-12-30"
     },
     "harflar.soz.y": {
       "text": "Ye — yulduz!",
       "say": "Ye, yulduz!",
-      "date": "2026-10-28"
+      "date": "2026-12-30"
     },
     "harflar.soz.z": {
       "text": "Ze — zinapoya!",
       "say": "Ze, zinapoya!",
-      "date": "2026-10-28"
+      "date": "2026-12-30"
     },
     "harflar.top.a": {
       "text": "A harfini top!",
       "say": "A harfini top!",
-      "date": "2026-10-28"
+      "date": "2026-12-30"
     },
     "harflar.top.b": {
       "text": "Be harfini top!",
       "say": "Be harfini top!",
-      "date": "2026-10-28"
+      "date": "2026-12-30"
     },
     "harflar.top.ch": {
       "text": "Çe harfini top!",
       "say": "Che harfini top!",
-      "date": "2026-10-28"
+      "date": "2026-12-30"
     },
     "harflar.top.d": {
       "text": "De harfini top!",
       "say": "De harfini top!",
-      "date": "2026-10-28"
+      "date": "2026-12-30"
     },
     "harflar.top.e": {
       "text": "E harfini top!",
       "say": "E harfini top!",
-      "date": "2026-10-28"
+      "date": "2026-12-30"
     },
     "harflar.top.f": {
       "text": "Fe harfini top!",
       "say": "Fe harfini top!",
-      "date": "2026-10-28"
+      "date": "2026-12-30"
     },
     "harflar.top.g": {
       "text": "Ge harfini top!",
       "say": "Ge harfini top!",
-      "date": "2026-10-28"
+      "date": "2026-12-30"
     },
     "harflar.top.gg": {
       "text": "Ğe harfini top!",
       "say": "G'e harfini top!",
-      "date": "2026-10-28"
+      "date": "2026-12-30"
     },
     "harflar.top.h": {
       "text": "He harfini top!",
       "say": "He harfini top!",
-      "date": "2026-10-28"
+      "date": "2026-12-30"
     },
     "harflar.top.i": {
       "text": "I harfini top!",
       "say": "I harfini top!",
-      "date": "2026-10-28"
+      "date": "2026-12-30"
     },
     "harflar.top.j": {
       "text": "Je harfini top!",
       "say": "Je harfini top!",
-      "date": "2026-10-28"
+      "date": "2026-12-30"
     },
     "harflar.top.k": {
       "text": "Ke harfini top!",
       "say": "Ke harfini top!",
-      "date": "2026-10-28"
+      "date": "2026-12-30"
     },
     "harflar.top.l": {
       "text": "Le harfini top!",
       "say": "Le harfini top!",
-      "date": "2026-10-28"
+      "date": "2026-12-30"
     },
     "harflar.top.m": {
       "text": "Me harfini top!",
       "say": "Me harfini top!",
-      "date": "2026-10-28"
+      "date": "2026-12-30"
     },
     "harflar.top.n": {
       "text": "Ne harfini top!",
       "say": "Ne harfini top!",
-      "date": "2026-10-28"
+      "date": "2026-12-30"
     },
     "harflar.top.o": {
       "text": "O harfini top!",
       "say": "O harfini top!",
-      "date": "2026-10-28"
+      "date": "2026-12-30"
     },
     "harflar.top.oo": {
       "text": "Ö harfini top!",
       "say": "O' harfini top!",
-      "date": "2026-10-28"
+      "date": "2026-12-30"
     },
     "harflar.top.p": {
       "text": "Pe harfini top!",
       "say": "Pe harfini top!",
-      "date": "2026-10-28"
+      "date": "2026-12-30"
     },
     "harflar.top.q": {
       "text": "Qe harfini top!",
       "say": "Qe harfini top!",
-      "date": "2026-10-28"
+      "date": "2026-12-30"
     },
     "harflar.top.r": {
       "text": "Re harfini top!",
       "say": "Re harfini top!",
-      "date": "2026-10-28"
+      "date": "2026-12-30"
     },
     "harflar.top.s": {
       "text": "Se harfini top!",
       "say": "Se harfini top!",
-      "date": "2026-10-28"
+      "date": "2026-12-30"
     },
     "harflar.top.sh": {
       "text": "Şe harfini top!",
       "say": "She harfini top!",
-      "date": "2026-10-28"
+      "date": "2026-12-30"
     },
     "harflar.top.t": {
       "text": "Te harfini top!",
       "say": "Te harfini top!",
-      "date": "2026-10-28"
+      "date": "2026-12-30"
     },
     "harflar.top.u": {
       "text": "U harfini top!",
       "say": "U harfini top!",
-      "date": "2026-10-28"
+      "date": "2026-12-30"
     },
     "harflar.top.v": {
       "text": "Ve harfini top!",
       "say": "Ve harfini top!",
-      "date": "2026-10-28"
+      "date": "2026-12-30"
     },
     "harflar.top.x": {
       "text": "Xe harfini top!",
       "say": "Xe harfini top!",
-      "date": "2026-10-28"
+      "date": "2026-12-30"
     },
     "harflar.top.y": {
       "text": "Ye harfini top!",
       "say": "Ye harfini top!",
-      "date": "2026-10-28"
+      "date": "2026-12-30"
     },
     "harflar.top.z": {
       "text": "Ze harfini top!",
       "say": "Ze harfini top!",
-      "date": "2026-10-28"
+      "date": "2026-12-30"
     },
     "hayvon.asalari.nom": {
       "text": "Bu — asalari!",
       "say": "Bu, asalari!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "hayvon.asalari.tafakkur": {
       "text": "Asalari bizga asal beradi.",
       "say": "Asalari bizga asal beradi.",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "hayvon.asalari.top": {
       "text": "Asalarini top!",
       "say": "Asalarini top!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "hayvon.echki.nom": {
       "text": "Bu — eçki!",
       "say": "Bu, echki!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "hayvon.echki.tafakkur": {
       "text": "Eçki bizga sut beradi.",
       "say": "Echki bizga sut beradi.",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "hayvon.echki.top": {
       "text": "Eçkini top!",
       "say": "Echkini top!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "hayvon.eshak.nom": {
       "text": "Bu — eşak!",
       "say": "Bu, eshak!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "hayvon.eshak.tafakkur": {
       "text": "Eşak oğir yuk taşiydi.",
       "say": "Eshak og'ir yuk tashiydi.",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "hayvon.eshak.top": {
       "text": "Eşakni top!",
       "say": "Eshakni top!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "hayvon.it.nom": {
       "text": "Bu — it!",
       "say": "Bu, it!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "hayvon.it.tafakkur": {
       "text": "It uyimizni qöriqlaydi.",
       "say": "It uyimizni qo'riqlaydi.",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "hayvon.it.top": {
       "text": "Itni top!",
       "say": "Itni top!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "hayvon.mushuk.nom": {
       "text": "Bu — muşuk!",
       "say": "Bu, mushuk!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "hayvon.mushuk.tafakkur": {
       "text": "Muşuk uyimizni siçqonlardan asraydi.",
       "say": "Mushuk uyimizni sichqonlardan asraydi.",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "hayvon.mushuk.top": {
       "text": "Muşukni top!",
       "say": "Mushukni top!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "hayvon.ordak.nom": {
       "text": "Bu — ördak!",
       "say": "Bu, o'rdak!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "hayvon.ordak.tafakkur": {
       "text": "Ördak suvda çiroyli suzadi.",
       "say": "O'rdak suvda chiroyli suzadi.",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "hayvon.ordak.top": {
       "text": "Ördakni top!",
       "say": "O'rdakni top!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "hayvon.ot.nom": {
       "text": "Bu — ot!",
       "say": "Bu, ot!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "hayvon.ot.tafakkur": {
       "text": "Ot tez yuguradi va odamlarga yordam beradi.",
       "say": "Ot tez yuguradi va odamlarga yordam beradi.",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "hayvon.ot.top": {
       "text": "Otni top!",
       "say": "Otni top!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "hayvon.qoy.nom": {
       "text": "Bu — qöy!",
       "say": "Bu, qo'y!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "hayvon.qoy.tafakkur": {
       "text": "Qöy bizga jun beradi.",
       "say": "Qo'y bizga jun beradi.",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "hayvon.qoy.top": {
       "text": "Qöyni top!",
       "say": "Qo'yni top!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "hayvon.qurbaqa.nom": {
       "text": "Bu — qurbaqa!",
       "say": "Bu, qurbaqa!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "hayvon.qurbaqa.tafakkur": {
       "text": "Qurbaqa paşşalarni tutadi.",
       "say": "Qurbaqa pashshalarni tutadi.",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "hayvon.qurbaqa.top": {
       "text": "Qurbaqani top!",
       "say": "Qurbaqani top!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "hayvon.sigir.nom": {
       "text": "Bu — sigir!",
       "say": "Bu, sigir!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "hayvon.sigir.tafakkur": {
       "text": "Sigir bizga sut beradi.",
       "say": "Sigir bizga sut beradi.",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "hayvon.sigir.top": {
       "text": "Sigirni top!",
       "say": "Sigirni top!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "hayvon.tovuq.nom": {
       "text": "Bu — tovuq!",
       "say": "Bu, tovuq!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "hayvon.tovuq.tafakkur": {
       "text": "Tovuq bizga tuxum beradi.",
       "say": "Tovuq bizga tuxum beradi.",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "hayvon.tovuq.top": {
       "text": "Tovuqni top!",
       "say": "Tovuqni top!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "hayvon.xoroz.nom": {
       "text": "Bu — xöroz!",
       "say": "Bu, xo'roz!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "hayvon.xoroz.tafakkur": {
       "text": "Xöroz ertalab hammani uyğotadi.",
       "say": "Xo'roz ertalab hammani uyg'otadi.",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "hayvon.xoroz.top": {
       "text": "Xörozni top!",
       "say": "Xo'rozni top!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "hayvonlar.daraja-ochildi": {
       "text": "Yangi daraja oçildi! Yangi hayvonlar seni kutmoqda!",
       "say": "Yangi daraja ochildi! Yangi hayvonlar seni kutmoqda!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "hayvonlar.intro": {
       "text": "Kel, hayvonlarni topamiz!",
       "say": "Kel, hayvonlarni topamiz!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "hayvonlar.tanishuv": {
       "text": "Hayvonlar bilan tanişamiz! Birini bos.",
       "say": "Hayvonlar bilan tanishamiz! Birini bos.",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "hint.mana": {
       "text": "Qara, u mana şu yerda!",
       "say": "Qara, u mana shu yerda!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "husnixat.daraja-ochildi": {
       "text": "Yangi daraja oçildi! Endi yangi harflar!",
       "say": "Yangi daraja ochildi! Endi yangi harflar!",
-      "date": "2026-12-26"
+      "date": "2026-12-30"
     },
     "husnixat.intro": {
       "text": "Kel, harflarni çiroyli qilib yozamiz!",
       "say": "Kel, harflarni chiroyli qilib yozamiz!",
-      "date": "2026-12-26"
+      "date": "2026-12-30"
     },
     "husnixat.keyingi": {
       "text": "Endi keyingi çiziqni yoz!",
       "say": "Endi keyingi chiziqni yoz!",
-      "date": "2026-12-26"
+      "date": "2026-12-30"
     },
     "husnixat.yoz.a": {
       "text": "A harfini yoz!",
       "say": "Endi, a harfini yoz!",
-      "date": "2026-12-26"
+      "date": "2026-12-30"
     },
     "husnixat.yoz.b": {
       "text": "Be harfini yoz!",
       "say": "Endi be harfini yoz!",
-      "date": "2026-12-26"
+      "date": "2026-12-30"
     },
     "husnixat.yoz.d": {
       "text": "De harfini yoz!",
       "say": "Endi de harfini yoz!",
-      "date": "2026-12-26"
+      "date": "2026-12-30"
     },
     "husnixat.yoz.e": {
       "text": "E harfini yoz!",
       "say": "Endi e harfini yoz!",
-      "date": "2026-12-26"
+      "date": "2026-12-30"
     },
     "husnixat.yoz.f": {
       "text": "Fe harfini yoz!",
       "say": "Endi fe harfini yoz!",
-      "date": "2026-12-26"
+      "date": "2026-12-30"
     },
     "husnixat.yoz.g": {
       "text": "Ge harfini yoz!",
       "say": "Endi ge harfini yoz!",
-      "date": "2026-12-26"
+      "date": "2026-12-30"
     },
     "husnixat.yoz.gg": {
       "text": "Ğe harfini yoz!",
       "say": "Endi g'e harfini yoz!",
-      "date": "2026-12-26"
+      "date": "2026-12-30"
     },
     "husnixat.yoz.h": {
       "text": "He harfini yoz!",
       "say": "Endi he harfini yoz!",
-      "date": "2026-12-26"
+      "date": "2026-12-30"
     },
     "husnixat.yoz.i": {
       "text": "I harfini yoz!",
       "say": "Endi i harfini yoz!",
-      "date": "2026-12-26"
+      "date": "2026-12-30"
     },
     "husnixat.yoz.j": {
       "text": "Je harfini yoz!",
       "say": "Endi je harfini yoz!",
-      "date": "2026-12-26"
+      "date": "2026-12-30"
     },
     "husnixat.yoz.k": {
       "text": "Ke harfini yoz!",
       "say": "Ke harfini yoz!",
-      "date": "2026-12-26"
+      "date": "2026-12-30"
     },
     "husnixat.yoz.l": {
       "text": "Le harfini yoz!",
       "say": "Endi le harfini yoz!",
-      "date": "2026-12-26"
+      "date": "2026-12-30"
     },
     "husnixat.yoz.m": {
       "text": "Me harfini yoz!",
       "say": "Endi me harfini yoz!",
-      "date": "2026-12-26"
+      "date": "2026-12-30"
     },
     "husnixat.yoz.n": {
       "text": "Ne harfini yoz!",
       "say": "Endi ne harfini yoz!",
-      "date": "2026-12-26"
+      "date": "2026-12-30"
     },
     "husnixat.yoz.o": {
       "text": "O harfini yoz!",
       "say": "Endi o harfini yoz!",
-      "date": "2026-12-26"
+      "date": "2026-12-30"
     },
     "husnixat.yoz.oo": {
       "text": "Ö harfini yoz!",
       "say": "Endi o' harfini yoz!",
-      "date": "2026-12-26"
+      "date": "2026-12-30"
     },
     "husnixat.yoz.p": {
       "text": "Pe harfini yoz!",
       "say": "Endi pe harfini yoz!",
-      "date": "2026-12-26"
+      "date": "2026-12-30"
     },
     "husnixat.yoz.q": {
       "text": "Qe harfini yoz!",
       "say": "Endi qe harfini yoz!",
-      "date": "2026-12-26"
+      "date": "2026-12-30"
     },
     "husnixat.yoz.r": {
       "text": "Re harfini yoz!",
       "say": "Re harfini yoz!",
-      "date": "2026-12-26"
+      "date": "2026-12-30"
     },
     "husnixat.yoz.s": {
       "text": "Se harfini yoz!",
       "say": "Endi se harfini yoz!",
-      "date": "2026-12-26"
+      "date": "2026-12-30"
     },
     "husnixat.yoz.t": {
       "text": "Te harfini yoz!",
       "say": "Endi te harfini yoz!",
-      "date": "2026-12-26"
+      "date": "2026-12-30"
     },
     "husnixat.yoz.u": {
       "text": "U harfini yoz!",
       "say": "Endi u harfini yoz!",
-      "date": "2026-12-26"
+      "date": "2026-12-30"
     },
     "husnixat.yoz.v": {
       "text": "Ve harfini yoz!",
       "say": "Ve harfini yoz!",
-      "date": "2026-12-26"
+      "date": "2026-12-30"
     },
     "husnixat.yoz.x": {
       "text": "Xe harfini yoz!",
       "say": "Endi xe harfini yoz!",
-      "date": "2026-12-26"
+      "date": "2026-12-30"
     },
     "husnixat.yoz.y": {
       "text": "Ye harfini yoz!",
       "say": "Endi ye harfini yoz!",
-      "date": "2026-12-26"
+      "date": "2026-12-30"
     },
     "husnixat.yoz.z": {
       "text": "Ze harfini yoz!",
       "say": "Endi ze harfini yoz!",
-      "date": "2026-12-26"
+      "date": "2026-12-30"
     },
     "juft.daraja-ochildi": {
       "text": "Yangi daraja oçildi! Endi kartalar köproq!",
       "say": "Yangi daraja ochildi! Endi kartalar ko'proq!",
-      "date": "2026-10-28"
+      "date": "2026-12-30"
     },
     "juft.intro": {
       "text": "Bir xil ikkita rasmni top!",
       "say": "Bir xil ikkita rasmni top!",
-      "date": "2026-10-28"
+      "date": "2026-12-30"
     },
     "juft.topding": {
       "text": "Juftini topding!",
       "say": "Juftini topding!",
-      "date": "2026-10-28"
+      "date": "2026-12-30"
     },
     "kattakichik.daraja-ochildi": {
       "text": "Yangi daraja oçildi! Endi diqqat bilan qara.",
       "say": "Yangi daraja ochildi! Endi diqqat bilan qara.",
-      "date": "2026-10-25"
+      "date": "2026-12-30"
     },
     "kattakichik.intro": {
       "text": "Kel, kattasini va kiçigini topamiz!",
       "say": "Kel, kattasini va kichigini topamiz!",
-      "date": "2026-10-25"
+      "date": "2026-12-30"
     },
     "kattakichik.togri.katta": {
       "text": "Ha, bu eng kattasi!",
       "say": "Ha, bu eng kattasi!",
-      "date": "2026-10-25"
+      "date": "2026-12-30"
     },
     "kattakichik.togri.kichik": {
       "text": "Ha, bu eng kiçigi!",
       "say": "Ha, bu eng kichigi!",
-      "date": "2026-10-25"
+      "date": "2026-12-30"
     },
     "kattakichik.top.katta": {
       "text": "Eng kattasini top!",
       "say": "Eng kattasini top!",
-      "date": "2026-10-25"
+      "date": "2026-12-30"
     },
     "kattakichik.top.kichik": {
       "text": "Eng kiçigini top!",
       "say": "Eng kichigini top!",
-      "date": "2026-10-25"
+      "date": "2026-12-30"
     },
     "menu.tanla": {
       "text": "Qaysi öyinni öynaymiz?",
       "say": "Qaysi o'yinni o'ynaymiz?",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "nihol.daraxt": {
       "text": "Kiçkina niholdan katta daraxt ösdi!",
       "say": "Kichkina niholdan katta daraxt o'sdi!",
-      "date": "2026-12-26"
+      "date": "2026-12-30"
     },
     "nihol.osyapti": {
       "text": "Qara, niholing ösyapti!",
       "say": "Qara, niholing o'syapti!",
-      "date": "2026-12-26"
+      "date": "2026-12-30"
     },
     "nihol.suv-kerak": {
       "text": "Niholga suv kerak. Kel, öynab suv yiğamiz!",
       "say": "Niholga suv kerak. Kel, o'ynab suv yig'amiz!",
-      "date": "2026-12-26"
+      "date": "2026-12-30"
     },
     "nihol.suv-quy": {
       "text": "Niholingga suv quy!",
       "say": "Niholingga suv quy!",
-      "date": "2026-12-26"
+      "date": "2026-12-30"
     },
     "oqish.daraja-ochildi": {
       "text": "Yangi daraja oçildi! Endi sözlarni özing yasaysan!",
       "say": "Yangi daraja ochildi! Endi so'zlarni o'zing yasaysan!",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "oqish.intro": {
       "text": "Kel, böğinlab öqiymiz!",
       "say": "Kel, bo'g'inlab o'qiymiz!",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "oqish.soz.apelsin": {
       "text": "A-pel-sin. Apelsin!",
       "say": "A.\nPel.\nSin.\nApelsin!",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "oqish.soz.ayiqcha": {
       "text": "A-yiq-ça. Ayiqça!",
       "say": "A.\nYiq.\nCha.\nAyiqcha!",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "oqish.soz.baliq": {
       "text": "Ba-liq. Baliq!",
       "say": "Ba.\nLiq.\nBaliq!",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "oqish.soz.banan": {
       "text": "Ba-nan. Banan!",
       "say": "Ba.\nNan.\nBanan!",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "oqish.soz.baqlajon": {
       "text": "Baq-la-jon. Baqlajon!",
       "say": "Baq.\nLa.\nJon.\nBaqlajon!",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "oqish.soz.bulut": {
       "text": "Bu-lut. Bulut!",
       "say": "Bu.\nLut.\nBulut!",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "oqish.soz.deraza": {
       "text": "De-ra-za. Deraza!",
       "say": "De.\nRa.\nZa.\nDeraza!",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "oqish.soz.eshik": {
       "text": "E-şik. Eşik!",
       "say": "E.\nShik.\nEshik!",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "oqish.soz.gildirak": {
       "text": "Ğil-di-rak. Ğildirak!",
       "say": "G'il.\nDi.\nRak.\nG'ildirak!",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "oqish.soz.kitob": {
       "text": "Ki-tob. Kitob!",
       "say": "Ki.\nTob.\nKitob!",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "oqish.soz.koptok": {
       "text": "Kop-tok. Koptok!",
       "say": "Kop.\nTok.\nKoptok!",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "oqish.soz.muzqaymoq": {
       "text": "Muz-qay-moq. Muzqaymoq!",
       "say": "Muz.\nQay.\nMoq.\nMuzqaymoq!",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "oqish.soz.olma": {
       "text": "Ol-ma. Olma!",
       "say": "Ol.\nMa.\nOlma!",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "oqish.soz.ordak": {
       "text": "Ör-dak. Ördak!",
       "say": "O'r.\nDak.\nO'rdak!",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "oqish.soz.qarga": {
       "text": "Qar-ğa. Qarğa!",
       "say": "Qar.\nG'a.\nQarg'a!",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "oqish.soz.qovun": {
       "text": "Qo-vun. Qovun!",
       "say": "Qo.\nVun.\nQovun!",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "oqish.soz.qulupnay": {
       "text": "Qu-lup-nay. Qulupnay!",
       "say": "Qu.\nLup.\nNay.\nQulupnay!",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "oqish.soz.qurbaqa": {
       "text": "Qur-ba-qa. Qurbaqa!",
       "say": "Qur.\nBa.\nQa.\nQurbaqa!",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "oqish.soz.sabzi": {
       "text": "Sab-zi. Sabzi!",
       "say": "Sab.\nZi.\nSabzi!",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "oqish.soz.sigir": {
       "text": "Si-gir. Sigir!",
       "say": "Si.\nGir.\nSigir!",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "oqish.soz.soyabon": {
       "text": "So-ya-bon. Soyabon!",
       "say": "So.\nYa.\nBon.\nSoyabon!",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "oqish.soz.tarvuz": {
       "text": "Tar-vuz. Tarvuz!",
       "say": "Tar.\nVuz.\nTarvuz!",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "oqish.soz.tovuq": {
       "text": "To-vuq. Tovuq!",
       "say": "To.\nVuq.\nTovuq!",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "oqish.soz.tuxum": {
       "text": "Tu-xum. Tuxum!",
       "say": "Tu.\nXum.\nTuxum!",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "oqish.soz.uzum": {
       "text": "U-zum. Uzum!",
       "say": "U.\nZum.\nUzum!",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "oqish.soz.yulduz": {
       "text": "Yul-duz. Yulduz!",
       "say": "Yul.\nDuz.\nYulduz!",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "oqish.top": {
       "text": "Sözni öqi va rasmini top!",
       "say": "So'zni o'qi va rasmini top!",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "oqish.yasa": {
       "text": "Rasmga qara va böğinlardan söz yasa!",
       "say": "Rasmga qara va bo'g'inlardan so'z yasa!",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "orik.intro": {
       "text": "Kel, örik teramiz!",
       "say": "Kel! Endi o'rik teramiz!",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "orik.pishgan": {
       "text": "Faqat pişganini ter!",
       "say": "Faqat pishganini ter!",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "orik.son.n1": {
       "text": "Bir!",
       "say": "Bir!",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "orik.son.n2": {
       "text": "Ikki!",
       "say": "Ikki!",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "orik.son.n3": {
       "text": "Uç!",
       "say": "Uch!",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "orik.son.n4": {
       "text": "Tört!",
       "say": "To'rt!",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "orik.son.n5": {
       "text": "Beş!",
       "say": "Besh!",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "orik.ter.n1": {
       "text": "Bitta örik ter!",
       "say": "Bitta o'rik ter!",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "orik.ter.n2": {
       "text": "Ikkita örik ter!",
       "say": "Ikkita o'rik ter!",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "orik.ter.n3": {
       "text": "Uçta örik ter!",
       "say": "Uchta o'rik ter!",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "orik.ter.n4": {
       "text": "Törtta örik ter!",
       "say": "To'rtta o'rik ter!",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "orik.ter.n5": {
       "text": "Beşta örik ter!",
       "say": "Beshta o'rik ter!",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "orik.xom": {
       "text": "Bu hali xom. Sabr qilsak, pişadi!",
       "say": "Bu hali xom. Sabr qilsak, pishadi!",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "praise.barakalla": {
       "text": "Barakalla!",
       "say": "Barakalla!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "praise.juda-yaxshi": {
       "text": "Juda yaxşi!",
       "say": "Juda yaxshi!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "praise.ofarin": {
       "text": "Ofarin!",
-      "say": "Ofariin!",
-      "date": "2026-10-25"
+      "say": "Ofarin!",
+      "date": "2026-12-30"
     },
     "praise.qoyil": {
       "text": "Qoyil!",
       "say": "Qoyil!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "praise.topding": {
       "text": "Töğri topding!",
       "say": "To'g'ri topding!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "praise.zor": {
       "text": "Zör!",
       "say": "Zo'r!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "qator.daraja-ochildi": {
       "text": "Yangi daraja oçildi! Endi qatorlar uzunroq!",
       "say": "Yangi daraja ochildi! Endi qatorlar uzunroq!",
-      "date": "2026-10-28"
+      "date": "2026-12-30"
     },
     "qator.intro": {
       "text": "Qatorga qara! Keyingisi qaysi?",
       "say": "Qatorga qara! Keyingisi qaysi?",
-      "date": "2026-10-28"
+      "date": "2026-12-30"
     },
     "qator.keyingisi": {
       "text": "Keyingisi qaysi?",
       "say": "Keyingisi qaysi?",
-      "date": "2026-10-28"
+      "date": "2026-12-30"
     },
     "qator.togri": {
       "text": "Ha, qator davom etdi!",
       "say": "Ha, qator davom etdi!",
-      "date": "2026-10-28"
+      "date": "2026-12-30"
     },
     "qoshish.ayir": {
       "text": "Bir neçtasi ketdi. Neçta qoldi?",
       "say": "Bir nechtasi ketdi. Nechta qoldi?",
-      "date": "2026-12-27"
+      "date": "2026-12-30"
     },
     "qoshish.daraja-ochildi": {
       "text": "Yangi daraja oçildi! Endi yangi misollar!",
       "say": "Yangi daraja ochildi! Endi yangi misollar!",
-      "date": "2026-12-27"
+      "date": "2026-12-30"
     },
     "qoshish.intro": {
       "text": "Kel, qöşamiz va ayiramiz!",
       "say": "Kel, qo'shamiz va ayiramiz!",
-      "date": "2026-12-27"
+      "date": "2026-12-30"
     },
     "qoshish.qosh": {
       "text": "Yana qöşildi. Hammasi neçta böldi?",
       "say": "Yana qo'shildi. Hammasi nechta bo'ldi?",
-      "date": "2026-12-27"
+      "date": "2026-12-30"
     },
     "qoshish.sana": {
       "text": "Kel, sanab köramiz!",
       "say": "Kel, sanab ko'ramiz!",
-      "date": "2026-12-27"
+      "date": "2026-12-30"
     },
     "ranglar.daraja-ochildi": {
       "text": "Yangi daraja oçildi! Yangi ranglar seni kutmoqda!",
       "say": "Yangi daraja ochildi! Yangi ranglar seni kutmoqda!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "ranglar.intro": {
       "text": "Qani, ranglarni topamiz!",
       "say": "Qani, ranglarni topamiz!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "ranglar.top.binafsha": {
       "text": "Binafşa rangni top!",
       "say": "Binafsha rangni top!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "ranglar.top.jigarrang": {
       "text": "Jigarrang rangni top!",
       "say": "Jigarrang rangni top!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "ranglar.top.kok": {
       "text": "Kök rangni top!",
       "say": "Ko'k rangni top!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "ranglar.top.oq": {
       "text": "Oq rangni top!",
       "say": "Oq rangni top!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "ranglar.top.pushti": {
       "text": "Puşti rangni top!",
       "say": "Pushti rangni top!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "ranglar.top.qizil": {
       "text": "Qizil rangni top!",
       "say": "Qizil rangni top!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "ranglar.top.qora": {
       "text": "Qora rangni top!",
       "say": "Qora rangni top!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "ranglar.top.sariq": {
       "text": "Sariq rangni top!",
       "say": "Sariq rangni top!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "ranglar.top.toq-sariq": {
       "text": "Töq sariq rangni top!",
       "say": "To'q sariq rangni top!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "ranglar.top.yashil": {
       "text": "Yaşil rangni top!",
       "say": "Yashil rangni top!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "raqamlar.bu.n1": {
       "text": "Ha, bu — bir!",
       "say": "Ha, bu, bir!",
-      "date": "2026-10-28"
+      "date": "2026-12-30"
     },
     "raqamlar.bu.n10": {
       "text": "Ha, bu — ön!",
       "say": "Ha, bu, o'n!",
-      "date": "2026-10-28"
+      "date": "2026-12-30"
     },
     "raqamlar.bu.n2": {
       "text": "Ha, bu — ikki!",
       "say": "Ha, bu, ikki!",
-      "date": "2026-10-28"
+      "date": "2026-12-30"
     },
     "raqamlar.bu.n3": {
       "text": "Ha, bu — uç!",
       "say": "Ha, bu, uch!",
-      "date": "2026-10-28"
+      "date": "2026-12-30"
     },
     "raqamlar.bu.n4": {
       "text": "Ha, bu — tört!",
       "say": "Ha, bu, to'rt!",
-      "date": "2026-10-28"
+      "date": "2026-12-30"
     },
     "raqamlar.bu.n5": {
       "text": "Ha, bu — beş!",
       "say": "Ha, bu, besh!",
-      "date": "2026-10-28"
+      "date": "2026-12-30"
     },
     "raqamlar.bu.n6": {
       "text": "Ha, bu — olti!",
       "say": "Ha, bu, olti!",
-      "date": "2026-10-28"
+      "date": "2026-12-30"
     },
     "raqamlar.bu.n7": {
       "text": "Ha, bu — yetti!",
       "say": "Ha, bu, yetti!",
-      "date": "2026-10-28"
+      "date": "2026-12-30"
     },
     "raqamlar.bu.n8": {
       "text": "Ha, bu — sakkiz!",
       "say": "Ha, bu, sakkiz!",
-      "date": "2026-10-28"
+      "date": "2026-12-30"
     },
     "raqamlar.bu.n9": {
       "text": "Ha, bu — toqqiz!",
       "say": "Ha, bu, toqqiz!",
-      "date": "2026-10-28"
+      "date": "2026-12-30"
     },
     "raqamlar.daraja-ochildi": {
       "text": "Yangi daraja oçildi! Endi kattaroq sonlar!",
       "say": "Yangi daraja ochildi! Endi kattaroq sonlar!",
-      "date": "2026-10-28"
+      "date": "2026-12-30"
     },
     "raqamlar.intro": {
       "text": "Kel, raqamlarni topamiz!",
       "say": "Kel, raqamlarni topamiz!",
-      "date": "2026-10-28"
+      "date": "2026-12-30"
     },
     "raqamlar.top.n1": {
       "text": "Bir raqamini top!",
       "say": "Bir raqamini top!",
-      "date": "2026-10-28"
+      "date": "2026-12-30"
     },
     "raqamlar.top.n10": {
       "text": "Ön raqamini top!",
       "say": "O'n raqamini top!",
-      "date": "2026-10-28"
+      "date": "2026-12-30"
     },
     "raqamlar.top.n2": {
       "text": "Ikki raqamini top!",
       "say": "Ikki raqamini top!",
-      "date": "2026-10-28"
+      "date": "2026-12-30"
     },
     "raqamlar.top.n3": {
       "text": "Uç raqamini top!",
       "say": "Uch raqamini top!",
-      "date": "2026-10-28"
+      "date": "2026-12-30"
     },
     "raqamlar.top.n4": {
       "text": "Tört raqamini top!",
       "say": "To'rt raqamini top!",
-      "date": "2026-10-28"
+      "date": "2026-12-30"
     },
     "raqamlar.top.n5": {
       "text": "Beş raqamini top!",
       "say": "Besh raqamini top!",
-      "date": "2026-10-28"
+      "date": "2026-12-30"
     },
     "raqamlar.top.n6": {
       "text": "Olti raqamini top!",
       "say": "Olti raqamini top!",
-      "date": "2026-10-28"
+      "date": "2026-12-30"
     },
     "raqamlar.top.n7": {
       "text": "Yetti raqamini top!",
       "say": "Yetti raqamini top!",
-      "date": "2026-10-28"
+      "date": "2026-12-30"
     },
     "raqamlar.top.n8": {
       "text": "Sakkiz raqamini top!",
       "say": "Sakkiz raqamini top!",
-      "date": "2026-10-28"
+      "date": "2026-12-30"
     },
     "raqamlar.top.n9": {
       "text": "Toqqiz raqamini top!",
       "say": "Toqqiz raqamini top!",
-      "date": "2026-10-28"
+      "date": "2026-12-30"
     },
     "sanash.daraja-ochildi": {
       "text": "Yangi daraja oçildi! Endi köproq sanaymiz!",
       "say": "Yangi daraja ochildi! Endi ko'proq sanaymiz!",
-      "date": "2026-10-25"
+      "date": "2026-12-30"
     },
     "sanash.intro": {
       "text": "Kel, birga sanaymiz!",
       "say": "Kel, birga sanaymiz!",
-      "date": "2026-10-25"
+      "date": "2026-12-30"
     },
     "sanash.qayerda.besh": {
       "text": "Qayerda beşta?",
       "say": "Qayerda beshta?",
-      "date": "2026-10-25"
+      "date": "2026-12-30"
     },
     "sanash.qayerda.bir": {
       "text": "Qayerda bitta?",
       "say": "Qayerda bitta?",
-      "date": "2026-10-25"
+      "date": "2026-12-30"
     },
     "sanash.qayerda.ikki": {
       "text": "Qayerda ikkita?",
       "say": "Qayerda ikkita?",
-      "date": "2026-10-25"
+      "date": "2026-12-30"
     },
     "sanash.qayerda.tort": {
       "text": "Qayerda törtta?",
       "say": "Qayerda to'rtta?",
-      "date": "2026-10-25"
+      "date": "2026-12-30"
     },
     "sanash.qayerda.uch": {
       "text": "Qayerda uçta?",
       "say": "Qayerda uchta?",
-      "date": "2026-10-25"
+      "date": "2026-12-30"
     },
     "sanash.son.besh": {
       "text": "Bir, ikki, uç, tört, beş. Beşta!",
       "say": "Bir.\nIkki.\nUch.\nTo'rt.\nBesh.\nBeshta!",
-      "date": "2026-10-25"
+      "date": "2026-12-30"
     },
     "sanash.son.bir": {
       "text": "Bir. Bitta!",
       "say": "Bir. Bitta!",
-      "date": "2026-10-25"
+      "date": "2026-12-30"
     },
     "sanash.son.ikki": {
       "text": "Bir, ikki. Ikkita!",
       "say": "Bir.\nIkki.\nIkkita!",
-      "date": "2026-10-25"
+      "date": "2026-12-30"
     },
     "sanash.son.tort": {
       "text": "Bir, ikki, uç, tört. Törtta!",
       "say": "Bir.\nIkki.\nUch.\nTo'rt.\nTo'rtta!",
-      "date": "2026-10-25"
+      "date": "2026-12-30"
     },
     "sanash.son.uch": {
       "text": "Bir, ikki, uç. Uçta!",
       "say": "Bir.\nIkki.\nUch.\nUchta!",
-      "date": "2026-10-25"
+      "date": "2026-12-30"
     },
     "shakllar.daraja-ochildi": {
       "text": "Yangi daraja oçildi! Yangi şakllar seni kutmoqda!",
       "say": "Yangi daraja ochildi! Yangi shakllar seni kutmoqda!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "shakllar.intro": {
       "text": "Qani, şakllarni topamiz!",
       "say": "Qani, shakllarni topamiz!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "shakllar.top.doira": {
       "text": "Doirani top!",
       "say": "Doirani top!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "shakllar.top.kvadrat": {
       "text": "Kvadratni top!",
       "say": "Kvadratni top!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "shakllar.top.olti-burchak": {
       "text": "Olti burçakni top!",
       "say": "Olti burchakni top!",
-      "date": "2026-10-25"
+      "date": "2026-12-30"
     },
     "shakllar.top.oval": {
       "text": "Ovalni top!",
       "say": "Ovalni top!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "shakllar.top.romb": {
       "text": "Rombni top!",
       "say": "Rombni top!",
-      "date": "2026-10-25"
+      "date": "2026-12-30"
     },
     "shakllar.top.togri-tortburchak": {
       "text": "Töğri törtburçakni top!",
       "say": "To'g'ri to'rtburchakni top!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "shakllar.top.uchburchak": {
       "text": "Uçburçakni top!",
       "say": "Uchburchakni top!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "shakllar.top.yarim-doira": {
       "text": "Yarim doirani top!",
       "say": "Yarim doirani top!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "shakllar.top.yulduz": {
       "text": "Yulduzni top!",
       "say": "Yulduzni top!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "soat.bu.n1": {
       "text": "Soat bir böldi!",
       "say": "Soat bir bo'ldi!",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "soat.bu.n10": {
       "text": "Soat ön böldi!",
       "say": "Soat o'n bo'ldi!",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "soat.bu.n11": {
       "text": "Soat ön bir böldi!",
       "say": "Soat o'n bir bo'ldi!",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "soat.bu.n12": {
       "text": "Soat ön ikki böldi!",
       "say": "Endi soat o'n ikki bo'ldi!",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "soat.bu.n2": {
       "text": "Soat ikki böldi!",
       "say": "Soat ikki bo'ldi!",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "soat.bu.n3": {
       "text": "Soat uç böldi!",
       "say": "Soat uch bo'ldi!",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "soat.bu.n4": {
       "text": "Soat tört böldi!",
       "say": "Soat to'rt bo'ldi!",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "soat.bu.n5": {
       "text": "Soat beş böldi!",
       "say": "Soat besh bo'ldi!",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "soat.bu.n6": {
       "text": "Soat olti böldi!",
       "say": "Soat olti bo'ldi!",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "soat.bu.n7": {
       "text": "Soat yetti böldi!",
       "say": "Soat yetti bo'ldi!",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "soat.bu.n8": {
       "text": "Soat sakkiz böldi!",
       "say": "Soat sakkiz bo'ldi!",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "soat.bu.n9": {
       "text": "Soat toqqiz böldi!",
       "say": "Soat toqqiz bo'ldi!",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "soat.daraja-ochildi": {
       "text": "Yangi daraja oçildi! Endi yangi soatlar!",
       "say": "Yangi daraja ochildi! Endi yangi soatlar!",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "soat.intro": {
       "text": "Kel, soatni öqişni örganamiz!",
       "say": "Kel, soatni o'qishni o'rganamiz!",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "soat.kalta": {
       "text": "Kalta milga qara. U soatni körsatadi!",
       "say": "Kalta milga qara. U soatni ko'rsatadi!",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "soat.necha": {
       "text": "Qara, soat neça böldi?",
       "say": "Qara, soat necha bo'ldi?",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "soat.pastda": {
       "text": "Uzun mil pastga tuşdi. Bu — yarim degani!",
       "say": "Uzun mil pastga tushdi. Bu, yarim degani!",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "soat.qaysi.n1": {
       "text": "Qaysi soat birni körsatyapti?",
       "say": "Qaysi soat birni ko'rsatyapti?",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "soat.qaysi.n10": {
       "text": "Qaysi soat önni körsatyapti?",
       "say": "Qaysi soat o'nni ko'rsatyapti?",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "soat.qaysi.n11": {
       "text": "Qaysi soat ön birni körsatyapti?",
       "say": "Qaysi soat o'n birni ko'rsatyapti?",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "soat.qaysi.n12": {
       "text": "Qaysi soat ön ikkini körsatyapti?",
       "say": "Qaysi soat o'n ikkini ko'rsatyapti?",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "soat.qaysi.n2": {
       "text": "Qaysi soat ikkini körsatyapti?",
       "say": "Qaysi soat ikkini ko'rsatyapti?",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "soat.qaysi.n3": {
       "text": "Qaysi soat uçni körsatyapti?",
       "say": "Qaysi soat uchni ko'rsatyapti?",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "soat.qaysi.n4": {
       "text": "Qaysi soat törtni körsatyapti?",
       "say": "Qaysi soat to'rtni ko'rsatyapti?",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "soat.qaysi.n5": {
       "text": "Qaysi soat beşni körsatyapti?",
       "say": "Qaysi soat beshni ko'rsatyapti?",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "soat.qaysi.n6": {
       "text": "Qaysi soat oltini körsatyapti?",
       "say": "Qaysi soat oltini ko'rsatyapti?",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "soat.qaysi.n7": {
       "text": "Qaysi soat yettini körsatyapti?",
       "say": "Qaysi soat yettini ko'rsatyapti?",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "soat.qaysi.n8": {
       "text": "Qaysi soat sakkizni körsatyapti?",
       "say": "Qaysi soat sakkizni ko'rsatyapti?",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "soat.qaysi.n9": {
       "text": "Qaysi soat toqqizni körsatyapti?",
       "say": "Endi qaysi soat, toqqizni ko'rsatyapti?",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "soat.yarim.n1": {
       "text": "Soat bir yarim böldi!",
       "say": "Soat bir yarim bo'ldi!",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "soat.yarim.n10": {
       "text": "Soat ön yarim böldi!",
       "say": "Soat o'n yarim bo'ldi!",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "soat.yarim.n11": {
       "text": "Soat ön bir yarim böldi!",
       "say": "Soat o'n bir yarim bo'ldi!",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "soat.yarim.n12": {
       "text": "Soat ön ikki yarim böldi!",
       "say": "Soat o'n ikki yarim bo'ldi!",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "soat.yarim.n2": {
       "text": "Soat ikki yarim böldi!",
       "say": "Soat ikki yarim bo'ldi!",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "soat.yarim.n3": {
       "text": "Soat uç yarim böldi!",
       "say": "Soat uch yarim bo'ldi!",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "soat.yarim.n4": {
       "text": "Soat tört yarim böldi!",
       "say": "Soat to'rt yarim bo'ldi!",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "soat.yarim.n5": {
       "text": "Soat beş yarim böldi!",
       "say": "Soat besh yarim bo'ldi!",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "soat.yarim.n6": {
       "text": "Soat olti yarim böldi!",
       "say": "Soat olti yarim bo'ldi!",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "soat.yarim.n7": {
       "text": "Soat yetti yarim böldi!",
       "say": "Soat yetti yarim bo'ldi!",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "soat.yarim.n8": {
       "text": "Soat sakkiz yarim böldi!",
       "say": "Soat sakkiz yarim bo'ldi!",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "soat.yarim.n9": {
       "text": "Soat toqqiz yarim böldi!",
       "say": "Soat toqqiz yarim bo'ldi!",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "start.salom": {
       "text": "Salom, bolajon! Kel, birga öynaymiz!",
       "say": "Salom, bolajon! Kel, birga o'ynaymiz!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "tafakkur.apelsin": {
       "text": "Apelsin töq sariq va şirali!",
       "say": "Apelsin to'q sariq va shirali!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "tafakkur.asal-katagi": {
       "text": "Asalarilar asal katagini olti burçak qilib quradi!",
       "say": "Asalarilar asal katagini olti burchak qilib quradi!",
-      "date": "2026-10-25"
+      "date": "2026-12-30"
     },
     "tafakkur.ayiqcha": {
       "text": "Jigarrang ayiqça — yumşoq döstimiz!",
       "say": "Jigarrang ayiqcha, yumshoq do'stimiz!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "tafakkur.baliq": {
       "text": "Kök baliqça suvda suzadi!",
       "say": "Ko'k baliqcha suvda suzadi!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "tafakkur.banan": {
       "text": "Qara, banan qanday sariq!",
       "say": "Qara, banan qanday sariq!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "tafakkur.baqlajon": {
       "text": "Baqlajon binafşa rangda!",
       "say": "Baqlajon binafsha rangda!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "tafakkur.barg": {
       "text": "Yaşil barg — daraxtning kiyimi!",
       "say": "Yashil barg, daraxtning kiyimi!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "tafakkur.bulut": {
       "text": "Oppoq bulut osmonda suzadi!",
       "say": "Oppoq bulut osmonda suzadi!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "tafakkur.chodir": {
       "text": "Çodir uçburçak — içida issiq va şinam!",
       "say": "Chodir uchburchak, ichida issiq va shinam!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "tafakkur.dengiz-yulduzi": {
       "text": "Dengiz yulduzining beşta uçi bor!",
       "say": "Dengiz yulduzining beshta uchi bor!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "tafakkur.deraza": {
       "text": "Kvadrat derazadan quyoş nuri kiradi!",
       "say": "Kvadrat derazadan quyosh nuri kiradi!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "tafakkur.eshik": {
       "text": "Eşik töğri törtburçak — baland va uzun!",
       "say": "Eshik to'g'ri to'rtburchak, baland va uzun!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "tafakkur.gildirak": {
       "text": "Ğildirak dumaloq — şuning uçun aylanadi!",
       "say": "G'ildirak dumaloq, shuning uchun aylanadi!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "tafakkur.gul": {
       "text": "Puşti gul qanday çiroyli!",
       "say": "Pushti gul qanday chiroyli!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "tafakkur.kamalak": {
       "text": "Kamalak yarim doira — rang-barang va çiroyli!",
       "say": "Kamalak yarim doira, rang-barang va chiroyli!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "tafakkur.kitob": {
       "text": "Kitob içida qiziq hikoyalar bor!",
       "say": "Kitob ichida qiziq hikoyalar bor!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "tafakkur.mushuk": {
       "text": "Qora muşukça: miyov!",
       "say": "Qora mushukcha: miyov!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "tafakkur.muzqaymoq": {
       "text": "Puşti muzqaymoq — sovuq va mazali!",
       "say": "Pushti muzqaymoq, sovuq va mazali!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "tafakkur.olma": {
       "text": "Qara, olma qanday çiroyli qizil!",
       "say": "Qara, olma qanday chiroyli qizil!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "tafakkur.pahlava": {
       "text": "Pahlava romb şaklida — şirin va mazali!",
       "say": "Pahlava romb shaklida, shirin va mazali!",
-      "date": "2026-10-25"
+      "date": "2026-12-30"
     },
     "tafakkur.pechenye": {
       "text": "Yulduzça peçenye — mazali va çiroyli!",
       "say": "Yulduzcha pechenye, mazali va chiroyli!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "tafakkur.qalam": {
       "text": "Qalamning orqasiga qara — olti burçak!",
       "say": "Qalamning orqasiga qara, olti burchak!",
-      "date": "2026-10-25"
+      "date": "2026-12-30"
     },
     "tafakkur.qarga": {
       "text": "Qarğa qop-qora: qag-qag!",
       "say": "Qarg'a qop-qora: qag-qag!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "tafakkur.qorodam": {
       "text": "Qor odam oppoq! Uni qişda yasaymiz.",
       "say": "Qor odam oppoq! Uni qishda yasaymiz.",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "tafakkur.qovun": {
       "text": "Qovun oval va şirin!",
       "say": "Qovun oval va shirin!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "tafakkur.qoziqorin": {
       "text": "Qöziqorinning qalpoqçasi jigarrang!",
       "say": "Qo'ziqorinning qalpoqchasi jigarrang!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "tafakkur.qulupnay": {
       "text": "Qulupnay qizil va şirin!",
       "say": "Qulupnay qizil va shirin!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "tafakkur.qurbaqa": {
       "text": "Yaşil qurbaqa sakraydi: vaq-vaq!",
       "say": "Yashil qurbaqa sakraydi: vaq-vaq!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "tafakkur.quyosh": {
       "text": "Quyoş sariq, u bizni isitadi!",
       "say": "Quyosh sariq, u bizni isitadi!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "tafakkur.sabzi": {
       "text": "Sabzi töq sariq, uni quyonça yaxşi köradi!",
       "say": "Sabzi to'q sariq, uni quyoncha yaxshi ko'radi!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "tafakkur.shar": {
       "text": "Kök şar yengil va dumaloq!",
       "say": "Ko'k shar yengil va dumaloq!",
-      "date": "2026-10-25"
+      "date": "2026-12-30"
     },
     "tafakkur.soat": {
       "text": "Soat ham doira: millari aylanib yuradi!",
       "say": "Soat ham doira: millari aylanib yuradi!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "tafakkur.sovga": {
       "text": "Sovğa qutisi kvadrat — hamma tomoni teng!",
       "say": "Sovg'a qutisi kvadrat, hamma tomoni teng!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "tafakkur.soyabon": {
       "text": "Soyabon yarim doira — bizni yomğirdan asraydi!",
       "say": "Soyabon yarim doira, bizni yomg'irdan asraydi!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "tafakkur.tarvuz": {
       "text": "Tarvuz bölagi yarim doira — qizil va şirali!",
       "say": "Tarvuz bo'lagi yarim doira, qizil va shirali!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "tafakkur.tog": {
       "text": "Toğ uçburçak — tepasi ötkir!",
       "say": "Tog' uchburchak, tepasi o'tkir!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "tafakkur.tuxum": {
       "text": "Tuxum oval — çözinçoq doiraga öxşaydi!",
       "say": "Tuxum oval, cho'zinchoq doiraga o'xshaydi!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "tafakkur.uzum": {
       "text": "Qara, uzum qanday binafşa!",
       "say": "Qara, uzum qanday binafsha!",
-      "date": "2026-10-24"
+      "date": "2026-12-30"
     },
     "tafakkur.varrak": {
       "text": "Varrak şamolda baland uçadi!",
       "say": "Varrak shamolda baland uchadi!",
-      "date": "2026-10-25"
+      "date": "2026-12-30"
     }
   }
 }

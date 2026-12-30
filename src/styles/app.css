@@ -562,3 +562,34 @@
   -webkit-user-select: text;
   user-select: text;
 }
+
+/* --- Bolalar: ota-ona ekrani va "Kim o'ynaydi?" --- */
+.bolalar {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+.bolalar .btn {
+  justify-content: center;
+  text-align: center;
+}
+
+.bola-ism {
+  width: 100%;
+  min-height: 56px;
+  padding: 8px 16px;
+  border: 2px solid var(--c-navy-soft);
+  border-radius: 14px;
+  background: #fff;
+  color: inherit;
+  font: inherit;
+  font-size: var(--fs-md);
+  -webkit-user-select: text;
+  user-select: text;
+}
+
+.kim-card .look-card__title {
+  font-size: 1.7rem;
+  white-space: nowrap;
+}

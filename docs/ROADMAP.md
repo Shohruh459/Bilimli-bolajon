@@ -75,8 +75,8 @@
 - [ ] 6. Diniy bo'lim — faqat egasi tasdiqlagan matnlar bilan
 - [x] 7. Ko'rinishlar: Koinot va O'rmon (bola o'zi tanlaydi), Bog' ham qoladi
 - [x] 8. Ota-ona ekrani: videolar bo'limi (hozircha bo'sh) va ixtiyoriy yordam (karta qo'yilguncha yashirin)
-- [ ] 9. Notijoriy TTS ovozlarni Gapiring (CC BY 4.0) bilan almashtirish — ovozni egasi tanlaydi
-- [ ] 10. Har bolaga alohida ism, yosh va yulduzchalar
+- [x] 9. Notijoriy TTS ovozlar o'rniga Gapiring (CC BY 4.0, ayol, iliq)
+- [x] 10. Har bolaga alohida ism, yosh, ko'rinish va yulduzchalar (4 tagacha)
 
 ### 3D ko'rinish (`tools/rasm3d/`) — o'yinlar mantig'i o'zgarmaydi, faqat rasmlar almashadi
 

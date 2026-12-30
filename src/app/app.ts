@@ -7,7 +7,7 @@ import { confetti } from '../engine/confetti';
 import { applyPendingUpdate } from '../engine/pwa';
 import { Scope } from '../engine/scope';
 import { sfx } from '../engine/sfx';
-import { getAge, getLook } from '../engine/storage';
+import { getAge, getBolalar, getLook } from '../engine/storage';
 import { stopVoice } from '../engine/voice';
 import { parseHash, routeHash, type Route } from './router';
 import { DEFAULT_LOOK } from '../content/looks';
@@ -30,6 +30,13 @@ export function isStarted(): boolean {
 function chooseLook(ctx: ScreenCtx): void {
   void import('./screens/choose-look').then((m) => {
     if (!ctx.scope.disposed) m.chooseLookScreen(ctx);
+  });
+}
+
+/** Bir nechta bola bo'lsa — har kirishda "Kim o'ynaydi?" */
+function kim(ctx: ScreenCtx, hello: boolean): void {
+  void import('./screens/kim').then((m) => {
+    if (!ctx.scope.disposed) m.kimScreen(ctx, hello);
   });
 }
 
@@ -77,6 +84,7 @@ export function createApp(root: HTMLElement): AppApi {
     document.documentElement.dataset.screen = route.name;
     switch (route.name) {
       case 'home': {
+        if (hello && getBolalar().length > 1) return kim(ctx, hello);
         const age = getAge();
         if (!age) return chooseAgeScreen(ctx, hello);
         return getLook() ? gardenScreen(ctx, age, hello) : chooseLook(ctx);
@@ -85,6 +93,8 @@ export function createApp(root: HTMLElement): AppApi {
         return gardenScreen(ctx, route.age, hello);
       case 'look':
         return chooseLook(ctx);
+      case 'kim':
+        return kim(ctx, hello);
       case 'nihol':
         return niholScreen(ctx);
       case 'game':

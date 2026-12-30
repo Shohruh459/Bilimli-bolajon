@@ -56,6 +56,12 @@ export async function seedAge(page: Page, age: string): Promise<void> {
   }, age);
 }
 
+/** Bosh ekrandan ota-ona sozlamalariga (tugma bosib turiladi). */
+export async function openSettings(page: Page): Promise<void> {
+  await page.getByTestId('parent-gate').dispatchEvent('pointerdown');
+  await expect(page.getByTestId('settings')).toBeVisible({ timeout: 6000 });
+}
+
 /** Yulduzlarni oldindan yozib qo'yish (darajalarni ochish uchun). Har navigatsiyada qayta yoziladi. */
 export async function seedStars(page: Page, stars: Record<string, number>): Promise<void> {
   await page.addInitScript((s) => {

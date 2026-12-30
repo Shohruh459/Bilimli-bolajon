@@ -90,10 +90,10 @@ src/
   styles/               # tokens.css, fonts.css, base.css, app.css (o'yin CSS — o'yin papkasida)
   assets/audio/uz/      # ovoz yozuvlari: <kalit>.mp3 (docs/OVOZLAR.md)
                         #   + tts.json — qaysi fayllar vaqtinchalik sun'iy ovoz (docs/TTS.md)
-tools/tts/              # TTS sozlamasi (voice.json, seed 42) va sun'iy namuna ovoz (voice_ref/)
+tools/tts/              # TTS sozlamasi (ovoz.json: ovoz, rol, ohang)
 tests/e2e/              # Playwright (mobil viewport), skrinshotlar → screenshots/
 scripts/                # check-budget, gen-icons, gen-ovozlar, build-okina-font, contact-sheet,
-                        #   TTS: tts-plan.ts (sof, test), tts-reja.ts, gen-tts.py, tts_vs.py, start_voice.sh
+                        #   TTS: tts-plan.ts (sof, test), tts-reja.ts, gen_gapiring.py, ovoz_tekshir.py
 tools/multfilm/         # rasmlarni jonlantirish (Python): seg, portret, tovush
 docs/                   # ROADMAP, DINIY-MATNLAR, OVOZLAR, TTS, ATTRIBUTIONS, MULTFILM + multfilm/ (ssenariylar)
 ```
@@ -167,17 +167,15 @@ docs/                   # ROADMAP, DINIY-MATNLAR, OVOZLAR, TTS, ATTRIBUTIONS, MU
   birinchi ochilgunicha pulsatsiya qiladi (`getFlag/setFlag`).
   Engine'da hozircha ishlatilmayotgan imkoniyatlar ham bor: `audioAsk` (topshiriq faqat eshitiladi,
   ekranda "?"), `cue`, `canTarget`/`isPlayable` (maqsad bo'la olmasa daraja "tayyorlanmoqda").
-- **Vaqtinchalik sun'iy ovoz (TTS)** — `docs/TTS.md`. VoiceStudio/OmniVoice (lokal backend),
-  `ASOSIY-ayol-past` profili, **seed 42 o'zgartirilmaydi**. Manifest `src/assets/audio/uz/tts.json`:
-  unda yo'q fayl = qo'lda yozilgan → **TTS unga hech qachon tegmaydi**. **Diniy matn TTS bilan
-  yaratilmaydi** (ikki qavat himoya). Matn o'zgarsa unit test yiqiladi (fayl eskirgan).
-  TTS'ga oddiy `'` yuboriladi (ekranda U+02BB); raqam/qisqartma/uzun gap `tts:reja` da rad etiladi,
-  talaffuz uchun `phrases.ts` → `say`. **Model CC BY-NC** — faqat notijoriy; Sozlamalarda oshkor
-  qilinadi (soni + mualliflar + audio tokenizer talab qilgan "Built with Higgs Materials…" yozuvi —
-  matni o'zgartirilmaydi). **Egasi qarori (2026-10-24): ilova pullik bo'lmaydi** — notijoriy
-  qoladi, shuning uchun sun'iy ovoz ishlatiladi. Agar bu qaror o'zgarsa (pullik, reklama, homiylik) —
-  avval TTS fayllar olib tashlanadi. Tokenizer litsenziyasi: yillik foydalanuvchilar > 100 000 bo'lsa — Boson AI ruxsati kerak.
-  Claude audioni eshita olmaydi — talaffuzni egasi tekshiradi.
+- **Bolalar** (4 tagacha): `storage.ts` — yosh, ko'rinish, yulduz, nihol, kunlar, flags har bolada alohida (`b<id>:` kalitlar;
+  1-bola eski kalitlarda, avvalgi yulduzlar yo'qolmaydi), ovoz yoqish/o'chirish umumiy. Ism faqat qurilmada. Ota-ona ekrani
+  `bolalar.ts`; bolalar 2+ bo'lsa har kirishda "Kim öynaydi?" (`kim.ts`).
+- **Sun'iy ovoz (TTS)** — `docs/TTS.md`. **Gapiring v2, CC BY 4.0**, ovoz `f1 / assistant / warm` (egasi tanlagan,
+  2026-12-30; `tools/tts/ovoz.json`). Manifest `src/assets/audio/uz/tts.json`: unda yo'q fayl = qo'lda yozilgan → **TTS unga
+  hech qachon tegmaydi**. **Diniy matn TTS bilan yaratilmaydi** (ikki qavat himoya). Matn o'zgarsa unit test yiqiladi.
+  TTS'ga oddiy `'` yuboriladi; raqam/qisqartma/uzun gap `tts:reja` da rad etiladi, talaffuz uchun `phrases.ts` → `say`.
+  Muallif Sozlamalarda ko'rsatiladi (litsenziya talabi). Ilova bepul (egasi qarori), pullik qism yo'q.
+  Claude audioni eshita olmaydi: nutqni tanish dasturi bilan tekshiradi (`scripts/ovoz_tekshir.py`), yakuniy so'z — egasida.
 - **Predmet guruhi** (`FindItem.group`): guruhli o'yinda bir raunddagi BARCHA kartalar bitta predmet —
   "Katta — kichik" (toifa = o'lcham, guruh = olma/baliq/…, rasm `scaled()` bilan pastki markazga tayanadi) va
   "Sanash" (toifa = son, guruh = predmet, zar tartibida). Guruh ketma-ket takrorlanmaydi.
@@ -215,7 +213,7 @@ docs/                   # ROADMAP, DINIY-MATNLAR, OVOZLAR, TTS, ATTRIBUTIONS, MU
 - **Ota-ona ekrani (egasi rozi, 2026-12-30)** — `app/screens/ota-ona.ts`: "Ota-ona bilan köramiz" (`content/videolar.ts`;
   diniy video faqat `tekshirdi` + `sana` bilan ko'rinadi; fayl `public/videolar/`, precache'ga kirmaydi, birinchi ochilishda
   Cache API'ga tushadi) va ixtiyoriy yordam kartasi (`content/yordam.ts`, `null` = ko'rinmaydi). Yordam hech narsa ochmaydi:
-  pullik qism, obuna va avtomatik to'lov yo'q. Karta qo'yishdan oldin CC BY-NC ovozlar almashtiriladi (`yordam.test.ts`).
+  pullik qism, obuna va avtomatik to'lov yo'q. Notijoriy (NC) ovoz qaytib kelsa `yordam.test.ts` yiqiladi.
 - **Yangi dizayn bosqichlari** — ROADMAP, "Ilm boği" bo'limi.
 
 ## Ovozlarni keshlash rejasi (keyinroq)

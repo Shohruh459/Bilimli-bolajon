@@ -3,12 +3,21 @@ import {
   addStar,
   addPlay,
   bestLevel,
+  bolaNomi,
+  ENG_KOP_BOLA,
+  getAge,
+  getBolalar,
   getLook,
   getSettings,
   getStars,
   getStarsTotal,
+  hozirgiBola,
+  nomlaBola,
+  ochirBola,
   onSettingsChange,
+  qoshBola,
   resetProgress,
+  tanlaBola,
   weekPlays,
   updateSettings,
 } from './storage';
@@ -91,5 +100,69 @@ describe('natijalar', () => {
     addStar('ranglar.1');
     resetProgress();
     expect(weekPlays(new Date()).every((d) => d.count === 0)).toBe(true);
+  });
+});
+
+describe('bolalar', () => {
+  beforeEach(() => localStorage.clear());
+
+  it('eski foydalanuvchining yulduzlari 1-bolada qoladi, yangi bola noldan boshlaydi', () => {
+    updateSettings({ age: '5', look: 'koinot' });
+    addStar('ranglar.1');
+    qoshBola();
+    expect(hozirgiBola().id).toBe(2);
+    expect([getAge(), getLook(), getStarsTotal('ranglar')]).toEqual([null, null, 0]);
+    updateSettings({ age: '3-4', look: 'ormon' });
+    addStar('ranglar.1');
+    addStar('ranglar.1');
+    tanlaBola(1);
+    expect([getAge(), getLook(), getStarsTotal('ranglar')]).toEqual(['5', 'koinot', 1]);
+    expect(getLook(2)).toBe('ormon');
+    expect(weekPlays(new Date()).at(-1)!.count).toBe(1);
+    resetProgress(); // faqat tanlangan bolaniki
+    tanlaBola(2);
+    expect(getStarsTotal('ranglar')).toBe(2);
+  });
+
+  it('ovoz sozlamasi hamma bolaga umumiy', () => {
+    qoshBola();
+    updateSettings({ sound: false });
+    tanlaBola(1);
+    expect(getSettings().sound).toBe(false);
+    updateSettings({ sound: true });
+    tanlaBola(2);
+    expect(getSettings().sound).toBe(true);
+  });
+
+  it('ism: tozalanadi va qisqartiriladi, boʻsh boʻlsa tartib raqami', () => {
+    expect(bolaNomi(hozirgiBola())).toBe('1-bola');
+    nomlaBola(1, '  Ali   Vali  ');
+    expect(bolaNomi(hozirgiBola())).toBe('Ali Vali');
+    nomlaBola(1, 'x'.repeat(50));
+    expect(hozirgiBola().ism).toHaveLength(14);
+  });
+
+  it('oʻchirish: maʼlumoti ham ketadi, ovoz sozlamasi va boshqa bola qoladi', () => {
+    updateSettings({ sound: false, age: '5' });
+    qoshBola();
+    updateSettings({ age: '3-4' });
+    addStar('ranglar');
+    ochirBola(1);
+    expect(getBolalar().map((b) => b.id)).toEqual([2]);
+    expect([getAge(), getSettings().sound, getStars('ranglar')]).toEqual(['3-4', false, 1]);
+    ochirBola(2); // oxirgisi o'chmaydi
+    expect(getBolalar()).toHaveLength(1);
+    qoshBola();
+    ochirBola(2);
+    expect(Object.keys(localStorage).filter((k) => k.includes('b2:'))).toEqual([]);
+  });
+
+  it('chegara va buzilgan yozuv', () => {
+    for (let i = 0; i < 9; i++) qoshBola();
+    expect(getBolalar()).toHaveLength(ENG_KOP_BOLA);
+    for (const v of ['{buzuq', '{"list":[null,{"id":"x"}]}', '[]', 'null']) {
+      localStorage.setItem('ilmli:v1:bolalar', v);
+      expect(hozirgiBola()).toEqual({ id: 1, ism: '' });
+    }
   });
 });

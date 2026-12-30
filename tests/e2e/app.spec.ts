@@ -221,9 +221,7 @@ test.describe('Ota-ona darvozasi', () => {
     if (synthetic === 'yöq') await expect(page.getByTestId('synthetic-credit')).toHaveCount(0);
     else {
       await expect(page.getByTestId('synthetic-credit')).toContainText('sunʼiy');
-      await expect(page.getByTestId('tokenizer-notice')).toContainText(
-        'Built with Higgs Materials',
-      );
+      await expect(page.getByTestId('synthetic-credit')).toContainText('Gapiring (Gapi)');
     }
 
     const toggle = page.getByTestId('sound-toggle');
