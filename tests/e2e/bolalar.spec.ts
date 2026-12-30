@@ -60,7 +60,7 @@ test('törtta bola: kartalar sig‘adi', async ({ page }, info) => {
     const list = ['Muhammadyusufj', 'Oysha', '', 'Ibrohim'].map((ism, i) => ({ id: i + 1, ism }));
     localStorage.setItem('ilmli:v1:bolalar', JSON.stringify({ hozir: 1, list }));
   });
-  await start(page);
+  await start(page, '#/yosh/3-4'); // oxirgi manzil boğ bölsa ham «Kim öynaydi?» çiqadi
   await expect(page.locator('.kim-card')).toHaveCount(4);
   await expectBigButtons(page);
   // Rasm kartada qirqiladi, şuning uçun kartalarning özi ölçanadi

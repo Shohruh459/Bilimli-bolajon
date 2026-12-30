@@ -90,7 +90,9 @@ export function createApp(root: HTMLElement): AppApi {
         return getLook() ? gardenScreen(ctx, age, hello) : chooseLook(ctx);
       }
       case 'age':
-        return gardenScreen(ctx, route.age, hello);
+        // O'yindan keyin manzil shu yerda qoladi: ilova qayta ochilganda ham savollar o'tkazilmasin.
+        if (hello && getBolalar().length > 1) return kim(ctx, hello);
+        return getLook() ? gardenScreen(ctx, route.age, hello) : chooseLook(ctx);
       case 'look':
         return chooseLook(ctx);
       case 'kim':

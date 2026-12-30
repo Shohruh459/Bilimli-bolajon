@@ -18,6 +18,18 @@ test.describe('Körinişlar', () => {
     await expect(page.locator('html')).toHaveAttribute('data-look', 'koinot');
   });
 
+  test('eski foydalanuvçi: ilova boğda qolgan bölsa ham körinişni tanlaydi', async ({ page }) => {
+    // 0.19 dan yangilangan ilova: yoş bor, körinişi yöq; manzil oxirgi öyindan keyingi boğ
+    await page.addInitScript(() => {
+      if (!localStorage.getItem('ilmli:v1:settings'))
+        localStorage.setItem('ilmli:v1:settings', JSON.stringify({ age: '3-4' }));
+    });
+    await start(page, '#/yosh/3-4');
+    await page.getByTestId('look-koinot').click();
+    await expect(page.getByTestId('garden')).toHaveAttribute('data-age', '3-4');
+    await expect(page.locator('html')).toHaveAttribute('data-look', 'koinot');
+  });
+
   for (const look of ['koinot', 'ormon'])
     test(`${look}: hamma ekranlar`, async ({ page }, info) => {
       const s = (n: string) => shot(page, info, `81-${look}-${n}`);

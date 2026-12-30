@@ -7,6 +7,7 @@ import {
   seedStars,
   shot,
   start,
+  seedAge,
 } from './helpers';
 
 const GAME = 'shapes-game';
@@ -39,6 +40,7 @@ test.describe('Şakllarni topiş', () => {
   test('1-daraja: doira, kvadrat, uçburçak; xato javob urişmaydi; yulduz', async ({
     page,
   }, info) => {
+    await seedAge(page, '3-4');
     await start(page, '#/oyin/shakllar');
     await page.getByTestId('level-1').click();
     const game = page.getByTestId(GAME);
