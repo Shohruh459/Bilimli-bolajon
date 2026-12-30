@@ -26,11 +26,13 @@ const report = (name, size, limit) => {
 report('bosh JS', sum(entryJs), LIMITS.entryJs);
 report('CSS', sum(css), LIMITS.css);
 for (const f of readdirSync(join(dist, 'assets')).filter((f) => f.endsWith('.js'))) {
+  if (entryJs.includes(`assets/${f}`)) continue; // o'z limiti bor (yuqorida)
   const size = gz(join('assets', f));
   if (size > LIMITS.chunk) report(`chunk ${f}`, size, LIMITS.chunk);
 }
 // Rasmlar (WebP, oldindan chizilgan 3D): har biri va hammasi — arzon telefon, sekin internet.
-const RASM = { bitta: 110, jami: 1500 };
+// 1500 edi; Koinot va O'rmon ko'rinishlari uchun 2100 (ikkalasi ham offline ishlashi kerak).
+const RASM = { bitta: 110, jami: 2100 };
 const rasm = readdirSync(join(dist, 'assets'))
   .filter((f) => f.endsWith('.webp'))
   .map((f) => [f, statSync(join(dist, 'assets', f)).size / 1024]);

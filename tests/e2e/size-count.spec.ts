@@ -13,6 +13,7 @@ test.describe('3–4 yoş menyusi — 5 ta öyin', () => {
   test('hamma kartalar körinadi va ekranga siğadi', async ({ page }, info) => {
     await start(page);
     await page.getByTestId('age-3-4').click();
+    await page.getByTestId('look-bog').click();
     for (const id of ['ranglar', 'shakllar', 'hayvonlar', 'katta-kichik', 'sanash']) {
       await expect(page.getByTestId(`game-${id}`)).toBeVisible();
     }

@@ -73,6 +73,7 @@
 - [ ] 4. 5 yosh o'yinlari va yetishmayotgan ovozlar (`nihol.*`, `amal.*`, chiziqlar, husnixat)
 - [x] 5. 6–7 yosh: bo'g'inlab o'qish, qo'shish-ayirish
 - [ ] 6. Diniy bo'lim — faqat egasi tasdiqlagan matnlar bilan
+- [x] 7. Ko'rinishlar: Koinot va O'rmon (bola o'zi tanlaydi), Bog' ham qoladi
 
 ### 3D ko'rinish (`tools/rasm3d/`) — o'yinlar mantig'i o'zgarmaydi, faqat rasmlar almashadi
 

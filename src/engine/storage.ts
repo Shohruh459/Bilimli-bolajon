@@ -3,6 +3,7 @@
  * localStorage mavjud bo'lmasa (private mode) — xotirada ishlaydi.
  */
 import { isAgeId, type AgeId } from '../content/ages';
+import { isLookId, type LookId } from '../content/looks';
 import { pour, type NiholState } from './nihol';
 
 const PREFIX = 'ilmli:v1:';
@@ -43,6 +44,8 @@ export interface Settings {
   sound: boolean;
   /** Bola yoshi — ota-ona bir marta tanlaydi */
   age?: AgeId;
+  /** Ilova ko'rinishi — bolaning o'zi tanlaydi */
+  look?: LookId;
 }
 
 const DEFAULT_SETTINGS: Settings = { sound: true };
@@ -62,6 +65,12 @@ export function updateSettings(patch: Partial<Settings>): Settings {
 export function getAge(): AgeId | null {
   const age: unknown = getSettings().age;
   return typeof age === 'string' && isAgeId(age) ? age : null;
+}
+
+/** Hali tanlanmagan bo'lsa — null (o'shanda tanlash ekrani chiqadi). */
+export function getLook(): LookId | null {
+  const look: unknown = getSettings().look;
+  return typeof look === 'string' && isLookId(look) ? look : null;
 }
 
 export function onSettingsChange(fn: (s: Settings) => void): () => void {

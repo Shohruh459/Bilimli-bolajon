@@ -7,9 +7,10 @@ import { confetti } from '../engine/confetti';
 import { applyPendingUpdate } from '../engine/pwa';
 import { Scope } from '../engine/scope';
 import { sfx } from '../engine/sfx';
-import { getAge } from '../engine/storage';
+import { getAge, getLook } from '../engine/storage';
 import { stopVoice } from '../engine/voice';
 import { parseHash, routeHash, type Route } from './router';
+import { DEFAULT_LOOK } from '../content/looks';
 import type { AppApi, ScreenCtx } from './screen';
 import { chooseAgeScreen } from './screens/choose-age';
 import { gameScreen } from './screens/game';
@@ -23,6 +24,13 @@ let greet = false;
 
 export function isStarted(): boolean {
   return started;
+}
+
+/** Kam ochiladigan ekran — bosh chunk'ga kirmaydi (SW uni ham offline saqlaydi). */
+function chooseLook(ctx: ScreenCtx): void {
+  void import('./screens/choose-look').then((m) => {
+    if (!ctx.scope.disposed) m.chooseLookScreen(ctx);
+  });
 }
 
 export function createApp(root: HTMLElement): AppApi {
@@ -42,6 +50,7 @@ export function createApp(root: HTMLElement): AppApi {
     stopVoice();
     confetti().clear();
     root.replaceChildren();
+    document.documentElement.dataset.look = getLook() ?? DEFAULT_LOOK;
     scope = new Scope();
     const ctx: ScreenCtx = { root, scope, app };
 
@@ -69,10 +78,13 @@ export function createApp(root: HTMLElement): AppApi {
     switch (route.name) {
       case 'home': {
         const age = getAge();
-        return age ? gardenScreen(ctx, age, hello) : chooseAgeScreen(ctx, hello);
+        if (!age) return chooseAgeScreen(ctx, hello);
+        return getLook() ? gardenScreen(ctx, age, hello) : chooseLook(ctx);
       }
       case 'age':
         return gardenScreen(ctx, route.age, hello);
+      case 'look':
+        return chooseLook(ctx);
       case 'nihol':
         return niholScreen(ctx);
       case 'game':

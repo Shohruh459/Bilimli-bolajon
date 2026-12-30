@@ -75,7 +75,7 @@ index.html              # <!-- CSP --> o'rniga build paytida CSP meta qo'yiladi 
 src/
   main.ts               # kirish: himoya, app, SW
   app/app.ts            # qobiq: route → ekran; eski ekranni to'liq tozalaydi
-  app/router.ts         # #/ | #/yosh/<id> | #/oyin/<id> | #/nihol | #/sozlamalar
+  app/router.ts         # #/ | #/yosh/<id> | #/oyin/<id> | #/nihol | #/korinish | #/sozlamalar
   app/screens/          # start, choose-age (bir marta), garden (bosh ekran), nihol, game (lazy host + yakun), settings
   engine/               # audio, voice, sfx, animate, confetti, feedback, scope, storage, random, guard, pwa, game
                         #   nihol (sof: suv → bosqich), levels (daraja ochilishi), find-logic + find-game (umumiy "topish" o'yini),
@@ -206,8 +206,12 @@ docs/                   # ROADMAP, DINIY-MATNLAR, OVOZLAR, TTS, ATTRIBUTIONS, MU
 - **3D ko'rinish (egasi qarori, 2026-12-25):** rasmlar Blender'da oldindan chiziladi (`tools/rasm3d/README.md`), ilovada
   oddiy WebP (`src/assets/rasm/`). Telefonda 3D hisoblanmaydi, WebGL yo'q. `ui/rasm.ts` rasmni SVG satriga o'raydi, shuning uchun
   o'yin mantig'i, tugma o'lchami va animatsiyalar o'zgarmaydi. Sahna foni `content/garden.ts` koordinatalariga mos chizilgan:
-  joy yoki yo'l o'zgarsa — fon qayta chiziladi. Byudjet: rasm ≤ 110 KB, jami ≤ 1500 KB (`check-budget.mjs`).
+  joy yoki yo'l o'zgarsa — fon qayta chiziladi. Byudjet: rasm ≤ 110 KB, jami ≤ 2100 KB (`check-budget.mjs`).
   Yangi rasm: tabiiy ranglar, yumshoq "loy" uslubi, bir xil yorug'lik (`studiya()`).
+- **Ko'rinishlar (egasi qarori, 2026-12-30):** `koinot` (fazogir), `ormon` (olmaxon), `bog` (laylakcha) — `content/looks.ts`.
+  O'yinlar, joylar (`garden.ts`) va joy rasmlari bir xil; faqat fon va qahramon almashadi (`ui/garden-art.ts`,
+  `<html data-look>`). Tanlov `settings.look`: yoshdan keyin bir marta so'raladi, keyin bosh ekrandagi o'rta tugma (`#/korinish`)
+  — bolaning o'zi almashtiradi. Fonlar: `tools/rasm3d/dunyolar.py`. Rasm byudjeti shu sabab 2100 KB (hammasi offline).
 - **Yangi dizayn bosqichlari** — ROADMAP, "Ilm boği" bo'limi.
 
 ## Ovozlarni keshlash rejasi (keyinroq)

@@ -3,6 +3,7 @@ import {
   addStar,
   addPlay,
   bestLevel,
+  getLook,
   getSettings,
   getStars,
   getStarsTotal,
@@ -26,6 +27,14 @@ describe('storage', () => {
     expect(getSettings().sound).toBe(false);
     expect(fn).toHaveBeenCalledWith({ sound: false });
     off();
+  });
+
+  it('koʻrinish: tanlanmagan yoki notoʻgʻri boʻlsa null', () => {
+    expect(getLook()).toBeNull();
+    updateSettings({ look: 'koinot' });
+    expect(getLook()).toBe('koinot');
+    localStorage.setItem('ilmli:v1:settings', '{"look":"dengiz"}');
+    expect(getLook()).toBeNull();
   });
 
   it('buzilgan JSON da default qaytaradi', () => {

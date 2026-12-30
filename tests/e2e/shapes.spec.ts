@@ -16,6 +16,7 @@ test.describe('Şakllarni topiş', () => {
   test('3–4 yoş menyusida karta, daraja tanlaş: faqat 1-daraja oçiq', async ({ page }, info) => {
     await start(page);
     await page.getByTestId('age-3-4').click();
+    await page.getByTestId('look-bog').click();
     await expect(page.getByTestId('game-shakllar')).toBeVisible();
     await expect(page.getByTestId('game-ranglar')).toBeVisible();
     await expectBigButtons(page);

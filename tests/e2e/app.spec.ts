@@ -29,6 +29,7 @@ test.describe('Start va audio unlock', () => {
   test('yoş bir marta tanlanadi: keyin töğri boğ oçiladi', async ({ page }) => {
     await start(page);
     await page.getByTestId('age-5').click();
+    await page.getByTestId('look-bog').click();
     await expect(page.getByTestId('garden')).toHaveAttribute('data-age', '5');
     await page.reload();
     await page.getByTestId('start').click();
@@ -64,6 +65,7 @@ test.describe('Yoş guruhlari', () => {
   test('3–4 yoş menyusi', async ({ page }, info) => {
     await start(page);
     await page.getByTestId('age-3-4').click();
+    await page.getByTestId('look-bog').click();
     await expect(page.getByTestId('game-ranglar')).toBeVisible();
     await expectBigButtons(page);
     await shot(page, info, '03-age-3-4');

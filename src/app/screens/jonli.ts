@@ -7,7 +7,9 @@ import { finished, prefersReducedMotion, run } from '../../engine/animate';
 import type { Scope } from '../../engine/scope';
 import { sfx } from '../../engine/sfx';
 import { h, svg } from '../../ui/dom';
-import { KAPALAK, UCHISH } from '../../ui/garden-art';
+import { findLook } from '../../content/looks';
+import { getLook } from '../../engine/storage';
+import { floater, flyFrames } from '../../ui/garden-art';
 import { put } from '../../ui/scene';
 
 /** Kapalak yo'li: boshlanish nuqtasi va undan siljishlar (sahna birligida) */
@@ -45,7 +47,7 @@ const forever = (duration: number): KeyframeAnimationOptions => ({
 export function butterflies(stage: HTMLElement): void {
   if (prefersReducedMotion()) return;
   for (const { at, to, ms } of PATHS) {
-    const wings = h('span', { class: 'moves' }, svg(KAPALAK));
+    const wings = h('span', { class: 'moves' }, svg(floater()));
     const el = put(h('div', { class: 'kapalak moves' }, wings), at[0], at[1], SIZE);
     stage.append(el);
     const pct = (v: number) => `${((v / SIZE) * 100).toFixed(0)}%`;
@@ -97,7 +99,7 @@ export function flyOnTap(
     sfx.pop();
     if (prefersReducedMotion() || typeof stork.animate !== 'function') return landed();
     busy = true;
-    const wings = UCHISH.map((a) => svg(a));
+    const wings = flyFrames().map((a) => svg(a));
     const bird = h('div', { class: `film__uch${flip ? ' is-flip' : ''}` }, ...wings);
     const fly = put(h('div', { class: 'moves' }, bird), x + shift, y - 41 * k, w, w);
     stage.append(fly);
@@ -120,19 +122,27 @@ export function flyOnTap(
         { duration: beat, iterations: 8 },
       ),
     );
+    const flies = findLook(getLook() ?? 'bog').flies;
+    // Olmaxon uchmaydi: joyida quvnoq sakraydi va bir aylanadi
+    const hops: Keyframe[] = [0, -46, 0, -70, 0, -34, 0].map((y, i) => ({
+      transform: `translate(0, ${((y / w) * 100).toFixed(0)}%) rotate(${i < 3 ? 0 : 360}deg)`,
+      easing: i % 2 ? 'ease-in' : 'ease-out',
+    }));
     const a = run(
       fly,
-      [
-        { transform: 'none', opacity: 1 },
-        { transform: go(s * 40, -46, 1.1), opacity: 1, offset: 0.2 },
-        { transform: go(out, -120, 1.25), opacity: 1, offset: 0.46 },
-        { transform: go(out, -120, 1.25), opacity: 0, offset: 0.48 },
-        { transform: go(from, -110, 0.8), opacity: 0, offset: 0.5 },
-        { transform: go(from, -110, 0.8), opacity: 1, offset: 0.52 },
-        { transform: go(s * -30, -40, 0.95), opacity: 1, offset: 0.86 },
-        { transform: 'none', opacity: 1 },
-      ],
-      { duration: ms, easing: 'linear' },
+      !flies
+        ? hops
+        : [
+            { transform: 'none', opacity: 1 },
+            { transform: go(s * 40, -46, 1.1), opacity: 1, offset: 0.2 },
+            { transform: go(out, -120, 1.25), opacity: 1, offset: 0.46 },
+            { transform: go(out, -120, 1.25), opacity: 0, offset: 0.48 },
+            { transform: go(from, -110, 0.8), opacity: 0, offset: 0.5 },
+            { transform: go(from, -110, 0.8), opacity: 1, offset: 0.52 },
+            { transform: go(s * -30, -40, 0.95), opacity: 1, offset: 0.86 },
+            { transform: 'none', opacity: 1 },
+          ],
+      { duration: flies ? ms : 1800, easing: 'linear' },
     );
     void finished(a).then(() => {
       if (scope.disposed) return;

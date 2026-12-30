@@ -16,6 +16,7 @@ test.describe('Hayvonlar — Tanişuv', () => {
   test('menyuda karta; Tanişuv ajralib turadi, oçilgaç töxtaydi', async ({ page }, info) => {
     await start(page);
     await page.getByTestId('age-3-4').click();
+    await page.getByTestId('look-bog').click();
     await expect(page.getByTestId('game-hayvonlar')).toBeVisible();
     await expectBigButtons(page);
     await expectNoOverflow(page);

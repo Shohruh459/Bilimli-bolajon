@@ -7,7 +7,7 @@ import { getNihol, getStarsTotal } from '../../engine/storage';
 import { sayAll } from '../../engine/voice';
 import { findGame } from '../../games/registry';
 import { h, svg } from '../../ui/dom';
-import { DROP, gardenScene, PLACE_ART, plantIcon, STAR, STORK } from '../../ui/garden-art';
+import { DROP, gardenScene, guide, PLACE_ART, plantIcon, STAR } from '../../ui/garden-art';
 import { gate, parentGateButton } from '../../ui/parent-gate';
 import { put, scenePage } from '../../ui/scene';
 import type { ScreenCtx } from '../screen';
@@ -66,7 +66,7 @@ export function gardenScreen({ root, scope, app }: ScreenCtx, age: AgeId, greet 
   if (next.place) {
     const [x, y] = next.place.guide;
     const flip = next.place.x < x;
-    const stork = h('div', { class: `stork moves${flip ? ' is-flip' : ''}` }, svg(STORK));
+    const stork = h('div', { class: `stork moves${flip ? ' is-flip' : ''}` }, svg(guide()));
     stork.dataset.testid = 'guide';
     stork.dataset.to = next.place.game;
     stage.append(put(stork, x, y, 66));
@@ -97,12 +97,26 @@ export function gardenScreen({ root, scope, app }: ScreenCtx, age: AgeId, greet 
     sfx.tap();
     app.go({ name: 'nihol' });
   });
+  const look = h(
+    'button',
+    {
+      type: 'button',
+      class: 'btn btn--icon look-btn',
+      'data-testid': 'to-look',
+      'aria-label': 'Körinişni almaştiriş',
+    },
+    svg(guide()),
+  );
+  scope.on(look, 'click', () => {
+    sfx.tap();
+    app.go({ name: 'look' });
+  });
   const settings = parentGateButton(scope, () => {
     gate.pass();
     app.go({ name: 'settings' });
   });
 
-  page.append(h('header', { class: 'scene__bar' }, nihol, settings));
+  page.append(h('header', { class: 'scene__bar' }, nihol, look, settings));
   root.append(page);
   void sayAll(greet ? ['start.salom', 'menu.tanla'] : ['menu.tanla']);
 }

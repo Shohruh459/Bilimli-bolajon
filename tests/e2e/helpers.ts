@@ -52,7 +52,7 @@ export async function expectNoOverflow(page: Page): Promise<void> {
 export async function seedAge(page: Page, age: string): Promise<void> {
   await page.addInitScript((a) => {
     if (!localStorage.getItem('ilmli:v1:settings'))
-      localStorage.setItem('ilmli:v1:settings', JSON.stringify({ age: a }));
+      localStorage.setItem('ilmli:v1:settings', JSON.stringify({ age: a, look: 'bog' }));
   }, age);
 }
 

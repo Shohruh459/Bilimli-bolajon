@@ -1,6 +1,7 @@
+import { DEFAULT_LOOK, findLook } from '../../content/looks';
 import { APP_TITLE } from '../../content/ui';
 import { anim } from '../../engine/animate';
-import { getFlag, setFlag } from '../../engine/storage';
+import { getFlag, getLook, setFlag } from '../../engine/storage';
 import { h, svg } from '../../ui/dom';
 import { ICONS } from '../../ui/icons';
 import { put, scenePage } from '../../ui/scene';
@@ -19,12 +20,13 @@ export function startScreen(
   { root, scope }: ScreenCtx,
   onStart: (leave: Promise<void>) => void,
 ): void {
+  const look = findLook(getLook() ?? DEFAULT_LOOK);
   const { page, stage } = scenePage('start', 'start-screen');
   const btn = put(
     h(
       'button',
       { type: 'button', class: 'btn btn--sun btn--start', 'data-testid': 'start' },
-      h('span', null, 'Boğga kir'),
+      h('span', null, look.enter),
       svg(ICONS.play),
     ),
     36,
@@ -35,7 +37,7 @@ export function startScreen(
   const letters = [...APP_TITLE].map((c) => h('span', { 'aria-hidden': true }, c));
   const title = h('h1', { class: 'start__title', 'aria-label': APP_TITLE }, ...letters);
   page.dataset.film = 'on';
-  const film = kirishFilm(scope, title, btn, () => {
+  const film = kirishFilm(scope, look.flies, title, btn, () => {
     page.dataset.film = 'off';
     setFlag(SEEN);
     const stork = stage.querySelector('.stork');

@@ -5,6 +5,7 @@ export type Route =
   | { name: 'age'; age: AgeId }
   | { name: 'game'; id: string; level?: number; mode?: string }
   | { name: 'nihol' }
+  | { name: 'look' }
   | { name: 'settings' };
 
 /** Hash router: GitHub Pages'da har qanday URL index.html ga tushadi, 404 yo'q. */
@@ -20,6 +21,7 @@ export function parseHash(hash: string): Route {
     return { name: 'game', id: arg };
   }
   if (head === 'nihol') return { name: 'nihol' };
+  if (head === 'korinish') return { name: 'look' };
   if (head === 'sozlamalar') return { name: 'settings' };
   return { name: 'home' };
 }
@@ -35,6 +37,8 @@ export function routeHash(r: Route): string {
       return r.mode ? `#/oyin/${r.id}/${r.mode}` : `#/oyin/${r.id}`;
     case 'nihol':
       return '#/nihol';
+    case 'look':
+      return '#/korinish';
     case 'settings':
       return '#/sozlamalar';
   }
