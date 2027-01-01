@@ -1,0 +1,105 @@
+/* Raundli o'yinlar qobig'i (engine/round-shell.ts) */
+.rs-dots {
+  display: flex;
+  gap: 5px;
+}
+
+.rs-dots .dot {
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  background: var(--c-line);
+}
+
+.rs-dots .dot.is-done {
+  background: var(--c-sun);
+}
+
+.rs-dots .dot.is-now {
+  background: var(--c-coral);
+}
+
+.rs-body {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap);
+}
+
+/* Kvadrat maydon: enidan ham, bo'yidan ham chiqmaydi */
+.rs-square {
+  width: min(100%, 340px);
+  aspect-ratio: 1;
+}
+
+/* Maysazor: o'yin narsalari havoda turgandek ko'rinmasin */
+.rs-lawn {
+  padding: 10px;
+  background: linear-gradient(#cdebb0, #9fd487);
+  border-radius: var(--radius-lg);
+}
+
+/* Javob kartalari */
+.rs-options {
+  flex: none;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(var(--tap-min), 150px));
+  justify-content: center;
+  gap: var(--gap);
+  padding-bottom: 8px;
+}
+
+.rs-option {
+  width: 100%;
+  height: 112px;
+  padding: 6px;
+}
+
+.rs-option .art,
+.rs-option .art svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.rs-option.is-correct {
+  --btn-bg: #e9f8eb;
+  --btn-edge: var(--c-grass);
+  outline: 5px solid var(--c-grass);
+  outline-offset: -5px;
+}
+
+.rs-option.is-dim {
+  opacity: 0.35;
+  transition: opacity 250ms ease;
+}
+
+/* Yotiq past ekran: maydon chapda, javoblar o'ngda */
+@media (orientation: landscape) and (max-height: 520px) {
+  /* #app 480px bilan chegaralangan — yotiq ekranda yonma-yon joylashuvga kenglik kerak */
+  .rs {
+    --w: min(100vw - 2 * var(--pad), 760px);
+    width: var(--w);
+    margin-left: calc(50% - var(--w) / 2);
+  }
+
+  .rs-lawn {
+    padding: 4px 10px;
+  }
+
+  .rs-body.is-split {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .rs-body.is-split > :first-child {
+    flex: 1;
+    align-self: stretch;
+    min-width: 0;
+  }
+
+  .rs-square {
+    width: calc(100vh - 156px);
+  }
+}

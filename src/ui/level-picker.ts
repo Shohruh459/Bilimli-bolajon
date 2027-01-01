@@ -43,7 +43,7 @@ export interface PickerOptions {
   readonly title: string;
   readonly testId: string;
   readonly levels: readonly PickerLevel[];
-  readonly extra?: PickerExtra;
+  readonly extras?: readonly PickerExtra[];
   onPlay(level: number): void;
   onBack(): void;
 }
@@ -117,8 +117,8 @@ export function showLevelPicker(root: HTMLElement, scope: Scope, o: PickerOption
 
   // 4+ daraja: kartalar ixchamroq, qo'shimcha karta (Alifbo) yuqori panelga — 360×640 ga sig'adi.
   const many = o.levels.length >= 4;
-  const extra = o.extra ? extraCard(scope, o.extra, many) : null;
-  if (extra && !many) list.prepend(extra);
+  const extras = (o.extras ?? []).map((x) => extraCard(scope, x, many));
+  if (!many && extras.length) list.prepend(h('div', { class: 'lp-extras' }, ...extras));
 
   root.append(
     h(
@@ -132,7 +132,7 @@ export function showLevelPicker(root: HTMLElement, scope: Scope, o: PickerOption
         back,
         // Uzun nom ("Hayvonlar") 360px ekranda tugmalar orasiga sig'sin.
         h('h1', { class: `screen-title${o.title.length >= 8 ? ' is-long' : ''}` }, o.title),
-        many ? extra : null,
+        many ? (extras[0] ?? null) : null,
       ),
       list,
     ),

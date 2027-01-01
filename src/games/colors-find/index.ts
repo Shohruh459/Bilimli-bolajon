@@ -6,6 +6,8 @@ import { COLOR_LEVELS, LEARN_COLORS, type ColorId } from '../../content/colors';
 import type { FindCategory } from '../../engine/find-game';
 import { createFindGame } from '../../engine/find-game';
 import { ITEM_ART } from './art';
+import { plantGame, PLANT_ICON } from '../plant/index';
+import { MODE, SEEN } from '../plant/logic';
 import { GAME_ID, ITEMS } from './logic';
 
 const NAVY = '#1E2A47';
@@ -39,4 +41,8 @@ export default createFindGame({
   art: ITEM_ART,
   // 0-bosqichdagi eski "ranglar" yulduzlari 1-darajaga hisoblanadi.
   legacyStars: true,
+  extras: [
+    { title: 'Gul ekiş', testId: 'extra-gul', icon: PLANT_ICON, mode: MODE, seenFlag: SEEN },
+  ],
+  modes: { [MODE]: plantGame },
 });

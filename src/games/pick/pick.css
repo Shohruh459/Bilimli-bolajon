@@ -83,3 +83,8 @@
 .pk-fruit.is-picked {
   pointer-events: none;
 }
+
+/* Xom o'rik kichikroq: rang ajratolmaydigan bola ham farqlasin (tugma maydoni o'zgarmaydi) */
+.pk-fruit:not(.is-ripe) svg {
+  transform: scale(0.68);
+}
