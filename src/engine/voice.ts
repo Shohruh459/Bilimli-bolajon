@@ -55,15 +55,26 @@ function loadBuffer(key: string): Promise<AudioBuffer | null> {
   return url ? loadUrl(url) : Promise.resolve(null);
 }
 
+/** Saqlangan nusxa yoki internet. Telegram ichida (iPhone) SW bo'lmasligi mumkin — keshga o'zi qaraydi. */
+async function olib(url: string): Promise<Response> {
+  const saqlangan = 'caches' in window ? await caches.match(url).catch(() => undefined) : undefined;
+  const r = saqlangan ?? (await fetch(url));
+  if (!r.ok) throw new Error(String(r.status));
+  return r;
+}
+
 function loadUrl(url: string): Promise<AudioBuffer | null> {
   const ctx = getAudioContext();
   if (!ctx) return Promise.resolve(null);
   let p = buffers.get(url);
   if (!p) {
-    p = fetch(url)
+    p = olib(url)
       .then((r) => r.arrayBuffer())
       .then((data) => ctx.decodeAudioData(data))
-      .catch(() => null);
+      .catch(() => {
+        buffers.delete(url); // internet uzilgan bo'lsa keyingi safar yana urinadi
+        return null;
+      });
     buffers.set(url, p);
   }
   return p;

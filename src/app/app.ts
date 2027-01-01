@@ -10,6 +10,7 @@ import { sfx } from '../engine/sfx';
 import { due, tick, TICK_MS } from '../engine/rest';
 import { getAge, getBolalar, getLook, getRest, getSettings, setRest } from '../engine/storage';
 import { stopVoice } from '../engine/voice';
+import type { AgeId } from '../content/ages';
 import { parseHash, routeHash, type Route } from './router';
 import { DEFAULT_LOOK } from '../content/looks';
 import type { AppApi, ScreenCtx } from './screen';
@@ -19,6 +20,8 @@ import { gardenScreen } from './screens/garden';
 import { startScreen } from './screens/start';
 
 let started = false;
+/** Shu yoshning rasm va ovozlari tayyor (yoki kutilmagan) — bog' darrov ochiladi */
+const tayyor = new Set<AgeId>();
 /** Start'dan keyingi birinchi ekran salomlashadi. */
 let greet = false;
 
@@ -42,6 +45,17 @@ const kim = (ctx: ScreenCtx, hello: boolean): void =>
 
 export function createApp(root: HTMLElement): AppApi {
   let scope: Scope | null = null;
+
+  /** Bog'ga birinchi kirishda rasm va ovozlar foizi bilan yuklanadi (screens/tayyorlash.ts). */
+  const bog = (ctx: ScreenCtx, age: AgeId, hello: boolean): void => {
+    if (tayyor.has(age)) return gardenScreen(ctx, age, hello);
+    later(ctx, import('./screens/tayyorlash'), (m) =>
+      m.tayyorlash(ctx, age, () => {
+        tayyor.add(age);
+        gardenScreen(ctx, age, hello);
+      }),
+    );
+  };
 
   const app: AppApi = {
     go(route: Route) {
@@ -100,9 +114,9 @@ export function createApp(root: HTMLElement): AppApi {
     switch (route.name) {
       case 'home':
         if (!age) return chooseAgeScreen(ctx, hello);
-        return getLook() ? gardenScreen(ctx, age, hello) : chooseLook(ctx);
+        return getLook() ? bog(ctx, age, hello) : chooseLook(ctx);
       case 'age':
-        return getLook() ? gardenScreen(ctx, route.age, hello) : chooseLook(ctx);
+        return getLook() ? bog(ctx, route.age, hello) : chooseLook(ctx);
       case 'look':
         return chooseLook(ctx);
       case 'nihol':
@@ -119,6 +133,9 @@ export function createApp(root: HTMLElement): AppApi {
     if (started && document.visibilityState === 'visible') setRest(tick(getRest(), Date.now()));
   }, TICK_MS);
   window.addEventListener('hashchange', render);
+  // Film ketayotganda ovozlar yuklana boshlaydi
+  const yosh = getAge();
+  if (yosh) void import('../engine/offline').then((m) => m.saveInBackground(yosh));
   render();
   return app;
 }

@@ -51,16 +51,28 @@ export async function saveVoices(
   return ok;
 }
 
+export interface Yuklash {
+  done: number;
+  total: number;
+  /** Hammasi saqlandi, internet uzildi yoki qurilma saqlay olmaydi — kutishga hojat yo'q */
+  tugadi: boolean;
+}
+
 let running = '';
-/** Bog' ochilganda, orqa fonda: shu yosh (yoki ota-ona tanlagan bo'lsa — hamma yosh) ovozlari. */
-export function saveInBackground(age: AgeId): void {
+let holat: Yuklash = { done: 0, total: 0, tugadi: true };
+/** Orqa fonda: shu yosh (yoki ota-ona tanlagan bo'lsa — hamma yosh) ovozlari. Holati jonli yangilanadi. */
+export function saveInBackground(age: AgeId): Yuklash {
   const ages = getFlag(ALL_FLAG) ? AGES.map((a) => a.id) : [age];
   const id = ages.join();
-  if (running === id) return;
+  if (running === id) return holat;
   running = id;
-  void saveVoices(ages)
+  const h: Yuklash = { done: 0, total: 0, tugadi: !canSave() };
+  holat = h;
+  void saveVoices(ages, (done, total) => Object.assign(h, { done, total }))
     .catch(() => false)
     .then((ok) => {
+      h.tugadi = true;
       if (!ok && running === id) running = '';
     });
+  return h;
 }
