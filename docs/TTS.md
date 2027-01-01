@@ -17,6 +17,7 @@ pip install gapiring "tokenizers<0.23" soundfile              # 1-muhit
 pip install torch transformers                                # 2-muhit (tekshiruv; tokenizers versiyasi boshqa)
 npm run tts:reja                                              # qaysi iboralar kerak: .tts-work/reja.json
 python3 scripts/gen_gapiring.py --out .tts-work/yangi         # ovoz yozish, ilovaga hali tegmaydi
+python3 scripts/ovoz_tekshir.py --dum .tts-work/yangi         # so'zdan keyingi ortiqcha tovushni ("kulgi") kesadi
 python3 scripts/ovoz_tekshir.py .tts-work/yangi               # nutqni tanib, matn bilan solishtiradi
 python3 scripts/gen_gapiring.py --ilovaga .tts-work/yangi     # ilovaga ko'chirish + manifest
 npm run ovozlar                                               # docs/OVOZLAR.md

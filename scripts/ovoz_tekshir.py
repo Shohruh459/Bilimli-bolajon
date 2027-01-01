@@ -3,6 +3,7 @@
 
   python3 scripts/ovoz_tekshir.py PAPKA [kalit ...]     # PAPKA/tekshiruv.json + eng yomonlari
   python3 scripts/ovoz_tekshir.py --tanla VARIANT PAPKA # VARIANT/<kalit>~<n>.mp3 dan eng tozasini PAPKA ga qo'yadi
+  python3 scripts/ovoz_tekshir.py --dum PAPKA [kalit ...] # oxirgi so'zdan keyingi ortiqcha tovushni ("kulgi") kesadi
 
 O'rnatish: pip install torch transformers. Model: lucio/xls-r-uzbek-cv8 (Apache-2.0), faqat tekshiruv vositasi.
 Model o'zi ham xato qiladi: katta son — albatta yomon degani emas, lekin shu iboralarni quloq bilan eshitish kerak.
@@ -38,6 +39,15 @@ class Eshit:
         self.fe = Wav2Vec2FeatureExtractor.from_pretrained(M)
         self.m = Wav2Vec2ForCTC.from_pretrained(M).eval()
 
+    def oxirgi_harf(self, x):
+        """Oxirgi eshitilgan harf vaqti, soniya."""
+        x = np.concatenate([np.zeros(4800, np.float32), x, np.zeros(4800, np.float32)])
+        with torch.no_grad():
+            ids = self.m(**self.fe(x, sampling_rate=16000, return_tensors="pt")).logits[0].argmax(-1).numpy()
+        bosh = (self.tok.pad_token_id, self.tok.convert_tokens_to_ids("|"))
+        harf = [i for i, v in enumerate(ids) if v not in bosh]
+        return max(0.0, (harf[-1] + 1) * len(x) / len(ids) / 16000 - 0.3) if harf else len(x) / 16000
+
     def __call__(self, f, key):
         cmd = ["ffmpeg", "-v", "error", "-i", str(f), "-af", "adelay=300,apad=pad_dur=0.3", "-ar", "16000", "-ac", "1", "-f", "f32le", "-"]
         x = np.frombuffer(subprocess.run(cmd, capture_output=True, check=True).stdout, np.float32)
@@ -47,9 +57,37 @@ class Eshit:
         return round(farq(toza(SAY[key]), toza(matn)), 2), len(x) / 16000, matn
 
 
+def dum_kes(eshit, f):
+    """Oxirgi so'zdan keyin uzun jimlik va yana tovush bo'lsa, jimlikdan kesadi. Kesilgan soniya yoki 0."""
+    cmd = ["ffmpeg", "-v", "error", "-i", str(f), "-ar", "16000", "-ac", "1", "-f", "f32le", "-"]
+    x = np.frombuffer(subprocess.run(cmd, capture_output=True, check=True).stdout, np.float32)
+    kadr = x[: len(x) // 160 * 160].reshape(-1, 160)  # 10 ms
+    kuch = np.sqrt((kadr**2).mean(1))
+    jim = kuch < np.percentile(kuch, 95) * 0.05
+    oxir = int(eshit.oxirgi_harf(x) * 100)
+    i = max(oxir - 8, 0)  # «top» dagi p portlashi uzun jimlikdan oldin keladi, unga tegilmaydi
+    while i < len(jim) and not (jim[i] and jim[i : i + 25].all() and i + 25 <= len(jim)):
+        i += 1
+    if i >= len(jim) or jim[i:].all():
+        return 0
+    t = (i + 4) / 100
+    y = f.with_suffix(".tmp.mp3")
+    af = f"atrim=0:{t:.3f},afade=t=out:st={t - 0.03:.3f}:d=0.03,loudnorm=I=-16:TP=-1.5:LRA=11"
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(f), "-af", af, "-ac", "1", "-ar", "44100", "-c:a",
+                    "libmp3lame", "-b:a", "64k", "-map_metadata", "-1", str(y)], check=True)
+    y.replace(f)
+    return round(len(x) / 16000 - t, 2)
+
+
 def main():
     arg = sys.argv[1:]
     eshit = Eshit()
+    if arg[0] == "--dum":
+        d = pathlib.Path(arg[1])
+        for f in [d / f"{k}.mp3" for k in arg[2:]] or sorted(d.glob("*.mp3")):
+            if kes := dum_kes(eshit, f):
+                print("kesildi", f.stem, kes, flush=True)
+        return
     if arg[0] == "--tanla":
         var, dst = map(pathlib.Path, arg[1:3])
         guruh = {}

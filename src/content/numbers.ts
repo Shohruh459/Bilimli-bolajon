@@ -10,7 +10,7 @@ export interface LearnNumber {
   readonly done: PhraseKey;
 }
 
-const SPOKEN = ['bir', 'ikki', 'uç', 'tört', 'beş', 'olti', 'yetti', 'sakkiz', 'toqqiz', 'ön'];
+const SPOKEN = ['bir', 'ikki', 'uç', 'tört', 'beş', 'olti', 'yetti', 'sakkiz', 'töqqiz', 'ön'];
 
 export const NUMBERS: readonly LearnNumber[] = SPOKEN.map((w, i) => ({
   id: `n${i + 1}`,
