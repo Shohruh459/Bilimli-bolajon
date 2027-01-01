@@ -10,6 +10,7 @@ import { celebrate, encourage } from '../../engine/feedback';
 import { HINT_AFTER } from '../../engine/find-logic';
 import { createLevelGame } from '../../engine/level-game';
 import { sfx } from '../../engine/sfx';
+import { addJavob } from '../../engine/storage';
 import { preloadVoice, say, sayAll } from '../../engine/voice';
 import { iconButton } from '../../ui/button';
 import { h, svg } from '../../ui/dom';
@@ -106,6 +107,7 @@ export default createLevelGame({
       face: HTMLElement,
     ): Promise<void> {
       if (locked || btn.classList.contains('is-busy')) return;
+      if (!wrong) addJavob(GAME_ID, r.half ? 'yarim' : 'butun', timeId(t) === r.id);
       if (timeId(t) === r.id) {
         locked = true;
         btn.classList.add('is-correct');

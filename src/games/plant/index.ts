@@ -11,7 +11,7 @@ import { celebrate, encourage } from '../../engine/feedback';
 import { HINT_AFTER } from '../../engine/find-logic';
 import type { GameApi } from '../../engine/game';
 import { roundShell } from '../../engine/round-shell';
-import { setFlag } from '../../engine/storage';
+import { addJavob, setFlag } from '../../engine/storage';
 import { preloadVoice, say } from '../../engine/voice';
 import { h, svg } from '../../ui/dom';
 import { image, nomla } from '../../ui/rasm';
@@ -92,6 +92,7 @@ export async function plantGame(api: GameApi): Promise<void> {
     face: HTMLElement,
   ): Promise<void> {
     if (locked || btn.classList.contains('is-busy')) return;
+    if (!wrong) addJavob('ranglar', r.target, c);
     if (c !== r.target) {
       wrong++;
       btn.classList.add('is-busy');

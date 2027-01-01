@@ -9,6 +9,7 @@ import { HINT_AFTER } from '../../engine/find-logic';
 import { celebrate, encourage } from '../../engine/feedback';
 import { createLevelGame } from '../../engine/level-game';
 import { sfx } from '../../engine/sfx';
+import { addJavob } from '../../engine/storage';
 import { say, sayAll } from '../../engine/voice';
 import { iconButton } from '../../ui/button';
 import { h, svg } from '../../ui/dom';
@@ -89,6 +90,7 @@ export default createLevelGame({
 
     async function choose(r: SeqRound, e: Elem, btn: HTMLElement, art: HTMLElement): Promise<void> {
       if (locked || btn.classList.contains('is-busy')) return;
+      if (!wrong) addJavob(GAME_ID, r.kind, e.id === r.answer.id);
       if (e.id === r.answer.id) {
         locked = true;
         btn.classList.add('is-correct');

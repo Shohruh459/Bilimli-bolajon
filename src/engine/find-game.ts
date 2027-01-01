@@ -28,7 +28,7 @@ import {
 import type { GameApi, GameFactory } from './game';
 import { isUnlocked, levelStarKey, readLevelStars, starsNeeded, unlocksNext } from './levels';
 import { sfx } from './sfx';
-import { getFlag } from './storage';
+import { addJavob, getFlag } from './storage';
 import { preloadVoice, say, sayAll } from './voice';
 
 export interface FindCategory {
@@ -264,6 +264,7 @@ export function createFindGame<C extends string, A extends string>(
       art: Element,
     ): Promise<void> {
       if (locked || btn.classList.contains('is-busy')) return;
+      if (!wrong) addJavob(cfg.gameId, r.target, item.cat);
 
       if (isCorrect(r, item)) {
         locked = true;

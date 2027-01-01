@@ -435,3 +435,10 @@ Pipe (`| grep`, `| tail`) ishlatilsa, exit kodi pipe'ning oxirgi buyrug'iniki bo
     Shakl namunasi — "Yozuv daftari II qism" (Azizova, Uvarova, 2024), 58-bet; yo'llarni o'zimiz chizganmiz.
   - Nihol, dam va ota-ona ekranlari lazy.
   - Koinot/O'rmon ko'rinishlariga moslandi; 42 ta yangi ibora Gapiring v2 ovozida qayta yozildi.
+- **0.25.0 — bola holati (ota-ona ekrani), 2027-01-01**
+  - Raunddagi **birinchi** javob yoziladi: `addJavob(o'yin, mavzu, tanlagani)` → `engine/bilim.ts` (sof), holat
+    `bilim` kaliti (har bolaniki alohida, faqat qurilmada). Har mavzudan oxirgi 10 ta, kunlik hisob 14 kun.
+  - Biladi ≥ 80%, Örganyapti ≥ 55%, pasti — Yordam kerak; 8 tadan kam javobda xulosa yo'q. Bolaga ko'rsatilmaydi.
+  - **Yangi o'yin/mavzu qo'shilsa**: `addJavob` chaqirilsin va `app/screens/holat-matni.ts` ga nomi + uy mashqi
+    (test tekshiradi). Yozish, chizish, xotira — `MASHQ`, baholanmaydi.
+  - Keyingi qism (egasi ma'qullagan reja): "Yulduzli sinov" va 5, 6–7 yoshda yopiq joylar; 3–4 yoshda hech narsa yopilmaydi.
