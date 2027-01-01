@@ -456,4 +456,4 @@ Pipe (`| grep`, `| tail`) ishlatilsa, exit kodi pipe'ning oxirgi buyrug'iniki bo
     bo'lsa ekran chiqmaydi. Yangi versiyaga o'tganda "Yangi versiya oçilmoqda".
   - Ovoz avval `ovoz` keshidan olinadi (Telegram ichida SW bo'lmasligi mumkin); yuklanmagan ovoz keyin yana urinadi.
   - Harf kartasida katta + kichik harf bitta markazlangan yozuv: D, M, Ö kesilmaydi.
-  - `harflar.top.e` "A" deb eshitilar edi — yangisi egasi tanlagach qo'yiladi. Qisqa iborada bitta unli ASR bilan tekshirilsin.
+  - `harflar.top.e` "A" deb eshitilar edi; e, v, f yangilandi (egasi tanladi). Qisqa iborada bitta unli ASR bilan tekshirilsin.
