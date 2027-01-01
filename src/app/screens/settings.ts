@@ -183,6 +183,11 @@ export async function settingsScreen({ root, scope, app }: ScreenCtx): Promise<v
           'Vaqt tugasa, ilova dam olişni aytadi. Öyin yarmida uzilmaydi; siz 3 soniya bosib davom ettira olasiz.',
         ),
         soundBtn,
+        h(
+          'p',
+          { class: 'settings__hint' },
+          'Ovoz eşitilmasa: telefon ovozini balandlating va tovuşsiz (tixo) rejimni öçiring.',
+        ),
         canSave() ? saveBtn : null,
         resetBtn,
         YORDAM_KARTA && yordam(scope, YORDAM_KARTA),

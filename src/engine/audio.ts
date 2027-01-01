@@ -33,6 +33,15 @@ function contextCtor(): AudioContextCtor | undefined {
   return w.AudioContext ?? w.webkitAudioContext;
 }
 
+/**
+ * iPhone "tixo" tugmasi Web Audio'ni jim qiladi va buni sahifaga bildirmaydi. `playback` turi bilan
+ * (iOS 16.4+) ovoz video pleyerdagidek eshitiladi; ovozni ilovaning o'zidagi tugma o'chiradi.
+ */
+function ignoreSilentSwitch(): void {
+  const { audioSession } = navigator as Navigator & { audioSession?: { type: string } };
+  if (audioSession) audioSession.type = 'playback';
+}
+
 /** Foydalanuvchi bosishi ichida chaqiring. Qaytaradi: ovoz ishlayaptimi. */
 export function unlockAudio(): Promise<boolean> {
   const Ctor = contextCtor();
@@ -41,6 +50,7 @@ export function unlockAudio(): Promise<boolean> {
     return Promise.resolve(false);
   }
   if (!ctx) {
+    ignoreSilentSwitch();
     ctx = new Ctor({ latencyHint: 'interactive' });
     master = ctx.createGain();
     master.gain.value = getSettings().sound ? 1 : 0;

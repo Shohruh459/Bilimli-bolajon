@@ -246,3 +246,14 @@ test.describe('Ota-ona darvozasi', () => {
     await expect(page.getByTestId('settings')).toHaveCount(0);
   });
 });
+
+test('iPhone tixo rejimi: audio seansi "playback" böladi', async ({ page }) => {
+  await page.addInitScript(() =>
+    Object.defineProperty(navigator, 'audioSession', { value: { type: 'auto' } }),
+  );
+  await start(page);
+  const type = await page.evaluate(
+    () => (navigator as Navigator & { audioSession?: { type: string } }).audioSession?.type,
+  );
+  expect(type).toBe('playback');
+});
