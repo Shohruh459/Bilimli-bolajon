@@ -22,6 +22,7 @@ import { topBar } from '../../ui/topbar';
 import type { ScreenCtx } from '../screen';
 import { YORDAM_KARTA } from '../../content/yordam';
 import { bolalar } from './bolalar';
+import { ekranga } from './ekranga';
 import { natijalar } from './natijalar';
 import { videolar, yordam } from './ota-ona';
 
@@ -173,6 +174,7 @@ export async function settingsScreen({ root, scope, app }: ScreenCtx): Promise<v
         { class: 'settings__list', 'data-scroll': '' },
         bolalar(scope, () => app.rerender()),
         results,
+        ekranga(scope),
         videolar(scope),
         ageRow,
         h('h2', { class: 'settings__h' }, 'Dam oliş eslatmasi'),

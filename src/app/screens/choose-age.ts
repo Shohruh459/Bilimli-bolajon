@@ -5,6 +5,7 @@ import { updateSettings } from '../../engine/storage';
 import { say } from '../../engine/voice';
 import { h, svg } from '../../ui/dom';
 import { plantIcon } from '../../ui/garden-art';
+import { telegramda } from '../../engine/telegram';
 import type { ScreenCtx } from '../screen';
 
 /** Bola yoshi ulg'aygan sari nihol ham ulg'ayadi. */
@@ -36,7 +37,9 @@ export function chooseAgeScreen({ root, scope, app }: ScreenCtx, greet = false):
       h(
         'p',
         { class: 'choose-age__note' },
-        'Kattalar uçun: bir marta tanlanadi, keyin Sozlamalarda özgartirsa böladi.',
+        telegramda()
+          ? 'Kattalar uçun: doimiy öynaş uçun ilovani telefon ekraniga qöşing. Yöriqnoma ota-ona sahifasida.'
+          : 'Kattalar uçun: bir marta tanlanadi, keyin Sozlamalarda özgartirsa böladi.',
       ),
     ),
   );
