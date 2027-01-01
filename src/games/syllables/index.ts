@@ -11,6 +11,7 @@ import { celebrate, encourage } from '../../engine/feedback';
 import { HINT_AFTER } from '../../engine/find-logic';
 import { createLevelGame } from '../../engine/level-game';
 import { sfx } from '../../engine/sfx';
+import { addJavob } from '../../engine/storage';
 import { preloadVoice, say, sayAll } from '../../engine/voice';
 import { iconButton } from '../../ui/button';
 import { h, svg } from '../../ui/dom';
@@ -38,6 +39,8 @@ export default createLevelGame({
     const ask = level.mode === 'top' ? 'oqish.top' : 'oqish.yasa';
     let index = 0;
     let wrong = 0;
+    /** Shu so'zda adashdimi (bo'g'inlar orasida `wrong` noldan boshlanadi) */
+    let xato = false;
     let next = 0; // navbatdagi bo'g'in
     let locked = true;
 
@@ -73,6 +76,7 @@ export default createLevelGame({
     function show(r: ReadRound): void {
       confetti().clear();
       wrong = 0;
+      xato = false;
       next = 0;
       stage.dataset.target = r.word.id;
       stage.dataset.parts = r.word.parts.join('-');
@@ -89,6 +93,7 @@ export default createLevelGame({
 
     async function solved(r: ReadRound, art: Element): Promise<void> {
       locked = true;
+      if (!xato) addJavob(GAME_ID, level.mode, true);
       await celebrate(art, [r.word.voice]);
       if (scope.disposed) return;
       index++;
@@ -105,6 +110,8 @@ export default createLevelGame({
       right: () => Element | null,
     ) {
       wrong++;
+      if (!xato) addJavob(GAME_ID, level.mode, false);
+      xato = true;
       btn.classList.add('is-busy');
       await encourage(art);
       btn.classList.remove('is-busy');

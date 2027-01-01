@@ -4,6 +4,7 @@
  */
 import { isAgeId, type AgeId } from '../content/ages';
 import { isLookId, type LookId } from '../content/looks';
+import { BOSH, osish, qosh, type Bilim, type Javob, type Mavzular } from './bilim';
 import { FRESH, type RestState } from './rest';
 import { pour, type NiholState } from './nihol';
 
@@ -59,7 +60,7 @@ export interface Bola {
 export const ENG_KOP_BOLA = 4;
 const ISM_UZUNLIGI = 14;
 /** Bolaga tegishli kalitlar. 1-bola eski kalitlarda qoladi — avvalgi yulduzlar yo'qolmaydi. */
-const BOLA_KALITLARI = ['settings', 'stars', 'nihol', 'kunlar', 'flags', 'dam'] as const;
+const BOLA_KALITLARI = ['settings', 'stars', 'nihol', 'kunlar', 'flags', 'dam', 'bilim'] as const;
 type BolaKaliti = (typeof BOLA_KALITLARI)[number];
 
 const bolaKaliti = (id: number, key: BolaKaliti) => (id === 1 ? key : `b${id}:${key}`);
@@ -215,6 +216,32 @@ export function resetProgress(): void {
   write(own('stars'), {});
   write(own('nihol'), {});
   write(own('kunlar'), {});
+  write(own('bilim'), BOSH);
+}
+
+// --- Bola holati (engine/bilim.ts): raunddagi birinchi javoblar ---
+function getBilim(): Bilim {
+  return { ...BOSH, ...read<Partial<Bilim>>(own('bilim'), {}) };
+}
+
+/**
+ * Raunddagi birinchi javob. `tanladi` — bosilgani (`mavzu` bilan bir xil bo'lsa — to'g'ri);
+ * nima bilan adashtirgani ahamiyatsiz o'yinlarda true/false.
+ */
+export function addJavob(oyin: string, mavzu: string, tanladi: string | boolean): void {
+  const ok = tanladi === true || tanladi === mavzu;
+  const javob: Javob = ok ? 1 : tanladi || '';
+  write(own('bilim'), qosh(getBilim(), oyin, mavzu, javob, dayKey(new Date())));
+}
+
+export const getMavzular = (oyin: string): Mavzular => getBilim().oyin[oyin] ?? {};
+
+/** Shu 7 kun oldingi 7 kundan qancha yaxshi (engine/bilim.ts → osish). */
+export function haftalikOsish(oyin: string, now: Date): number | null {
+  const kun = (ago: number) =>
+    dayKey(new Date(now.getFullYear(), now.getMonth(), now.getDate() - ago));
+  const hafta = (dan: number) => Array.from({ length: 7 }, (_, i) => kun(dan + i));
+  return osish(getBilim().kun, oyin, hafta(0), hafta(7));
 }
 
 // --- Dam olish eslatmasi (engine/rest.ts): har bolaning vaqti alohida ---

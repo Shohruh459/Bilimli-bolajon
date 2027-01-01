@@ -10,7 +10,7 @@ import { celebrate, encourage } from '../../engine/feedback';
 import { HINT_AFTER } from '../../engine/find-logic';
 import type { GameApi } from '../../engine/game';
 import { roundShell } from '../../engine/round-shell';
-import { getStars, setFlag } from '../../engine/storage';
+import { addJavob, getStars, setFlag } from '../../engine/storage';
 import { preloadVoice, say } from '../../engine/voice';
 import { h, svg } from '../../ui/dom';
 import { BOUNDS, FIGURES, optionsFor, SEEN, STAR_KEY, type Piece } from './logic';
@@ -107,6 +107,7 @@ export async function buildGame(api: GameApi): Promise<void> {
 
   async function choose(s: ShapeId, btn: HTMLElement, face: HTMLElement): Promise<void> {
     if (locked || btn.classList.contains('is-busy')) return;
+    if (!wrong) addJavob('shakllar', pieces[index]!.shape, s);
     const target = pieces[index]!.shape;
     if (s !== target) {
       wrong++;

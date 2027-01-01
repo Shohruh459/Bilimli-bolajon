@@ -11,7 +11,7 @@ import { HINT_AFTER } from '../../engine/find-logic';
 import type { GameApi } from '../../engine/game';
 import { roundShell } from '../../engine/round-shell';
 import { sfx } from '../../engine/sfx';
-import { setFlag } from '../../engine/storage';
+import { addJavob, setFlag } from '../../engine/storage';
 import { preloadVoice, say, sayAll } from '../../engine/voice';
 import { h, svg } from '../../ui/dom';
 import { image, nomla } from '../../ui/rasm';
@@ -84,6 +84,7 @@ export async function hideGame(api: GameApi): Promise<void> {
     face: HTMLElement,
   ): Promise<void> {
     if (locked || btn.classList.contains('is-found')) return;
+    if (!wrong) addJavob('hayvonlar', finds[index]!, id);
     const target = finds[index]!;
     if (id !== target) {
       wrong++;
