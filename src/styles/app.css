@@ -457,6 +457,30 @@
   font-size: var(--fs-sm);
 }
 
+.ekranga {
+  padding: 14px 16px;
+  border-radius: var(--radius);
+  background: var(--c-paper);
+  font-size: var(--fs-sm);
+}
+
+.ekranga :is(h2, h3, p, ol) {
+  margin: 0 0 8px;
+}
+
+.ekranga h2 {
+  font-size: var(--fs-md);
+}
+
+.ekranga h3 {
+  font-size: inherit;
+  font-weight: 800;
+}
+
+.ekranga .btn {
+  margin-bottom: 12px;
+}
+
 .settings__credit,
 .settings__promise {
   padding: 12px 16px;

@@ -442,3 +442,10 @@ Pipe (`| grep`, `| tail`) ishlatilsa, exit kodi pipe'ning oxirgi buyrug'iniki bo
   - **Yangi o'yin/mavzu qo'shilsa**: `addJavob` chaqirilsin va `app/screens/holat-matni.ts` ga nomi + uy mashqi
     (test tekshiradi). Yozish, chizish, xotira — `MASHQ`, baholanmaydi.
   - Keyingi qism (egasi ma'qullagan reja): "Yulduzli sinov" va 5, 6–7 yoshda yopiq joylar; 3–4 yoshda hech narsa yopilmaydi.
+
+- **0.26.0 — Telegram mini app, 2027-01-01**
+  - `engine/telegram.ts`: Telegram skripti **ulanmaydi** (CSP 'self'), buyruqlar to'g'ridan-to'g'ri yuboriladi:
+    pastga surish yopmaydi, yopishda so'raydi. `tgWebAppData` (foydalanuvchi ma'lumoti) o'qilmaydi, saqlanmaydi.
+  - `app/screens/ekranga.ts`: ota-ona ekranida "Telefon ekraniga qöşiş". Telegram, brauzer va ekrandagi ilova
+    xotirasi alohida — yulduzlar ko'chmaydi.
+  - `APP_VERSION` endi package.json bilan testda solishtiriladi.
