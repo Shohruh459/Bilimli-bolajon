@@ -1,0 +1,74 @@
+/* "Topishmoqlar" — o'yin chunk'i bilan yuklanadi */
+.tm-board {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  place-items: center;
+}
+
+.tm-text {
+  margin: 0;
+  padding: 24px 20px;
+  background: var(--c-white);
+  border-radius: var(--radius-lg);
+  box-shadow: 0 var(--edge) 0 var(--c-line);
+  font-size: clamp(1.4rem, 6.4vw, 2rem);
+  font-weight: 800;
+  line-height: 1.4;
+  text-align: center;
+}
+
+.tm-grid {
+  display: grid;
+  grid-template: repeat(2, minmax(0, 1fr)) / repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.tm-cell {
+  min-height: 0;
+  padding: 14%;
+  background: var(--c-white);
+  border-radius: var(--radius-lg);
+}
+
+.tm-cell.is-empty {
+  background: #fff7d6;
+  outline: 4px dashed var(--c-coral);
+  outline-offset: -4px;
+}
+
+.tm-cell svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.tm-four {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  grid-template: repeat(2, minmax(var(--tap-min), 230px)) / repeat(2, minmax(var(--tap-min), 230px));
+  place-content: center;
+  gap: var(--gap);
+  padding-bottom: 8px;
+}
+
+.tm-four .rs-option {
+  height: 100%;
+  min-height: 0;
+}
+
+@media (orientation: landscape) and (max-height: 520px) {
+  .tm .rs-options {
+    grid-template-columns: repeat(3, 110px);
+  }
+
+  .tm-four {
+    grid-template: minmax(0, 200px) / repeat(4, minmax(var(--tap-min), 170px));
+  }
+
+  .tm-text {
+    padding: 12px;
+    font-size: 1.25rem;
+  }
+}

@@ -21,7 +21,7 @@ export async function gameScreen(
   if (!meta) return app.go({ name: 'home' });
   const back = () =>
     level === null && mode === null
-      ? app.go({ name: 'age', age: meta.age })
+      ? app.go(meta.parent ? { name: 'game', id: meta.parent } : { name: 'age', age: meta.age })
       : app.go({ name: 'game', id });
 
   const loading = h('div', { class: 'loading', role: 'status' }, svg(guide()));
@@ -47,6 +47,7 @@ export async function gameScreen(
     exit: back,
     play: (n) => app.go({ name: 'game', id, level: n }),
     open: (m) => app.go({ name: 'game', id, mode: m }),
+    openGame: (other) => app.go({ name: 'game', id: other }),
     finish(info) {
       const stars = addStar(info?.starKey ?? meta.id);
       addWater();

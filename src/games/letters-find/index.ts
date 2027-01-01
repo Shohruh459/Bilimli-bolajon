@@ -118,12 +118,14 @@ export default createFindGame({
   items: ITEMS,
   art: LETTER_ART,
   audioAsk: true,
-  extra: {
-    title: 'Alifbo',
-    testId: 'extra-alifbo',
-    icon: ALIFBO_ICON,
-    mode: ALIFBO,
-    seenFlag: SEEN_FLAG,
-  },
+  extras: [
+    {
+      title: 'Alifbo',
+      testId: 'extra-alifbo',
+      icon: ALIFBO_ICON,
+      mode: ALIFBO,
+      seenFlag: SEEN_FLAG,
+    },
+  ],
   modes: { [ALIFBO]: alifbo },
 });

@@ -4,6 +4,7 @@
  */
 import { isAgeId, type AgeId } from '../content/ages';
 import { isLookId, type LookId } from '../content/looks';
+import { FRESH, type RestState } from './rest';
 import { pour, type NiholState } from './nihol';
 
 const PREFIX = 'ilmli:v1:';
@@ -58,7 +59,7 @@ export interface Bola {
 export const ENG_KOP_BOLA = 4;
 const ISM_UZUNLIGI = 14;
 /** Bolaga tegishli kalitlar. 1-bola eski kalitlarda qoladi — avvalgi yulduzlar yo'qolmaydi. */
-const BOLA_KALITLARI = ['settings', 'stars', 'nihol', 'kunlar', 'flags'] as const;
+const BOLA_KALITLARI = ['settings', 'stars', 'nihol', 'kunlar', 'flags', 'dam'] as const;
 type BolaKaliti = (typeof BOLA_KALITLARI)[number];
 
 const bolaKaliti = (id: number, key: BolaKaliti) => (id === 1 ? key : `b${id}:${key}`);
@@ -122,6 +123,8 @@ export interface Settings {
   age?: AgeId;
   /** Ilova ko'rinishi — bolaning o'zi tanlaydi */
   look?: LookId;
+  /** Dam olish eslatmasi, daqiqa (0 yoki yo'q — o'chirilgan) */
+  rest?: number;
 }
 
 const DEFAULT_SETTINGS: Settings = { sound: true };
@@ -212,6 +215,15 @@ export function resetProgress(): void {
   write(own('stars'), {});
   write(own('nihol'), {});
   write(own('kunlar'), {});
+}
+
+// --- Dam olish eslatmasi (engine/rest.ts): har bolaning vaqti alohida ---
+export function getRest(): RestState {
+  return { ...FRESH, ...read<Partial<RestState>>(own('dam'), {}) };
+}
+
+export function setRest(s: RestState): void {
+  write(own('dam'), s);
 }
 
 // --- Nihol: har tugatilgan o'yin — 1 ta suv ---

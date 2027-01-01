@@ -5,6 +5,8 @@
  */
 import { LEARN_SHAPES, SHAPE_EXCLUSIVE, SHAPE_LEVELS, type ShapeId } from '../../content/shapes';
 import { createFindGame, type FindCategory } from '../../engine/find-game';
+import { buildGame, BUILD_ICON } from '../build/index';
+import { MODE, SEEN } from '../build/logic';
 import { SHAPE_ART } from './art';
 import { GAME_ID, ITEMS } from './logic';
 
@@ -35,4 +37,6 @@ export default createFindGame({
   items: ITEMS,
   art: SHAPE_ART,
   exclusive: SHAPE_EXCLUSIVE,
+  extras: [{ title: 'Quramiz', testId: 'extra-qur', icon: BUILD_ICON, mode: MODE, seenFlag: SEEN }],
+  modes: { [MODE]: buildGame },
 });

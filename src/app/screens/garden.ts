@@ -19,13 +19,6 @@ export function gardenScreen({ root, scope, app }: ScreenCtx, age: AgeId, greet 
   const { page, stage } = scenePage('garden', 'garden', gardenScene(age));
   page.dataset.age = age;
 
-  if (age === '6-7') {
-    // Tebranadigan o'rik daraxti (fonda uning o'rni bo'sh)
-    const tree = put(h('div', { class: 'bog-daraxt moves' }, svg(PLACE_ART.sanash!)), 4, 200, 112);
-    stage.append(tree);
-    sway(tree);
-  }
-
   let next = { place: places[0], stars: Infinity, art: null as Element | null };
   for (const p of places) {
     const game = findGame(p.game);

@@ -16,9 +16,8 @@
 **Keyingi qadamlar (0-bosqichdan qolgan):**
 
 - [ ] Haqiqiy arzon Android telefonda sinash (FPS, ovoz unlock, o'rnatish)
-- [ ] Birinchi ovoz yozuvlari (docs/OVOZLAR.md, 30 ta)
 - [x] Vaqtinchalik sunʼiy ovoz quvuri (OmniVoice, docs/TTS.md)
-- [ ] Sunʼiy ovozni generatsiya qilish va egasi eshitib tasdiqlashi (tarmoq: `*.hf.co`, `download-r2.pytorch.org`)
+- [x] Sunʼiy ovoz barcha iboralar uchun; egasi eshitib bormoqda
 
 ## 1-bosqich — 3–4 yosh
 
@@ -43,14 +42,14 @@
 ## 3-bosqich — 6–7 yosh
 
 - [x] Husnixat: 26 ta kichik yozma harf (yozilish tartibi bilan, Ö Ğ ham), 5 daraja
-- [ ] Husnixat: bosh (katta) yozma harflar
+- [x] Husnixat: bosh (katta) yozma harflar (2024 daftar bo'yicha)
 - [ ] Husnixat: Ş Ç — rasmiy yozma shakli chiqqach (2027/28 darsliklari)
 - [ ] Husnixat: harf shakllarini egasi daftar bilan solishtirib tasdiqlaydi
 - [x] Bo'g'inlab o'qish: 26 soʻz, 3 daraja (oʻqib rasmini topish → 2 boʻgʻindan → 3 boʻgʻindan soʻz yasash)
 - [x] Qo'shish / ayirish (10 gacha): 3 daraja (5 gacha → 10 gacha → ayirish), predmetlar koʻrinib keladi/ketadi
-- [ ] Mantiqiy topishmoqlar
+- [x] Topishmoqlar: ortiqchasi → bo'sh katak → og'zaki topishmoq (11 ta)
 - [ ] Murakkab shakllar: trapetsiya, beshburchak — "Shakllarni topish" 4-darajasi yoki alohida o'yin (romb va olti burchak 3–4 yoshga koʻchirildi)
-- [ ] Soat
+- [x] Soat: 3 daraja
 
 ## 4-bosqich — Diniy bo'lim (ota-ona bilan)
 
@@ -61,16 +60,17 @@
 
 ## 5-bosqich — Ota-ona paneli
 
-- [ ] Progress (yulduzlar) ko'rinishi
-- [ ] "Dam olish vaqti" eslatmasi (vaqt limiti)
-- [ ] Ovozlarni yosh bo'yicha offline saqlash (CLAUDE.md → keshlash rejasi)
+- [x] Progress (hafta, yulduzlar, tavsiya) ko'rinishi
+- [x] "Dam olish vaqti" eslatmasi (10 / 15 / 20 daqiqa)
+- [x] Ovozlarni yosh bo'yicha offline saqlash
 
 ## "Ilm boği" — yangi dizayn (hozirgi asosiy ish)
 
 - [x] 1. Uslub, laylakcha, bog' xaritasi, nihol, yoshni ota-ona bir marta tanlaydi
-- [ ] 2. Sanash (o'rik terish) va Hayvonlar (hovlida qidirish) sahnaga → **3–5 bola bilan sinov**
-- [ ] 3. Ranglar (gul ekish), Shakllar (uy qurish), Katta-kichik
-- [ ] 4. 5 yosh o'yinlari va yetishmayotgan ovozlar (`nihol.*`, `amal.*`, chiziqlar, husnixat)
+- [x] 2. Sanash (o'rik terish) va Hayvonlar (bekinmachoq)
+- [ ] 2a. **3–5 bola bilan sinov**
+- [x] 3. Ranglar (gul ekish), Shakllar (qurish)
+- [x] 4. Yetishmayotgan ovozlar
 - [x] 5. 6–7 yosh: bo'g'inlab o'qish, qo'shish-ayirish
 - [ ] 6. Diniy bo'lim — faqat egasi tasdiqlagan matnlar bilan
 - [x] 7. Ko'rinishlar: Koinot va O'rmon (bola o'zi tanlaydi), Bog' ham qoladi
@@ -98,7 +98,7 @@
 - [ ] Maskot (quyosh) harakatlari va reaksiyalari: kutish, xursandchilik, dalda
 - [ ] Daraja tanlash ekrani: daraja ochilganda bayramona animatsiya
 - [ ] SVG rasmlarni bir uslubga keltirish (kontur qalinligi, soyalar, ko'zlar)
-- [ ] Rang kontrasti va kar-ko'rlik (color-blind) tekshiruvi
+- [x] Rang ajratolmaslik (deuteranopiya) tekshiruvi: yangi o'yinlar farqlanadi; "Ranglar" o'zi rangga asoslangan
 - [ ] Haqiqiy qurilmada ko'rib chiqish va skrinshotlar bilan tasdiqlash
 
 ## 6-bosqich — Sayqal va reliz

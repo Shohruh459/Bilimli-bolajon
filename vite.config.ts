@@ -68,8 +68,11 @@ export default defineConfig(({ command }) => ({
         ],
       },
       workbox: {
-        // Hozircha hamma narsa (ovozlar ham) precache. Keyingi reja: CLAUDE.md → "Ovozlarni keshlash".
-        globPatterns: ['**/*.{js,css,html,svg,png,webp,woff2,mp3,webmanifest}'],
+        // Ovozlar precache'da yo'q: engine/offline.ts ularni yosh bo'yicha `ovoz` keshiga oladi.
+        globPatterns: ['**/*.{js,css,html,svg,png,webp,woff2,webmanifest}'],
+        runtimeCaching: [
+          { urlPattern: /\.mp3$/, handler: 'CacheFirst', options: { cacheName: 'ovoz' } },
+        ],
         navigateFallback: 'index.html',
         cleanupOutdatedCaches: true,
         maximumFileSizeToCacheInBytes: 3 * 1024 * 1024,

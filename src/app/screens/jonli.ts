@@ -77,7 +77,7 @@ export function sway(el: Element, deg = 1.4): void {
 export const SWAYS: Readonly<Record<AgeId, string>> = {
   '3-4': 'sanash',
   '5': 'juftini-top',
-  '6-7': '',
+  '6-7': 'mantiq',
 };
 
 /** Laylakchaga tegsa: qanot qoqib sahnadan chiqadi, narigi tomondan qaytib qo'nadi. */

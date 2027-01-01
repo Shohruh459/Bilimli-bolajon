@@ -1,0 +1,25 @@
+/* "Quramiz" — "Shakllar" chunk'i bilan yuklanadi */
+.qr-board {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  place-items: center;
+}
+
+.qr-plan svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+@media (orientation: landscape) and (max-height: 520px) {
+  .qr .rs-options {
+    grid-template-columns: repeat(3, 110px);
+  }
+}
+
+/* Chizma qog'ozi — punktir chiziqlar manzara ustida yo'qolmasin */
+.qr-plan {
+  background: rgb(255 253 246 / 82%);
+  border-radius: var(--radius-lg);
+}

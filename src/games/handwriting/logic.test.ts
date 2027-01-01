@@ -3,21 +3,27 @@ import { LETTERS } from '../../content/letters';
 import { PHRASES, type PhraseKey } from '../../content/phrases';
 import { DOT, initialTrace, traceDown, traceMove } from '../../engine/trace-logic';
 import { GLYPHS } from './glyphs';
-import { HX_LEVELS, layout, SIZE } from './logic';
+import { CAPITALS } from './capital-glyphs';
+import { HX_LEVELS, layout as small, layoutOf, SIZE } from './logic';
 
-const ids = Object.keys(GLYPHS);
+const letters = Object.keys(GLYPHS);
+/** Kichik harflar o'z nomi bilan, bosh harflar "A:" old qo'shimchasi bilan tekshiriladi */
+const ids = [...letters, ...letters.map((id) => `A:${id}`)];
+const layout = (id: string) =>
+  id.startsWith('A:') ? layoutOf(CAPITALS[id.slice(2)], id) : small(id);
 
 describe('Husnixat — harflar', () => {
   it('yangi alifboning barcha kichik harflari bor; Ş va Ç — rasmiy yozma shakli chiqqach', () => {
     const expected = LETTERS.map((l) => l.id).filter((id) => id !== 'sh' && id !== 'ch');
-    expect(new Set(ids)).toEqual(new Set(expected));
+    expect(new Set(letters)).toEqual(new Set(expected));
+    expect(new Set(Object.keys(CAPITALS))).toEqual(new Set(expected));
   });
 
   it("darajalar: har harf bir marta, daftardagi tartibda o'dan boshlanadi", () => {
     const all = HX_LEVELS.flatMap((l) => l.letters);
     expect(all[0]).toBe('o');
     expect(new Set(all).size).toBe(all.length);
-    expect(new Set(all)).toEqual(new Set(ids));
+    expect(new Set(all)).toEqual(new Set(letters));
   });
 
   it.each(ids)('%s: maydon ichida (chetdan kamida 20 birlik)', (id) => {
@@ -52,7 +58,7 @@ describe('Husnixat — harflar', () => {
     },
   );
 
-  it.each(ids)('%s: topshiriq iborasi bor', (id) => {
+  it.each(letters)('%s: topshiriq iborasi bor', (id) => {
     expect(PHRASES[`husnixat.yoz.${id}` as PhraseKey]).toBeDefined();
   });
 

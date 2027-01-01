@@ -22,6 +22,8 @@ export interface GameApi {
   play(level: number): void;
   /** Rejimni ochish (masalan Tanishuv) — "orqaga" daraja tanlashga qaytaradi. */
   open(mode: string): void;
+  /** Boshqa o'yinni ochish (Husnixat → Bosh harflar) */
+  openGame(id: string): void;
   /** O'yin tugadi → yulduz beriladi va yakuniy ekran ko'rsatiladi. */
   finish(info?: FinishInfo): void;
   /** O'yindan chiqish: darajadan/rejimdan — daraja tanlashga, aks holda yosh menyusiga. */
@@ -34,6 +36,8 @@ export interface GameMeta {
   readonly id: string;
   readonly age: AgeId;
   readonly title: string;
+  /** Bog'da ko'rinmaydi: shu o'yin ichidan ochiladi va "orqaga" o'shanga qaytaradi */
+  readonly parent?: string;
   /** Lazy chunk — bosh sahifa bundle'iga kirmaydi. */
   readonly load: () => Promise<{ default: GameFactory }>;
 }

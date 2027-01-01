@@ -22,6 +22,8 @@ import { say, sayAll } from '../../engine/voice';
 import { iconButton } from '../../ui/button';
 import { h, svg } from '../../ui/dom';
 import { topBar } from '../../ui/topbar';
+import { hideGame, HIDE_ICON } from '../hide/index';
+import { MODE as HIDE, SEEN as HIDE_SEEN } from '../hide/logic';
 import { ANIMAL_ART } from './art';
 import { GAME_ID, ITEMS } from './logic';
 
@@ -111,12 +113,21 @@ export default createFindGame({
   items: ITEMS,
   art: ANIMAL_ART,
   exclusive: ANIMAL_EXCLUSIVE,
-  extra: {
-    title: 'Tanişuv',
-    testId: 'extra-tanishuv',
-    icon: TANISHUV_ICON,
-    mode: TANISHUV,
-    seenFlag: SEEN_FLAG,
-  },
-  modes: { [TANISHUV]: tanishuv },
+  extras: [
+    {
+      title: 'Tanişuv',
+      testId: 'extra-tanishuv',
+      icon: TANISHUV_ICON,
+      mode: TANISHUV,
+      seenFlag: SEEN_FLAG,
+    },
+    {
+      title: 'Bekinmaçoq',
+      testId: 'extra-bekin',
+      icon: HIDE_ICON,
+      mode: HIDE,
+      seenFlag: HIDE_SEEN,
+    },
+  ],
+  modes: { [TANISHUV]: tanishuv, [HIDE]: hideGame },
 });

@@ -19,6 +19,15 @@ export interface LevelGameConfig {
   readonly previews: readonly (readonly string[])[];
   /** Yangi daraja ochilganda aytiladi */
   readonly unlocked: PhraseKey;
+  /** Shu o'yin ichidan ochiladigan qo'shimcha o'yin (registry'da `parent` bilan) */
+  readonly extraGame?:
+    | {
+        readonly title: string;
+        readonly testId: string;
+        readonly icon: string;
+        readonly id: string;
+      }
+    | undefined;
   play(api: GameApi, level: number, done: () => void): void | Promise<void>;
 }
 
@@ -29,11 +38,13 @@ export function createLevelGame(cfg: LevelGameConfig): GameFactory {
   return (api) => {
     if (api.level === null) {
       const s = stars();
+      const x = cfg.extraGame;
       return showLevelPicker(api.root, api.scope, {
         title: cfg.title,
         testId: cfg.levelsTestId,
         onBack: api.exit,
         onPlay: api.play,
+        extras: x ? [{ ...x, highlight: false, onOpen: () => api.openGame(x.id) }] : [],
         levels: cfg.previews.map((icons, i) => {
           const level = i + 1;
           return {
