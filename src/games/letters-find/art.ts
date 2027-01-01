@@ -12,7 +12,7 @@ const levelOf = (l: LearnLetter) => Math.floor(LETTERS.indexOf(l) / 7);
 
 export function letterCard(l: LearnLetter): string {
   const color = LEVEL_COLORS[levelOf(l)] ?? NAVY;
-  return `<svg viewBox="0 0 120 120"><text x="54" y="88" text-anchor="end" font-size="76" font-weight="1000" fill="${color}" font-family="Nunito, sans-serif">${l.upper}</text><text x="60" y="88" text-anchor="start" font-size="56" font-weight="900" fill="${NAVY}" font-family="Nunito, sans-serif">${l.lower}</text></svg>`;
+  return `<svg viewBox="0 0 120 120"><text x="60" y="86" text-anchor="middle" font-family="Nunito, sans-serif"><tspan font-size="68" font-weight="1000" fill="${color}">${l.upper}</tspan><tspan dx="4" font-size="50" font-weight="900" fill="${NAVY}">${l.lower}</tspan></text></svg>`;
 }
 
 /** Daraja kartasidagi kichik belgi */

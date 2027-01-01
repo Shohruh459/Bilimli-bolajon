@@ -449,3 +449,11 @@ Pipe (`| grep`, `| tail`) ishlatilsa, exit kodi pipe'ning oxirgi buyrug'iniki bo
   - `app/screens/ekranga.ts`: ota-ona ekranida "Telefon ekraniga qöşiş". Telegram, brauzer va ekrandagi ilova
     xotirasi alohida — yulduzlar ko'chmaydi.
   - `APP_VERSION` endi package.json bilan testda solishtiriladi.
+
+- **0.27.0 — foizli yuklanish, harf kartalari, 2027-01-01**
+  - `index.html` ichida birinchi kadr (`.yuk`), `main.ts` start rasmlarini foizi bilan kutadi (≤ 10 s); bog'ga birinchi
+    kirishda `screens/tayyorlash.ts` — rasm + shu yosh ovozlari; 8 s dan keyin "Kutmasdan kiriş". Hammasi saqlangan
+    bo'lsa ekran chiqmaydi. Yangi versiyaga o'tganda "Yangi versiya oçilmoqda".
+  - Ovoz avval `ovoz` keshidan olinadi (Telegram ichida SW bo'lmasligi mumkin); yuklanmagan ovoz keyin yana urinadi.
+  - Harf kartasida katta + kichik harf bitta markazlangan yozuv: D, M, Ö kesilmaydi.
+  - `harflar.top.e` "A" deb eshitilar edi; e, v, f yangilandi (egasi tanladi). Qisqa iborada bitta unli ASR bilan tekshirilsin.
