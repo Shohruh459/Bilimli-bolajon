@@ -9,7 +9,7 @@ import { getLevel, isCorrect, makeRounds } from './logic';
 describe('Raqamlar 1–10', () => {
   it('10 ta son: nom, iboralar, kartada raqam, ramkada n ta toʻla nuqta', () => {
     expect(NUMBERS.map((x) => x.spoken).join(' ')).toBe(
-      'Bir Ikki Uç Tört Beş Olti Yetti Sakkiz Toqqiz Ön',
+      'Bir Ikki Uç Tört Beş Olti Yetti Sakkiz Töqqiz Ön',
     );
     for (const x of NUMBERS) {
       expect(PHRASES[x.ask].text).toBe(`${x.spoken} raqamini top!`);

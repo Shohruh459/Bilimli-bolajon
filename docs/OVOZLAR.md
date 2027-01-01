@@ -222,8 +222,8 @@
 | `raqamlar.bu.n7.mp3`                 | Ha, bu — yetti!                                         | xursand                                | 🤖    |
 | `raqamlar.top.n8.mp3`                | Sakkiz raqamini top!                                    | aniq                                   | 🤖    |
 | `raqamlar.bu.n8.mp3`                 | Ha, bu — sakkiz!                                        | xursand                                | 🤖    |
-| `raqamlar.top.n9.mp3`                | Toqqiz raqamini top!                                    | aniq                                   | 🤖    |
-| `raqamlar.bu.n9.mp3`                 | Ha, bu — toqqiz!                                        | xursand                                | 🤖    |
+| `raqamlar.top.n9.mp3`                | Töqqiz raqamini top!                                    | aniq                                   | 🤖    |
+| `raqamlar.bu.n9.mp3`                 | Ha, bu — töqqiz!                                        | xursand                                | 🤖    |
 | `raqamlar.top.n10.mp3`               | Ön raqamini top!                                        | aniq                                   | 🤖    |
 | `raqamlar.bu.n10.mp3`                | Ha, bu — ön!                                            | xursand                                | 🤖    |
 | **juft**                             |                                                         |                                        |       |
@@ -303,7 +303,7 @@
 | `soat.bu.n6.mp3`                     | Soat olti böldi!                                        | xursand                                | 🤖    |
 | `soat.bu.n7.mp3`                     | Soat yetti böldi!                                       | xursand                                | 🤖    |
 | `soat.bu.n8.mp3`                     | Soat sakkiz böldi!                                      | xursand                                | 🤖    |
-| `soat.bu.n9.mp3`                     | Soat toqqiz böldi!                                      | xursand                                | 🤖    |
+| `soat.bu.n9.mp3`                     | Soat töqqiz böldi!                                      | xursand                                | 🤖    |
 | `soat.bu.n10.mp3`                    | Soat ön böldi!                                          | xursand                                | 🤖    |
 | `soat.bu.n11.mp3`                    | Soat ön bir böldi!                                      | xursand                                | 🤖    |
 | `soat.bu.n12.mp3`                    | Soat ön ikki böldi!                                     | xursand                                | 🤖    |
@@ -315,7 +315,7 @@
 | `soat.qaysi.n6.mp3`                  | Qaysi soat oltini körsatyapti?                          | qiziqtiruvchi                          | 🤖    |
 | `soat.qaysi.n7.mp3`                  | Qaysi soat yettini körsatyapti?                         | qiziqtiruvchi                          | 🤖    |
 | `soat.qaysi.n8.mp3`                  | Qaysi soat sakkizni körsatyapti?                        | qiziqtiruvchi                          | 🤖    |
-| `soat.qaysi.n9.mp3`                  | Qaysi soat toqqizni körsatyapti?                        | qiziqtiruvchi                          | 🤖    |
+| `soat.qaysi.n9.mp3`                  | Qaysi soat töqqizni körsatyapti?                        | qiziqtiruvchi                          | 🤖    |
 | `soat.qaysi.n10.mp3`                 | Qaysi soat önni körsatyapti?                            | qiziqtiruvchi                          | 🤖    |
 | `soat.qaysi.n11.mp3`                 | Qaysi soat ön birni körsatyapti?                        | qiziqtiruvchi                          | 🤖    |
 | `soat.qaysi.n12.mp3`                 | Qaysi soat ön ikkini körsatyapti?                       | qiziqtiruvchi                          | 🤖    |
@@ -327,7 +327,7 @@
 | `soat.yarim.n6.mp3`                  | Soat olti yarim böldi!                                  | xursand                                | 🤖    |
 | `soat.yarim.n7.mp3`                  | Soat yetti yarim böldi!                                 | xursand                                | 🤖    |
 | `soat.yarim.n8.mp3`                  | Soat sakkiz yarim böldi!                                | xursand                                | 🤖    |
-| `soat.yarim.n9.mp3`                  | Soat toqqiz yarim böldi!                                | xursand                                | 🤖    |
+| `soat.yarim.n9.mp3`                  | Soat töqqiz yarim böldi!                                | xursand                                | 🤖    |
 | `soat.yarim.n10.mp3`                 | Soat ön yarim böldi!                                    | xursand                                | 🤖    |
 | `soat.yarim.n11.mp3`                 | Soat ön bir yarim böldi!                                | xursand                                | 🤖    |
 | `soat.yarim.n12.mp3`                 | Soat ön ikki yarim böldi!                               | xursand                                | 🤖    |

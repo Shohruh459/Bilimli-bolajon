@@ -35,6 +35,9 @@ def ilovaga(src, items):
         if not f.exists() or (dst.exists() and key not in m["files"]):
             print("o'tkazildi:", key)
             continue
+        eski = m["files"].get(key, {})
+        if dst.exists() and dst.read_bytes() == f.read_bytes() and (eski.get("text"), eski.get("say")) == (it["text"], it["say"]):
+            continue  # o'zgarmagan — sanasi ham qolsin
         shutil.copy(f, dst)
         m["files"][key] = {"text": it["text"], "say": it["say"], "date": datetime.date.today().isoformat()}
         n += 1
